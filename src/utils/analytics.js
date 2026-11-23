@@ -1,6 +1,7 @@
 /**
- * Analytics & Conversion Tracking Utility for GA4 & Google Tag Manager (GTM)
- * Tracks high-intent emergency events: Call, WhatsApp, Form Submissions
+ * Analytics & Conversion Tracking Utility for Google Tag Manager (GTM)
+ * Uses window.dataLayer as the single source of truth for all events.
+ * GA4 and third-party tags are configured and routed directly within GTM.
  */
 
 export const trackEvent = (eventName, eventParams = {}) => {
@@ -13,18 +14,12 @@ export const trackEvent = (eventName, eventParams = {}) => {
     timestamp: new Date().toISOString(),
   };
 
-  // Google Analytics 4 (gtag)
-  if (typeof window.gtag === "function") {
-    window.gtag("event", eventName, enrichedParams);
-  }
-
-  // Google Tag Manager (dataLayer)
-  if (Array.isArray(window.dataLayer)) {
-    window.dataLayer.push({
-      event: eventName,
-      ...enrichedParams,
-    });
-  }
+  // Google Tag Manager (dataLayer is the single source of truth)
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({
+    event: eventName,
+    ...enrichedParams,
+  });
 };
 
 export const trackCallClick = (service = "General Emergency", city = "India") => {

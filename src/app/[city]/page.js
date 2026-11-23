@@ -23,6 +23,7 @@ import {
 } from "react-icons/fa";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { TrackedCallLink, TrackedWhatsAppLink } from "@/components/TrackedCTA";
 
 export async function generateStaticParams() {
   const params = [];
@@ -262,22 +263,24 @@ export default function DynamicProgrammaticLandingPage({ params }) {
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start max-w-md mx-auto lg:mx-0">
-                <a
+                <TrackedCallLink
                   href="tel:+918882383902"
+                  serviceName={service.name}
+                  cityName={cityName}
                   className="flex items-center justify-center gap-3 bg-white text-medical-blue hover:bg-medical-red hover:text-white px-8 py-4 md:py-5 rounded-2xl font-black text-lg md:text-xl transition-all shadow-2xl active:scale-95 group w-full sm:w-auto"
                 >
                   <FaPhoneAlt className="group-hover:rotate-12 transition-transform text-medical-red group-hover:text-white" />
                   +91-88823 83902
-                </a>
-                <a
+                </TrackedCallLink>
+                <TrackedWhatsAppLink
                   href={`https://wa.me/918882383902?text=${whatsappMessage}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  serviceName={service.name}
+                  cityName={cityName}
                   className="flex items-center justify-center gap-3 bg-green-500 hover:bg-green-600 text-white px-8 py-4 md:py-5 rounded-2xl font-black text-lg md:text-xl transition-all shadow-2xl active:scale-95 w-full sm:w-auto"
                 >
                   <FaWhatsapp size={24} />
                   WhatsApp
-                </a>
+                </TrackedWhatsAppLink>
               </div>
 
               <div className="mt-8 flex flex-wrap justify-center lg:justify-start gap-4 text-white/80 text-[10px] md:text-xs font-bold uppercase tracking-wider">
@@ -631,20 +634,22 @@ export default function DynamicProgrammaticLandingPage({ params }) {
             Our 24/7 dispatch coordinator is ready to assist you immediately. No waiting, no delays.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a
+            <TrackedCallLink
               href="tel:+918882383902"
+              serviceName={service.name}
+              cityName={cityName}
               className="bg-white text-medical-dark hover:bg-gray-100 px-8 py-4 rounded-2xl font-black text-lg transition-transform active:scale-95 shadow-xl flex items-center justify-center gap-3"
             >
               <FaPhoneAlt /> Call +91 88823 83902
-            </a>
-            <a
+            </TrackedCallLink>
+            <TrackedWhatsAppLink
               href={`https://wa.me/918882383902?text=${whatsappMessage}`}
-              target="_blank"
-              rel="noopener noreferrer"
+              serviceName={service.name}
+              cityName={cityName}
               className="bg-green-600 hover:bg-green-700 text-white px-8 py-4 rounded-2xl font-black text-lg transition-transform active:scale-95 shadow-xl flex items-center justify-center gap-3"
             >
               <FaWhatsapp size={22} /> WhatsApp Helpline
-            </a>
+            </TrackedWhatsAppLink>
           </div>
         </div>
       </section>

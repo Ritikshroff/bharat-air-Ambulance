@@ -2,6 +2,7 @@ import React from "react";
 import { guidesData, getGuideBySlug } from "@/data/guidesData";
 import { notFound } from "next/navigation";
 import Link from "next/link";
+import { TrackedCallLink } from "@/components/TrackedCTA";
 import {
   FaPhoneAlt,
   FaWhatsapp,
@@ -127,12 +128,14 @@ export default function GuideDetailPage({ params }) {
               paperwork.
             </p>
           </div>
-          <a
+          <TrackedCallLink
             href="tel:+918882383902"
+            serviceName={`Emergency Guide: ${guide.title}`}
+            cityName="Pan-India"
             className="bg-medical-red hover:bg-medical-red-dark text-white px-8 py-3.5 rounded-xl font-black text-base flex items-center gap-2 shrink-0 transition-transform active:scale-95 shadow-lg"
           >
             <FaPhoneAlt /> +91-88823 83902
-          </a>
+          </TrackedCallLink>
         </div>
 
         {/* Content Sections */}

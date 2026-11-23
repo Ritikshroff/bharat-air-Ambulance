@@ -9,6 +9,7 @@ import {
   FaWhatsapp,
 } from "react-icons/fa";
 import Statistics from "@/components/Statistics";
+import { trackCallClick, trackWhatsAppClick } from "@/utils/analytics";
 
 const ServiceClient = ({ service }) => {
   if (!service) {
@@ -53,12 +54,14 @@ const ServiceClient = ({ service }) => {
             <div className="flex flex-col sm:flex-row gap-4 justify-end">
               <a
                 href="tel:+918882383902"
+                onClick={() => trackCallClick(service.name, "Pan-India")}
                 className="bg-medical-red hover:bg-medical-red-dark text-white px-8 py-5 rounded-2xl font-black text-xl flex items-center justify-center gap-3 shadow-2xl transition-all"
               >
                 <FaPhoneAlt /> CALL 24/7
               </a>
               <a
                 href="https://wa.me/918882383902"
+                onClick={() => trackWhatsAppClick(service.name, "Pan-India")}
                 className="bg-green-500 hover:bg-green-600 text-white px-8 py-5 rounded-2xl font-black text-xl flex items-center justify-center gap-3 shadow-2xl transition-all"
               >
                 <FaWhatsapp size={28} /> WHATSAPP
@@ -172,15 +175,21 @@ const ServiceClient = ({ service }) => {
                 </form>
 
                 <div className="mt-10 pt-8 border-t border-gray-100 flex items-center justify-between">
-                  <div>
-                    <p className="text-xs font-bold text-gray-400 uppercase">
-                      Emergency Help
-                    </p>
-                    <p className="text-xl font-black text-medical-red">
-                      +9188823 83902
-                    </p>
-                  </div>
-                  <FaPhoneAlt className="text-2xl text-medical-red animate-pulse" />
+                  <a
+                    href="tel:+918882383902"
+                    onClick={() => trackCallClick(`${service.name} (Sidebar Quote)`, "Pan-India")}
+                    className="group flex items-center justify-between w-full"
+                  >
+                    <div>
+                      <p className="text-xs font-bold text-gray-400 uppercase">
+                        Emergency Help
+                      </p>
+                      <p className="text-xl font-black text-medical-red group-hover:underline">
+                        +9188823 83902
+                      </p>
+                    </div>
+                    <FaPhoneAlt className="text-2xl text-medical-red animate-pulse" />
+                  </a>
                 </div>
               </div>
             </div>
