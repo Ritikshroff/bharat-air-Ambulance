@@ -1,6 +1,7 @@
 import React from "react";
 import Statistics from "@/components/Statistics";
 import Tetomonial from "@/components/Tetomonial";
+import { TrackedCallLink } from "@/components/TrackedCTA";
 import {
   FaMissionary,
   FaFighterJet,
@@ -143,12 +144,14 @@ const OurWork = () => {
             transport or funeral services.
           </p>
           <div className="flex flex-col sm:flex-row gap-6 justify-center">
-            <a
+            <TrackedCallLink
               href="tel:+918882383902"
+              serviceName="Our Work - Emergency Coordination"
+              cityName="Pan-India"
               className="bg-medical-red px-10 py-5 rounded-2xl font-black text-xl shadow-xl hover:scale-105 transition-transform"
             >
               CALL +9188823 83902
-            </a>
+            </TrackedCallLink>
             <a
               href="/services"
               className="border-2 border-white/30 px-10 py-5 rounded-2xl font-black text-xl hover:bg-white hover:text-medical-blue transition-all"

@@ -2,6 +2,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { FaPhoneAlt, FaCheckCircle } from "react-icons/fa";
+import { trackCallClick } from "@/utils/analytics";
 
 const HeroSection = () => {
   return (
@@ -42,6 +43,7 @@ const HeroSection = () => {
           <div className="flex flex-col sm:flex-row gap-4 mb-8 md:mb-12 max-w-md mx-auto lg:mx-0">
             <motion.a
               href="tel:+918882383902"
+              onClick={() => trackCallClick("Homepage Hero", "Pan-India")}
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
               className="w-full sm:flex-1 px-6 py-4 md:py-5 bg-medical-red hover:bg-medical-red-dark text-white font-black rounded-2xl shadow-xl shadow-red-100 flex items-center justify-center gap-3 text-lg transition-all"

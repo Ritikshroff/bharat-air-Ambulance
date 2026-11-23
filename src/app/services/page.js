@@ -1,6 +1,7 @@
 import React from "react";
 import ServiceCards from "@/components/ServiceCards";
 import { FaPhoneAlt, FaCheckCircle } from "react-icons/fa";
+import { TrackedCallLink } from "@/components/TrackedCTA";
 
 export const metadata = {
   title: "Emergency Medical & Funeral Services | Bharat Air Ambulance",
@@ -69,13 +70,15 @@ const Services = () => {
               Get immediate guidance on the best transport solution for your
               specific case.
             </p>
-            <a
+            <TrackedCallLink
               href="tel:+918882383902"
+              serviceName="Services Hub - Medical Expert"
+              cityName="Pan-India"
               className="w-full bg-medical-red text-white py-4 rounded-xl flex items-center justify-center gap-3 font-black shadow-lg shadow-red-100 hover:scale-105 transition-transform"
             >
               <FaPhoneAlt />
               +9188823 83902
-            </a>
+            </TrackedCallLink>
           </div>
         </div>
 

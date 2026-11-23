@@ -1,5 +1,6 @@
 "use client";
 import React, { useState } from "react";
+import { trackCallClick } from "@/utils/analytics";
 
 const faqData = [
   {
@@ -72,6 +73,7 @@ const FAQ = () => {
                   </p>
                   <a
                     href="tel:+918882383902"
+                    onClick={() => trackCallClick("FAQ - Speak to an Expert", "Pan-India")}
                     className="inline-flex items-center gap-2 font-bold text-medical-blue hover:underline"
                   >
                     Speak to an expert

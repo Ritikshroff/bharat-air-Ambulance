@@ -1,6 +1,7 @@
 import React from "react";
 import { guidesData } from "@/data/guidesData";
 import Link from "next/link";
+import { TrackedCallLink } from "@/components/TrackedCTA";
 import {
   FaClock,
   FaCalendarAlt,
@@ -95,12 +96,14 @@ export default function GuidesAndNewsPage() {
             Our 24/7 command center coordinates directly with airlines, police,
             hospitals, and municipal authorities.
           </p>
-          <a
+          <TrackedCallLink
             href="tel:+918882383902"
+            serviceName="News & Guides Hub - Documentation Help"
+            cityName="Pan-India"
             className="inline-flex items-center gap-3 bg-medical-red hover:bg-medical-red-dark text-white px-8 py-4 rounded-xl font-black text-lg transition-transform active:scale-95 shadow-xl"
           >
             <FaPhoneAlt /> Call +91 88823 83902
-          </a>
+          </TrackedCallLink>
         </div>
       </section>
     </div>
