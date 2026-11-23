@@ -1,5 +1,6 @@
 import "./globals.css";
 import Head from "next/head";
+import Script from "next/script";
 import Footer from "../components/Footer";
 import Navbar from "../components/Navbar";
 import WhatsAppButton from "../components/WhatsAppButton";
@@ -115,6 +116,34 @@ export default function RootLayout({ children }) {
         />
       </head>
       <body className="bg-medical-grey text-medical-dark font-sans antialiased">
+        {/* Google Tag Manager (noscript) */}
+        <noscript>
+          <iframe
+            src="https://www.googletagmanager.com/ns.html?id=GTM-WT6LR4CW"
+            height="0"
+            width="0"
+            style={{ display: "none", visibility: "hidden" }}
+          />
+        </noscript>
+
+        {/* Google Tag Manager Scripts */}
+        <Script
+          id="gtm-script"
+          strategy="afterInteractive"
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-WT6LR4CW"
+        />
+        <Script
+          id="gtag-helper"
+          strategy="afterInteractive"
+          dangerouslySetInnerHTML={{
+            __html: `
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              gtag('js', new Date());
+            `,
+          }}
+        />
+
         <Navbar />
         <main className="min-h-screen pt-20">
           {children}
