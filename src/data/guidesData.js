@@ -1,131 +1,471 @@
 export const guidesData = [
   {
     slug: "dead-body-transportation-by-flight-guide",
-    title: "Dead Body Transportation by Flight in India: Complete Procedure, Documents & Cost",
-    metaTitle: "Dead Body Transport by Flight in India: Rules, NOC & Cost Guide",
-    metaDescription: "Step-by-step guide to transporting a dead body by domestic flight in India. Mandatory documents, embalming certificate, airline cargo rules, and cost breakdown.",
-    publishedDate: "2026-03-15",
+    title: "Dead Body Transportation by Flight in India: Complete Procedure, IndiGo/Air India Cost & Documents",
+    metaTitle: "Dead Body Transport by Flight Cost: IndiGo & Air India",
+    metaDescription: "IndiGo & Air India dead body transport charges (₹25k–₹65k), 5 NOC documents & 4-hr airport cargo booking from Delhi. Call +91 95553 25902.",
+    publishedDate: "2026-11-30",
     author: "Bharat Medical Operations Team",
     category: "Repatriation & Cargo",
-    readTime: "6 min read",
-    summary: "Transporting the mortal remains of a loved one by air cargo requires strict compliance with DGCA and commercial airline protocols. Here is the complete legal checklist, required certificates, and process from hospital to destination airport.",
+    readTime: "7 min read",
+    quickAnswer:
+      "Transporting a dead body by domestic flight in India (IndiGo, Air India, SpiceJet) costs ₹25,000 to ₹65,000 depending on route distance and total coffin weight (80–120 KG), plus ₹8,000–₹18,000 for embalming, hermetically sealed zinc-lined coffin, and police NOC. Cargo handover must occur 4–6 hours before flight departure.",
+    summary:
+      "Transporting the mortal remains of a loved one by commercial air cargo in India requires strict compliance with DGCA, IATA, and airline cargo protocols. Below is the exact IndiGo/Air India cost breakdown, 5 mandatory certificates, and 24/7 airport cargo booking checklist.",
+    comparisonTable: {
+      heading: "Domestic Airline Dead Body Cargo Cost & Booking Overview (India)",
+      columns: ["Service / Airline", "Typical Cargo Cost", "Lead Time Before Flight", "Key Requirement"],
+      rows: [
+        ["IndiGo CarGo (Human Remains)", "₹28,000 – ₹60,000", "4 to 5 Hours Prior", "Embalming + Zinc Coffin + Police NOC"],
+        ["Air India Cargo (Mortal Remains)", "₹25,000 – ₹58,000", "4 to 6 Hours Prior", "Hospital Death Cert + Embalming + ID"],
+        ["SpiceJet / Akasa Cargo Routes", "₹26,000 – ₹55,000", "4 to 5 Hours Prior", "Confirmed Consignee at Arrival Airport"],
+        ["Embalming + Airtight Coffin Box", "₹10,000 – ₹22,000", "2 to 3 Hours Setup", "Certified Government/Hospital Embalmer"],
+      ],
+    },
     contentSections: [
       {
-        heading: "1. Mandatory Documents Required by Domestic Airlines",
-        body: `Before any airline (IndiGo, Air India, SpiceJet) accepts mortal remains for domestic cargo transit, the following 5 original documents must be submitted:
-- **Death Certificate**: Issued by a registered hospital or municipal corporation confirming non-communicable cause of death.
-- **Embalming Certificate**: Issued by a certified government medical officer or authorized embalmer confirming the body has been chemically preserved.
-- **Hermetically Sealed Coffin Certificate**: Certified zinc-lined coffin box sealed airtight to prevent leakage or odor.
-- **No Objection Certificate (NOC) from Police**: Local police clearance stating no foul play or pending investigation.
-- **Photo ID Proof of the Deceased & Consignee**: Aadhar Card, Passport, or Voter ID with confirmed contact details.`
+        heading: "1. Mandatory Documents Required by IndiGo, Air India & Domestic Airlines",
+        body: `Before any commercial airline accepts mortal remains (Human Remains / HUM cargo) for domestic air transit, the following 5 original documents must be submitted at the cargo terminal:
+- **Death Certificate (Form 4 / Form 4A)**: Issued by a registered hospital or municipal corporation confirming non-communicable cause of death.
+- **Embalming Certificate**: Issued by a certified government medical officer or authorized embalming center confirming chemical preservation for air travel.
+- **Hermetically Sealed Coffin Certificate**: Certifying the body is placed inside an IATA-compliant, zinc-lined airtight wooden coffin box.
+- **No Objection Certificate (NOC) from Local Police**: Clearance from the nearest police station verifying natural death / no foul play or pending legal investigation.
+- **Photo ID Proof of the Deceased & Receiving Consignee**: Aadhar Card, Passport, or Voter ID along with confirmed phone numbers at both origin and destination airports.`,
       },
       {
-        heading: "2. The Embalming & Coffin Boxing Standard",
-        body: `Airlines will strictly reject any mortal remains without certified embalming. Embalming replaces body fluids with formaldehyde solution to prevent decomposition during pressurized air transit.
-The body is then placed inside an IATA-compliant zinc-lined airtight wooden coffin box, wrapped in protective canvas.`
+        heading: "2. Dead Body Flight Ticket Price vs. Air Cargo Cost Explained",
+        body: `Families often ask for a "dead body flight ticket price." Deceased persons do not travel on regular passenger seats; airlines transport sealed coffins in the pressurized, temperature-controlled cargo hold under the priority **HUM (Human Remains)** category.
+- **Weight Calculation**: Freight is billed on gross weight — typically **80 KG to 120 KG** including the zinc-lined coffin box.
+- **Total Domestic Air Cargo Estimate**: Air freight generally ranges between **₹25,000 and ₹65,000** for major metro routes (e.g., Delhi–Patna, Mumbai–Kolkata, Bangalore–Guwahati, Chennai–Pune).
+- **End-to-End Package**: Includes hospital pickup, embalming, sealed coffin box, police NOC assistance, airport cargo clearance, and destination hearse van delivery.`,
       },
       {
-        heading: "3. Flight Booking & Airport Cargo Handover Protocol",
-        body: `Mortal remains must be handed over to the airport cargo terminal at least 4 to 6 hours prior to flight departure. 
-Our command team assists families through:
-- Priority cargo booking on the earliest available direct flight.
-- Direct ambulance ramp access and cargo terminal customs escort.
-- Delivery to receiving family members at the destination airport terminal.`
+        heading: "3. Step-by-Step Airport Cargo Handover Protocol (4–6 Hours Prior)",
+        body: `To prevent offloading or missed connections, mortal remains must reach the departure airport cargo complex at least **4 to 6 hours prior** to scheduled flight departure:
+- **Priority Booking**: Our command center checks live HUM cargo space across IndiGo, Air India, and connecting flights.
+- **Ambulance Ramp & X-Ray Clearance**: Dedicated mortuary van escort inside the airport cargo bay for customs/security screening without family hassle.
+- **Destination Airport Receipt**: An attendant from our destination city hub collects the coffin from arrival cargo and transfers it straight to a home/cremation-ground hearse van.`,
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does dead body transport by air cost in India?",
+        a: "Domestic air cargo freight for a dead body in India typically costs ₹25,000 to ₹65,000 depending on route distance and coffin weight (80–120 KG), excluding embalming and airtight coffin packaging (₹10,000–₹22,000).",
       },
       {
-        heading: "4. Cost Estimate for Domestic Air Cargo",
-        body: `Air cargo freight charges for mortal remains in India typically range from ₹25,000 to ₹65,000 depending on total weight (body + coffin box approx 80-120 KG) and route distance, plus local embalming and documentation fees.`
-      }
-    ]
+        q: "What are IndiGo dead body transport charges per kg?",
+        a: "IndiGo bills Human Remains (HUM) cargo on gross weight (usually 80–120 KG with zinc coffin) plus airway bill handling fees. Most domestic metro-to-metro shipments range from ₹28,000 to ₹60,000 all-inclusive for cargo freight.",
+      },
+      {
+        q: "Can a family member travel on the same flight as the dead body?",
+        a: "Yes. Family members can book standard passenger tickets on the same IndiGo or Air India flight while the sealed coffin travels in the cargo hold. The accompanying passenger can also act as the consignee at destination arrival.",
+      },
+      {
+        q: "Is embalming mandatory for transporting a dead body by flight in India?",
+        a: "Yes. DGCA and all Indian airlines mandate certified embalming and a hermetically sealed zinc-lined coffin box for every flight regardless of travel duration.",
+      },
+    ],
+    relatedLinks: [
+      { label: "Book Domestic Repatriation", href: "/services/repatriation-services" },
+      { label: "Hearse Van in Delhi", href: "/hearse-van-service-in-delhi" },
+      { label: "Hearse Van in Mumbai", href: "/hearse-van-service-in-mumbai" },
+      { label: "Hearse Van in Bangalore", href: "/hearse-van-service-in-bangalore" },
+      { label: "Freezer Box at Home Guide", href: "/News/dead-body-freezer-box-at-home-guide" },
+    ],
   },
   {
     slug: "international-repatriation-mortal-remains-india",
     title: "International Repatriation of Mortal Remains to India: Embassy NOC & Customs Checklist",
-    metaTitle: "International Dead Body Repatriation to India: Embassy NOC & Procedure",
-    metaDescription: "How to bring a deceased loved one home to India from UAE, USA, UK or Europe. Embassy clearance, MEA guidelines, APHO quarantine clearance, and airline logistics.",
-    publishedDate: "2026-03-20",
+    metaTitle: "International Dead Body Repatriation to India: NOC Guide",
+    metaDescription: "Bring mortal remains to India from UAE, USA, UK or Canada. Embassy NOC, APHO customs & cargo in 2-4 days. Call +91 95553 25902.",
+    publishedDate: "2026-11-28",
     author: "Bharat Global Repatriation Cell",
     category: "International Repatriation",
     readTime: "8 min read",
-    summary: "Bringing a deceased NRI or foreign tourist back home to India involves embassy clearances, consular verification, Ministry of External Affairs coordination, and Indian Airport Health Organization (APHO) clearance.",
+    quickAnswer:
+      "International dead body repatriation to India takes 2 to 4 working days and requires local death registration, embalming & airtight zinc-coffin sealing, Indian Embassy/Consulate NOC (with passport cancellation), and Airport Health Organization (APHO) clearance upon arrival in Delhi, Mumbai, Bangalore, or Chennai.",
+    summary:
+      "Bringing a deceased NRI or international traveler back home to India involves embassy clearances, consular verification, Ministry of External Affairs coordination, and Indian Airport Health Organization (APHO) clearance.",
     contentSections: [
       {
         heading: "1. Key Consular & Embassy Clearances Abroad",
-        body: `The first step abroad is notifying the Indian Embassy or Consulate in the country where death occurred (e.g. Dubai, London, New York). The embassy requires:
+        body: `The first step abroad is notifying the Indian Embassy or Consulate in the country where death occurred (e.g., Dubai, London, New York, Toronto, Singapore). The embassy requires:
 - Local Police Report & Hospital Death Notification.
-- Post-Mortem Report (if death was unnatural or unexpected).
-- Cancellation of the deceased person's Indian Passport.
-- Consular NOC for transportation of mortal remains.`
+- Post-Mortem Report (if death was unnatural or outside a hospital).
+- Cancellation of the deceased person's Indian Passport (or OCI verification).
+- Consular NOC for transportation of mortal remains to India.`,
       },
       {
         heading: "2. Airport Health Organization (APHO) Clearance in India",
-        body: `All mortal remains entering Indian international airports (Delhi DEL, Mumbai BOM, Chennai MAA, etc.) must obtain clearance from the Airport Health Officer under the Indian Aircraft (Public Health) Rules. 
-A certificate confirming that the deceased did not suffer from infectious diseases (such as yellow fever or designated quarantine ailments) is mandatory.`
+        body: `All mortal remains entering Indian international airports (Delhi DEL, Mumbai BOM, Bengaluru BLR, Chennai MAA, Hyderabad HYD, Kochi COK) must obtain clearance from the Airport Health Officer under the Indian Aircraft (Public Health) Rules.
+A certificate confirming that the deceased did not suffer from designated infectious/quarantine diseases is mandatory alongside original embalming and coffin sealing certificates.`,
       },
       {
-        heading: "3. Timeline & Handover",
-        body: `International repatriation typically takes 2 to 4 working days to complete all diplomatic and cargo documentation. Our local teams receive the coffin at the airport customs cargo terminal and transfer it into our dedicated AC hearse van for transport to the hometown.`
-      }
-    ]
+        heading: "3. Timeline, Customs Clearance & Doorstep Handover",
+        body: `International repatriation typically takes **2 to 4 working days** depending on country holidays and embassy hours. Once the flight lands in India, our airport customs clearance team completes APHO verification and transfers the coffin straight into an AC hearse van or domestic connecting flight to your hometown.`,
+      },
+    ],
+    faqs: [
+      {
+        q: "How long does international dead body repatriation to India take?",
+        a: "Most repatriations from UAE, USA, UK, Singapore, or Canada take 2 to 4 working days to complete local death certificates, embalming, Indian Embassy NOC, and airline cargo booking.",
+      },
+      {
+        q: "Which airports in India receive international mortal remains?",
+        a: "Major international cargo hubs with 24/7 APHO and Customs clearance include Delhi (DEL), Mumbai (BOM), Bengaluru (BLR), Chennai (MAA), Hyderabad (HYD), Kolkata (CCU), Kochi (COK), and Ahmedabad (AMD).",
+      },
+    ],
+    relatedLinks: [
+      { label: "UAE / Dubai to India Guide", href: "/News/uae-dubai-to-india-dead-body-repatriation-guide" },
+      { label: "USA to India Repatriation Guide", href: "/News/usa-to-india-dead-body-repatriation-guide" },
+      { label: "UK & Canada to India Guide", href: "/News/uk-canada-to-india-dead-body-repatriation-guide" },
+      { label: "24/7 International Repatriation", href: "/services/repatriation-services" },
+    ],
   },
   {
     slug: "cremation-grounds-delhi-ncr-list-timings",
-    title: "List of Electric & Traditional Cremation Grounds in Delhi NCR with Timings",
-    metaTitle: "Cremation Grounds in Delhi NCR: Electric Crematoriums & Timings",
-    metaDescription: "Verified list of electric crematoriums and shamshan ghats in Delhi, Noida & Gurgaon. Address, facilities, CNG/electric options, and contact guidance.",
-    publishedDate: "2026-03-25",
+    title: "List of Electric & Traditional Cremation Grounds in Delhi NCR with Timings & Support",
+    metaTitle: "Delhi NCR Cremation Grounds List & Timings (24/7 Guide)",
+    metaDescription: "Directory of electric & CNG cremation grounds in Delhi, Noida & Gurgaon with timings + 15-min Hearse Van dispatch. Call +91 95553 25902.",
+    publishedDate: "2026-11-28",
     author: "Bharat Care Coordination",
     category: "Funeral Logistics",
-    readTime: "5 min read",
-    summary: "A comprehensive, verified directory of major cremation grounds across Delhi NCR including Nigambodh Ghat, Lodhi Road, and Punjabi Bagh with timings and eco-friendly options.",
+    readTime: "6 min read",
+    quickAnswer:
+      "Major Delhi NCR cremation grounds including Nigambodh Ghat, Lodhi Road, Punjabi Bagh, Green Park, Noida Sector 94 (Antim Niwas), and Gurgaon Madanpuri offer traditional wood pyres plus CNG/electric furnaces typically operating 7:00 AM to 7:00 PM (with 24/7 ambulance coordination).",
+    summary:
+      "A comprehensive, verified directory of major cremation grounds across Delhi, Noida, and Gurgaon including Nigambodh Ghat, Lodhi Road, and Punjabi Bagh — with electric/CNG facilities, timings, metro access, and immediate hearse van booking.",
+    comparisonTable: {
+      heading: "Delhi NCR Major Cremation Grounds Directory & Timings",
+      columns: ["Cremation Ground", "Location / Zone", "Available Facilities", "Operating Hours"],
+      rows: [
+        ["Nigambodh Ghat", "Kashmere Gate, North Delhi", "Wood Pyres, CNG & 6 Electric Units", "24/7 Rituals (Electric 7 AM – 7 PM)"],
+        ["Lodhi Road Crematorium", "Lodhi Road, South Delhi", "Electric & CNG Chambers, Prayer Hall", "8:00 AM – 6:00 PM"],
+        ["Punjabi Bagh Shamshan Ghat", "Punjabi Bagh, West Delhi", "Electric Furnaces, Wood Pyres, Parking", "7:00 AM – 8:00 PM"],
+        ["Green Park Crematorium", "Green Park, South Delhi", "CNG & Traditional Wood Pyres", "7:00 AM – 7:00 PM"],
+        ["Sector 94 Antim Niwas", "Sector 94, Noida", "CNG / Electric & Wood Pyres", "7:00 AM – 7:00 PM"],
+        ["Madanpuri Shamshan Ghat", "Sector 7/Madanpuri, Gurgaon", "Wood Pyres & Gas Cremation", "7:00 AM – 7:00 PM"],
+      ],
+    },
     contentSections: [
       {
         heading: "1. Nigambodh Ghat (Kashmere Gate, North Delhi)",
         body: `Delhi's oldest and largest sacred cremation ground along the Yamuna river.
 - **Facilities**: Traditional Wood Pyres, 6 Electric Furnaces, and CNG Crematorium.
-- **Timings**: Open 24/7 for rituals. Electric units operate 7:00 AM to 7:00 PM.
-- **Nearest Metro**: Kashmere Gate Interchange.`
+- **Timings**: Open 24/7 for last rites coordination. Electric and CNG units generally operate 7:00 AM to 7:00 PM.
+- **Documents Needed at Registration Counter**: Doctor/Hospital Death Certificate + Deceased Photo ID + Informant Aadhar Card.`,
       },
       {
         heading: "2. Lodhi Road Electric Crematorium (South Delhi)",
         body: `A peaceful, well-maintained electric and CNG cremation facility serving Central and South Delhi.
-- **Facilities**: Advanced Electric & CNG Chambers, AC Prayer Hall for Antim Ardas/Chautha.
+- **Facilities**: Advanced Electric & CNG Chambers, AC Prayer Hall for Antim Ardas / Chautha.
 - **Timings**: 8:00 AM to 6:00 PM.
-- **Nearest Metro**: JLN Stadium / Khan Market.`
+- **Nearest Metro**: JLN Stadium / Khan Market.`,
       },
       {
-        heading: "3. Punjabi Bagh Cremation Ground (West Delhi)",
-        body: `One of the most modern municipal cremation facilities in West Delhi.
-- **Facilities**: High-capacity electric chambers, wood pyres, extensive parking, and on-site antim sanskar samagri stores.
-- **Timings**: 7:00 AM to 8:00 PM.`
-      }
-    ]
+        heading: "3. Punjabi Bagh, Green Park, Noida Sector 94 & Gurgaon",
+        body: `For families in West Delhi, South Delhi, Noida, or Gurugram, regional municipal ghats avoid long traffic delays:
+- **Punjabi Bagh Cremation Ground**: High-capacity electric furnaces, extensive parking, and on-site antim sanskar samagri stores (7:00 AM – 8:00 PM).
+- **Noida Sector 94 (Antim Niwas)**: Modern CNG/Electric facility easily accessible from Noida Expressway and East Delhi.
+- **Gurgaon Madanpuri & Sector 32**: Full wood and eco-friendly gas arrangements with pandit ji and samagri coordination.`,
+      },
+    ],
+    faqs: [
+      {
+        q: "What documents are required at Delhi NCR cremation grounds?",
+        a: "Every municipal cremation ground requires the original Hospital/Doctor Death Certificate (Form 4/4A), valid ID proof of the deceased, and Aadhar/ID proof of the family member signing the cremation register.",
+      },
+      {
+        q: "How can I book a hearse van and cremation slot in Delhi NCR?",
+        a: "Call +91 95553 25902 24/7. Our local Delhi NCR command team dispatches an AC Hearse Van within 15–30 minutes and coordinates cremation ground registration, wood/CNG slots, samagri, and priest arrangements.",
+      },
+    ],
+    relatedLinks: [
+      { label: "Hearse Van in Delhi", href: "/hearse-van-service-in-delhi" },
+      { label: "Cremation Services Delhi", href: "/cremation-services-in-delhi" },
+      { label: "Funeral Services Gurgaon", href: "/funeral-services-in-gurgaon" },
+      { label: "Freezer Box in Noida", href: "/dead-body-freezer-box-in-noida" },
+      { label: "Asthi Visarjan Haridwar", href: "/asthi-visarjan-services-in-haridwar" },
+    ],
   },
   {
     slug: "dead-body-freezer-box-at-home-guide",
     title: "Dead Body Freezer Box at Home: Temperature Settings, Preservation & Rental FAQs",
-    metaTitle: "Dead Body Freezer Box at Home: Temperature, Power & Rental FAQs",
-    metaDescription: "Everything you need to know about renting a dead body freezer box at home. Ideal temperature, safe preservation duration, power backup, and delivery timeline.",
-    publishedDate: "2026-04-01",
+    metaTitle: "Dead Body Freezer Box on Rent: Temperature & Price FAQ",
+    metaDescription: "Rent a dead body freezer box at home with 30-min delivery. Temperature (-2°C to -15°C), 72-hr backup & rates. Call +91 95553 25902.",
+    publishedDate: "2026-11-28",
     author: "Bharat Mortuary Team",
     category: "Mortuary Logistics",
     readTime: "5 min read",
-    summary: "When waiting for relatives traveling from distant cities or foreign countries, a mobile mortuary freezer box preserves the deceased with dignity at home without requiring a hospital morgue.",
+    quickAnswer:
+      "A dead body freezer box on rent preserves mortal remains safely at home at -2°C to -15°C for 48 to 72 hours using a normal domestic 220V 15A socket. Home delivery and setup take 30 to 45 minutes across major Indian cities.",
+    summary:
+      "When waiting for relatives traveling from distant cities or foreign countries, a mobile mortuary freezer box preserves the deceased with dignity at home without requiring a hospital morgue.",
     contentSections: [
       {
         heading: "1. How Does a Dead Body Freezer Box Work?",
-        body: `A mobile mortuary box is a portable cooling unit with heavy-duty stainless steel lining and an insulated transparent acrylic/glass lid. It maintains sub-zero temperatures (between -2°C and -15°C) to prevent cellular degradation, bacterial growth, and odor.`
+        body: `A mobile mortuary box is a portable cooling unit with heavy-duty stainless steel lining and an insulated transparent acrylic/glass lid. It maintains sub-zero temperatures (between -2°C and -15°C) to prevent cellular degradation, bacterial growth, and odor.`,
       },
       {
         heading: "2. How Long Can a Body Be Kept at Home?",
-        body: `A high-quality freezer box safely preserves the body for up to 48 to 72 hours under continuous power. For preservation beyond 3 days, clinical embalming is strongly recommended.`
+        body: `A high-quality freezer box safely preserves the body for up to 48 to 72 hours under continuous power. For preservation beyond 3 days (e.g., waiting for family from USA/UK/Australia), clinical embalming is strongly recommended.`,
       },
       {
-        heading: "3. Power & Space Requirements",
-        body: `The freezer box operates on standard domestic single-phase 220V electricity (standard 15A socket) and consumes minimal power. It is approximately 6.5 to 7 feet long and easily fits into living rooms or ground-floor halls.`
-      }
-    ]
-  }
+        heading: "3. Power, Space & Home Setup Requirements",
+        body: `The freezer box operates on standard domestic single-phase 220V electricity (15A socket) and consumes minimal power. With dimensions around 6.5 to 7 feet long, our technicians carry and install it quietly inside living rooms, apartments (with service lift or staircase access), or ground-floor halls.`,
+      },
+    ],
+    faqs: [
+      {
+        q: "How fast can a dead body freezer box be delivered at home?",
+        a: "Our local hubs across Delhi NCR, Mumbai, Bangalore, Hyderabad, Chennai, Pune, Ahmedabad, and Kolkata deliver and install sterilized freezer boxes within 30 to 45 minutes 24/7.",
+      },
+      {
+        q: "Does a dead body freezer box work on home inverter or backup power?",
+        a: "Yes, standard heavy-duty home inverters (1.5 kVA+) or society DG power backup can run the compressor. Insulated chambers also retain cooling for short power cuts.",
+      },
+    ],
+    relatedLinks: [
+      { label: "Freezer Box Bangalore", href: "/dead-body-freezer-box-in-bangalore" },
+      { label: "Freezer Box Chennai", href: "/dead-body-freezer-box-in-chennai" },
+      { label: "Freezer Box Hyderabad", href: "/dead-body-freezer-box-in-hyderabad" },
+      { label: "Freezer Box Delhi", href: "/dead-body-freezer-box-in-delhi" },
+      { label: "Freezer Box Ahmedabad", href: "/dead-body-freezer-box-in-ahmedabad" },
+    ],
+  },
+  {
+    slug: "uae-dubai-to-india-dead-body-repatriation-guide",
+    title: "UAE & Dubai to India Dead Body Repatriation: Police Clearance, Embassy NOC & Air Cargo Guide",
+    metaTitle: "Dubai / UAE to India Dead Body Repatriation & Cargo",
+    metaDescription: "Repatriate mortal remains from Dubai & UAE to India. Police clearance, Consulate NOC, embalming & Emirates/Air India cargo. Call +91 95553 25902.",
+    publishedDate: "2026-12-01",
+    author: "Bharat Global Repatriation Cell",
+    category: "International Repatriation",
+    readTime: "7 min read",
+    quickAnswer:
+      "Repatriating a dead body from Dubai or UAE to India takes 48 to 72 hours. Required approvals include UAE Hospital Death Notification, Dubai Police Clearance, Municipality Death Certificate, Embalming & Sealing Certificate at Sonapur/Muhaisnah, Indian Consulate NOC (with passport cancellation), and APHO clearance in India.",
+    summary:
+      "A step-by-step protocol for Indian families bringing a loved one home from Dubai, Abu Dhabi, Sharjah, or Saudi/Qatar to Delhi, Mumbai, Kochi, Hyderabad, Chennai, or hometown airports in India.",
+    contentSections: [
+      {
+        heading: "1. Mandatory Clearances in Dubai / Abu Dhabi / UAE",
+        body: `UAE authorities follow a streamlined yet strict sequence before airline cargo booking:
+- **Hospital Death Notification & Police Clearance**: Issued by local police headquarters (or Al Qusais / Forensic Dept in Dubai) confirming natural cause or closing investigation.
+- **UAE Ministry of Health & Municipality Death Certificate**: Official multilingual certificate attested for export.
+- **Indian Embassy (Abu Dhabi) / Consulate (Dubai) NOC**: Passport cancellation and official repatriation NOC.
+- **Embalming & Hermetic Sealing**: Performed at authorized Dubai Municipality / Al Muhaisnah mortuary units into an IATA zinc-lined coffin.`,
+      },
+      {
+        heading: "2. Airlines & Indian Arrival Customs (APHO) Coordination",
+        body: `Direct wide-body HUM cargo flights operate daily from **DXB / AUH** to **Delhi, Mumbai, Kochi, Hyderabad, Chennai, Bengaluru, and Ahmedabad** via Air India, Emirates SkyCargo, and IndiGo.
+Our Indian airport team files **APHO & Customs clearances prior to landing**, receives the coffin directly from cargo, and dispatches an AC Hearse Van to your home or connecting domestic flight.`,
+      },
+    ],
+    faqs: [
+      {
+        q: "How many days does dead body repatriation from Dubai to India take?",
+        a: "Most Dubai and Abu Dhabi cases are completed within 2 to 3 working days once the police clearance and death certificate are released.",
+      },
+      {
+        q: "Does Emirates or Air India carry mortal remains for free or paid cargo?",
+        a: "Air India and select carriers offer subsidized/fixed HUM cargo tariffs for Indian nationals depending on embassy assistance or employer sponsorship. Our team coordinates lowest-fare direct cargo space.",
+      },
+    ],
+    relatedLinks: [
+      { label: "International Repatriation Service", href: "/services/repatriation-services" },
+      { label: "Domestic Flight Cargo Guide", href: "/News/dead-body-transportation-by-flight-guide" },
+      { label: "Hearse Van Mumbai", href: "/hearse-van-service-in-mumbai" },
+      { label: "Hearse Van Delhi", href: "/hearse-van-service-in-delhi" },
+    ],
+  },
+  {
+    slug: "usa-to-india-dead-body-repatriation-guide",
+    title: "USA to India Dead Body Repatriation: Consular NOC, TSA Cargo & Customs Procedure",
+    metaTitle: "USA to India Dead Body Repatriation & Consulate NOC",
+    metaDescription: "Bring mortal remains from USA to India cleanly. Consulate NOC, funeral home embalming, TSA cargo & APHO customs. Call +91 95553 25902.",
+    publishedDate: "2026-12-01",
+    author: "Bharat Global Repatriation Cell",
+    category: "International Repatriation",
+    readTime: "7 min read",
+    quickAnswer:
+      "Transporting mortal remains from the USA to India takes 3 to 5 business days and requires a State/County Certified Death Certificate, Apostille/Funeral Home Embalming & Non-Contagious Disease Letter, Indian Embassy/Consulate (NY, Chicago, SF, Houston, Atlanta, DC) NOC, and Indian APHO customs clearance.",
+    summary:
+      "Essential guidance for NRI families coordinating emergency mortal remains transport from major US hubs (JFK, EWR, ORD, SFO, IAH, ATL) back to any city or village in India.",
+    contentSections: [
+      {
+        heading: "1. US Funeral Home, Vital Records & Indian Consulate Approvals",
+        body: `In the United States, only a licensed US funeral director can receive remains from a hospital/coroner and book TSA-cleared Known Shipper international air cargo:
+- **County/State Death Certificate & Burial-Transit Permit**: Obtained from local vital records.
+- **Notarized Embalming & Zinc-Liner Sealing Affidavit**: Confirming preservative fluid compliance and hermetic sealing.
+- **Indian Consulate NOC**: Submitted via VFS / Consulate portal (Washington DC, New York, Chicago, San Francisco, Houston, or Atlanta) alongside Indian Passport cancellation or OCI card copy.`,
+      },
+      {
+        heading: "2. Arrival Handover at Indian Airports & Onward Domestic Transit",
+        body: `Flights arriving at **Delhi (DEL)**, **Mumbai (BOM)**, **Bengaluru (BLR)**, **Hyderabad (HYD)**, or **Chennai (MAA)** undergo Customs & **APHO (Airport Health Organization)** clearance.
+Our ground team receives the coffin at the cargo complex, clears paperwork smoothly, and provides either an interstate AC Hearse Van or onward domestic flight booking to your ancestral hometown.`,
+      },
+    ],
+    faqs: [
+      {
+        q: "Can cremated ashes (urn) be carried from the USA to India in cabin baggage?",
+        a: "Yes. Cremated ashes inside a TSA-scannable non-metallic wooden/biodegradable urn with the Cremation Certificate and Death Certificate can be carried on board by a traveling relative, or shipped via certified cargo.",
+      },
+      {
+        q: "How does Bharat Air Ambulance assist once the flight lands in India?",
+        a: "We handle end-to-end APHO & Customs documentation at Delhi, Mumbai, Bangalore, Hyderabad, or Chennai, supply a 24/7 Hearse Van or connecting domestic flight, and coordinate final cremation or Asthi Visarjan.",
+      },
+    ],
+    relatedLinks: [
+      { label: "International Repatriation Service", href: "/services/repatriation-services" },
+      { label: "Domestic Flight Cargo Guide", href: "/News/dead-body-transportation-by-flight-guide" },
+      { label: "Asthi Visarjan Haridwar", href: "/asthi-visarjan-services-in-haridwar" },
+      { label: "Funeral Services Bangalore", href: "/funeral-services-in-bangalore" },
+    ],
+  },
+  {
+    slug: "uk-canada-to-india-dead-body-repatriation-guide",
+    title: "UK & Canada to India Dead Body Repatriation: Coroner Release, HCI NOC & Cargo Steps",
+    metaTitle: "UK & Canada to India Dead Body Transport & HCI NOC",
+    metaDescription: "Repatriate mortal remains from UK or Canada to Delhi, Punjab & Gujarat. Coroner clearance, HCI NOC & APHO customs. Call +91 95553 25902.",
+    publishedDate: "2026-12-01",
+    author: "Bharat Global Repatriation Cell",
+    category: "International Repatriation",
+    readTime: "6 min read",
+    quickAnswer:
+      "Repatriation from the UK or Canada to India requires a Coroner's Out-of-Country/Transit Permit, Certified Embalming & Non-Infectious Declaration, High Commission of India (London, Birmingham, Ottawa, Toronto, Vancouver) NOC, and Indian APHO customs clearance upon landing in Delhi, Amritsar, Ahmedabad, or Mumbai.",
+    summary:
+      "Clear legal and cargo coordination guide for families repatriating loved ones from the United Kingdom (London Heathrow, Manchester) or Canada (Toronto, Vancouver) back to Punjab, Gujarat, Delhi NCR, and all Indian states.",
+    contentSections: [
+      {
+        heading: "1. UK & Canada Coroner / Registrar & High Commission Formalities",
+        body: `- **United Kingdom (UK)**: Requires Coroner's Certificate for Removal Out of England/Wales (Form 104 / Free from Infection certificate), certified zinc-lined coffin embalming, and High Commission of India (London / Birmingham / Edinburgh) NOC.
+- **Canada**: Requires Provincial Statement of Death, Burial/Removal Permit, Embalming Certificate, and Consulate General of India (Toronto / Vancouver / Ottawa) repatriation NOC.`,
+      },
+      {
+        heading: "2. Seamless Arrival in Delhi, Amritsar, Ahmedabad & Pan-India Transfer",
+        body: `Upon landing at **New Delhi (DEL)**, **Mumbai (BOM)**, **Ahmedabad (AMD)**, or **Amritsar (ATQ)**, our local team clears Indian Customs and APHO formalities without forcing grieving relatives to wait hours at the cargo terminal, followed by direct AC hearse transport to your hometown.`,
+      },
+    ],
+    faqs: [
+      {
+        q: "How long does UK or Canada dead body repatriation to India take?",
+        a: "Typically 3 to 5 working days after Coroner / Registrar release, depending on airline HUM cargo availability to Delhi, Mumbai, Ahmedabad, or Amritsar.",
+      },
+    ],
+    relatedLinks: [
+      { label: "International Repatriation Service", href: "/services/repatriation-services" },
+      { label: "Funeral Services Ahmedabad", href: "/cremation-services-in-ahmedabad" },
+      { label: "Hearse Van Chandigarh", href: "/hearse-van-service-in-chandigarh" },
+      { label: "Domestic Flight Cargo Guide", href: "/News/dead-body-transportation-by-flight-guide" },
+    ],
+  },
+  {
+    slug: "igi-airport-delhi-dead-body-cargo-apho-clearance-guide",
+    title: "IGI Airport Delhi (DEL) Dead Body Cargo & International APHO Clearance Guide",
+    metaTitle: "IGI Airport Delhi Dead Body Cargo & APHO Clearance",
+    metaDescription: "24/7 dead body flight cargo booking & APHO customs clearance at IGI Airport Delhi (DEL). IndiGo/Air India & AC Hearse. Call +91 95553 25902.",
+    publishedDate: "2026-12-01",
+    author: "Bharat Airport Cargo Desk",
+    category: "Delhi Airport Cargo",
+    readTime: "6 min read",
+    quickAnswer:
+      "Operating 5 minutes from Indira Gandhi International Airport (DEL) Air Cargo Terminal in New Delhi, Bharat Air Ambulance handles 24/7 domestic HUM flight bookings (IndiGo, Air India, SpiceJet), certified embalming, airtight zinc-coffin sealing, Police NOC, and incoming international APHO customs clearances.",
+    summary:
+      "Complete step-by-step protocol for families transferring mortal remains into or out of Indira Gandhi International Airport (DEL) Air Cargo Complex in New Delhi.",
+    comparisonTable: {
+      heading: "IGI Airport (DEL) & Mahipalpur Cargo Desk Turnaround Timeline",
+      columns: ["Step / Clearance", "Location", "Estimated Time", "Handled By Bharat Team"],
+      rows: [
+        ["Hospital Pickup & Mortuary Van", "AIIMS, Safdarjung, Max, Apollo, Gurgaon", "15–30 Mins", "24/7 Mahipalpur Dispatch"],
+        ["Embalming & Sealed Zinc Coffin", "Authorized Delhi Embalming Centers", "1.5–2.5 Hours", "Doctor Certificate + IATA Coffin"],
+        ["Police NOC & Airway Bill", "Local Police Station & DEL Cargo Complex", "1–2 Hours", "Full Consignment Documentation"],
+        ["International Arrival (APHO + Customs)", "IGI Airport Terminal 3 / Cargo Bay", "45–90 Mins", "Pre-Arrival Clearance & Hearse"],
+      ],
+    },
+    contentSections: [
+      {
+        heading: "1. Domestic Departures from IGI Airport (DEL) Cargo Terminal",
+        body: `Whether the passing occurred at AIIMS New Delhi, Safdarjung Hospital, Medanta Gurgaon, Max Saket, or home in Delhi NCR, our Mahipalpur team coordinates same-day HUM (Human Remains) flight departures to **Patna, Lucknow, Kolkata, Mumbai, Bangalore, Hyderabad, Chennai, Guwahati, Ranchi, Jaipur, and all Indian airports**:
+- **5-Minute Proximity to Cargo Gate**: Zero highway delays when closing cargo acceptance windows (4 hours pre-flight).
+- **Direct Ramp & X-Ray Assistance**: Experienced airport cargo staff escorts the sealed coffin through customs and security screening.`,
+      },
+      {
+        heading: "2. International Arrivals & APHO Clearance at Delhi Airport",
+        body: `When mortal remains arrive from **Dubai (UAE), USA, UK, Canada, Singapore, or Europe** into Delhi (DEL), families face strict **Airport Health Organization (APHO)** and Customs cargo formalities.
+Our Mahipalpur command office prepares documents in advance, clears customs swiftly, and dispatches an **intercity AC Mortuary Ambulance** straight to Uttar Pradesh, Bihar, Haryana, Punjab, Rajasthan, Uttarakhand, or Himachal Pradesh — or connects onto the next domestic flight.`,
+      },
+    ],
+    faqs: [
+      {
+        q: "Where is Bharat Air Ambulance's Delhi office located?",
+        a: "Our main command office is in Mahipalpur Extension, New Delhi (110037) on NH-48 — just 5 minutes from IGI Airport Terminal 3 and the Air Cargo Terminal.",
+      },
+      {
+        q: "How fast can you receive a dead body arriving at IGI Airport Delhi?",
+        a: "Because our hub is in Mahipalpur beside DEL Cargo Terminal, our team and AC Hearse Van reach the cargo terminal in 5–10 minutes and complete APHO/customs clearance in 45–90 minutes.",
+      },
+    ],
+    relatedLinks: [
+      { label: "Body Transport India", href: "/dead-body-transportation-in-india" },
+      { label: "IGI Airport Cargo Delhi", href: "/dead-body-transportation-in-igi-airport-delhi" },
+      { label: "Delhi Airport Cargo", href: "/dead-body-transportation-in-delhi-airport" },
+      { label: "Domestic Flight Cost Guide", href: "/News/dead-body-transportation-by-flight-guide" },
+    ],
+  },
+  {
+    slug: "dead-body-transport-by-road-train-vs-flight-india",
+    title: "Dead Body Transport by Road Ambulance vs Train vs Flight in India: Cost & Time Comparison",
+    metaTitle: "Dead Body Transport: Road Ambulance vs Flight vs Train Cost",
+    metaDescription: "Compare AC Mortuary Ambulance vs Flight Cargo vs Train for intercity dead body transfer in India. Check cost, time & NOC rules. Call +91 95553 25902.",
+    publishedDate: "2026-12-01",
+    author: "Bharat Medical Operations Team",
+    category: "Intercity Body Transfer",
+    readTime: "6 min read",
+    quickAnswer:
+      "For distances under 600–800 km (e.g., Delhi to Jaipur, Lucknow, Chandigarh, Agra, Dehradun), a dedicated AC Mortuary Ambulance is fastest and cheapest (door-to-door without airport wait). For distances above 800 km (e.g., Delhi to Patna, Mumbai, Bangalore, Guwahati, Kolkata), Commercial Flight Cargo (IndiGo/Air India) saves 15–30 hours.",
+    summary:
+      "Unsure whether to transport a deceased loved one across Indian states by AC Ambulance, Airline Flight Cargo, or Train? Use this transparent cost, speed, and paperwork comparison.",
+    comparisonTable: {
+      heading: "Road Ambulance vs. Flight Cargo vs. Train Parcel Comparison",
+      columns: ["Transport Mode", "Best Distance Range", "Door-to-Door Time", "Mandatory Paperwork"],
+      rows: [
+        ["AC Mortuary Road Ambulance", "Up to 800 km (Same / Neighboring State)", "4 – 14 Hours Direct", "Hospital Death Cert + Local Police Permission"],
+        ["Domestic Flight Cargo (HUM)", "800+ km (Metro to Metro / Pan-India)", "5 – 8 Hours (Incl. Airport Window)", "Death Cert + Embalming + Zinc Coffin + Police NOC"],
+        ["Indian Railways Brake Van (VPU)", "600 – 1,500 km Budget Option", "14 – 36 Hours", "Death Cert + Embalming + Wooden Box + Station Master NOC"],
+      ],
+    },
+    contentSections: [
+      {
+        heading: "1. When to Choose Intercity AC Mortuary Ambulance",
+        body: `Road transport is the most flexible, hassle-free option from **Delhi NCR & Mahipalpur** to nearby states (**Uttar Pradesh, Haryana, Punjab, Rajasthan, Uttarakhand, Himachal Pradesh, Madhya Pradesh**):
+- **Zero Airport Lead Time**: Dispatches directly from the hospital bedside in 15–30 minutes straight to your ancestral village or cremation ghat.
+- **No Embalming Delays for Short Trips**: With our mobile freezer-equipped AC mortuary vans, family members (2–6 passengers) can travel alongside comfortably.`,
+      },
+      {
+        heading: "2. When to Choose Domestic Flight Cargo (Air Transfer)",
+        body: `For long-haul intercity transfers (e.g., **Delhi to Bihar/Patna/Darbhanga, Assam/Guwahati, West Bengal/Kolkata, Maharashtra, Karnataka, Tamil Nadu, Kerala**), air cargo prevents multi-day road fatigue:
+- Airlines carry the airtight zinc-lined coffin at controlled pressure.
+- Our destination team picks up the coffin at the arrival airport and delivers it via hearse van right to the family home.`,
+      },
+    ],
+    faqs: [
+      {
+        q: "Which is cheaper between Road Ambulance and Flight for dead body transfer?",
+        a: "For routes under 600–700 km, AC Ambulance is significantly cheaper and faster door-to-door because there are no airport cargo, airway bill, or zinc-coffin costs. Beyond 800–1,000 km, Flight Cargo often matches or beats multi-day road ambulance costs while saving a full day.",
+      },
+      {
+        q: "Can you transport a dead body from Delhi to Bihar, UP, Rajasthan, or Uttarakhand by ambulance?",
+        a: "Yes. From our Mahipalpur, New Delhi base, we operate 24/7 intercity AC mortuary ambulances and freezer-box vans directly to Lucknow, Varanasi, Prayagraj, Patna, Jaipur, Haridwar, Dehradun, Chandigarh, Amritsar, and all districts.",
+      },
+    ],
+    relatedLinks: [
+      { label: "Dead Body Transportation Service", href: "/services/dead-body-transportation" },
+      { label: "IGI Airport Cargo & APHO Guide", href: "/News/igi-airport-delhi-dead-body-cargo-apho-clearance-guide" },
+      { label: "Flight Cargo Cost Breakdown", href: "/News/dead-body-transportation-by-flight-guide" },
+      { label: "Body Transfer Delhi", href: "/dead-body-transportation-in-delhi" },
+      { label: "Body Transfer Patna", href: "/dead-body-transportation-in-patna" },
+    ],
+  },
 ];
 
 export const getGuideBySlug = (slug) => {

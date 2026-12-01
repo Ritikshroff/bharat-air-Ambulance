@@ -6,6 +6,9 @@ export const metadata = {
   title: "About Us | Bharat Air Ambulance & Funeral Services",
   description:
     "Learn about our 15-year legacy under founder Pradeep Verma. Dedicated to compassionate global repatriation and dignified medical transportation from India.",
+  alternates: {
+    canonical: "https://bhartiyanairambulanceservices.in/about",
+  },
 };
 
 const About = () => {

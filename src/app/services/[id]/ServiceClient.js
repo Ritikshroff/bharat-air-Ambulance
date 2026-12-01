@@ -1,5 +1,5 @@
 "use client";
-import React from "react";
+import React, { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -9,9 +9,17 @@ import {
   FaWhatsapp,
 } from "react-icons/fa";
 import Statistics from "@/components/Statistics";
-import { trackCallClick, trackWhatsAppClick } from "@/utils/analytics";
+import { trackCallClick, trackWhatsAppClick, trackFormSubmit } from "@/utils/analytics";
 
 const ServiceClient = ({ service }) => {
+  const [quoteData, setQuoteData] = useState({
+    name: "",
+    phone: "",
+    requirements: "",
+  });
+  const [quoteStatus, setQuoteStatus] = useState("idle"); // idle | submitting | succeeded | error
+  const [quoteError, setQuoteError] = useState("");
+
   if (!service) {
     return (
       <div className="min-h-screen flex items-center justify-center bg-medical-grey">
@@ -29,6 +37,43 @@ const ServiceClient = ({ service }) => {
       </div>
     );
   }
+
+  const handleQuoteSubmit = async (e) => {
+    e.preventDefault();
+    setQuoteStatus("submitting");
+    setQuoteError("");
+
+    try {
+      const response = await fetch("/api/lead", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          ...quoteData,
+          service: service.name,
+          source: `Service Sidebar Quote (${service.id})`,
+          pagePath: typeof window !== "undefined" ? window.location.pathname : `/services/${service.id}`,
+        }),
+      });
+
+      const data = await response.json();
+      if (!response.ok || !data.ok) {
+        throw new Error(data.error || "Unable to submit quote request.");
+      }
+
+      setQuoteStatus("succeeded");
+      // Fire generate_lead strictly after verified API submission
+      trackFormSubmit("Service Sidebar Quote Form", {
+        service_name: service.name,
+      });
+    } catch (err) {
+      setQuoteStatus("error");
+      setQuoteError(err.message || "Submission failed. Please call +91 95553 25902.");
+    }
+  };
+
+  const whatsappQuoteMsg = encodeURIComponent(
+    `Hello Bharat Emergency Team, I need pricing/availability for ${service.name}.\nName: ${quoteData.name}\nPhone: ${quoteData.phone}\nDetails: ${quoteData.requirements}`
+  );
 
   return (
     <div className="bg-white min-h-screen">
@@ -53,14 +98,14 @@ const ServiceClient = ({ service }) => {
             </div>
             <div className="flex flex-col sm:flex-row gap-4 justify-end">
               <a
-                href="tel:+918882383902"
+                href="tel:+919555325902"
                 onClick={() => trackCallClick(service.name, "Pan-India")}
                 className="bg-medical-red hover:bg-medical-red-dark text-white px-8 py-5 rounded-2xl font-black text-xl flex items-center justify-center gap-3 shadow-2xl transition-all"
               >
                 <FaPhoneAlt /> CALL 24/7
               </a>
               <a
-                href="https://wa.me/918882383902"
+                href="https://wa.me/919555325902"
                 onClick={() => trackWhatsAppClick(service.name, "Pan-India")}
                 className="bg-green-500 hover:bg-green-600 text-white px-8 py-5 rounded-2xl font-black text-xl flex items-center justify-center gap-3 shadow-2xl transition-all"
               >
@@ -93,7 +138,7 @@ const ServiceClient = ({ service }) => {
               </p>
 
               <h3 className="text-2xl font-black text-medical-dark mb-8">
-                Key Features & Standards
+                Key Features &amp; Standards
               </h3>
               <div className="grid sm:grid-cols-2 gap-6">
                 {service.features.map((feature, idx) => (
@@ -123,7 +168,7 @@ const ServiceClient = ({ service }) => {
                   <li className="flex items-center gap-3">
                     <div className="w-2 h-2 bg-medical-red rounded-full"></div>
                     <span className="font-bold">
-                      Compliant with DGCA & International Aviation Norms
+                      Compliant with DGCA &amp; International Aviation Norms
                     </span>
                   </li>
                   <li className="flex items-center gap-3">
@@ -153,30 +198,70 @@ const ServiceClient = ({ service }) => {
                   an estimate within minutes.
                 </p>
 
-                <form className="space-y-4">
-                  <input
-                    type="text"
-                    placeholder="Your Name"
-                    className="w-full p-4 bg-medical-grey rounded-2xl border-none outline-none focus:ring-2 focus:ring-medical-blue"
-                  />
-                  <input
-                    type="tel"
-                    placeholder="Phone Number"
-                    className="w-full p-4 bg-medical-grey rounded-2xl border-none outline-none focus:ring-2 focus:ring-medical-blue"
-                  />
-                  <textarea
-                    rows="3"
-                    placeholder="Requirement Details"
-                    className="w-full p-4 bg-medical-grey rounded-2xl border-none outline-none focus:ring-2 focus:ring-medical-blue resize-none"
-                  ></textarea>
-                  <button className="w-full py-5 bg-medical-blue text-white rounded-2xl font-black text-lg shadow-lg hover:bg-medical-blue-dark transition-all">
-                    Check Availability
-                  </button>
-                </form>
+                {quoteStatus === "succeeded" ? (
+                  <div className="p-6 bg-green-50 text-green-800 rounded-2xl border border-green-100 text-center space-y-4">
+                    <p className="font-black text-lg">Availability Request Received ✓</p>
+                    <p className="text-xs text-green-700">
+                      Our coordinator will call you back shortly with exact {service.name} pricing.
+                    </p>
+                    <a
+                      href={`https://wa.me/919555325902?text=${whatsappQuoteMsg}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={() => trackWhatsAppClick(`${service.name} (Quote Confirmation)`, "Pan-India")}
+                      className="w-full py-3 bg-green-600 hover:bg-green-700 text-white rounded-xl font-bold text-sm flex items-center justify-center gap-2 transition-colors"
+                    >
+                      <FaWhatsapp size={18} /> Instant WhatsApp Estimate
+                    </a>
+                  </div>
+                ) : (
+                  <form className="space-y-4" onSubmit={handleQuoteSubmit}>
+                    {quoteStatus === "error" && (
+                      <div className="p-3 bg-red-50 text-red-700 rounded-xl text-xs font-semibold">
+                        {quoteError}
+                      </div>
+                    )}
+                    <input
+                      type="tel"
+                      inputMode="tel"
+                      autoComplete="tel"
+                      name="phone"
+                      value={quoteData.phone}
+                      onChange={(e) => setQuoteData((p) => ({ ...p, phone: e.target.value }))}
+                      placeholder="Phone Number *"
+                      required
+                      className="w-full p-4 bg-medical-grey rounded-2xl border-none outline-none focus:ring-2 focus:ring-medical-blue"
+                    />
+                    <input
+                      type="text"
+                      autoComplete="name"
+                      name="name"
+                      value={quoteData.name}
+                      onChange={(e) => setQuoteData((p) => ({ ...p, name: e.target.value }))}
+                      placeholder="Your Name (Optional)"
+                      className="w-full p-4 bg-medical-grey rounded-2xl border-none outline-none focus:ring-2 focus:ring-medical-blue"
+                    />
+                    <textarea
+                      name="requirements"
+                      value={quoteData.requirements}
+                      onChange={(e) => setQuoteData((p) => ({ ...p, requirements: e.target.value }))}
+                      rows="2"
+                      placeholder="City / Route Details (Optional)"
+                      className="w-full p-4 bg-medical-grey rounded-2xl border-none outline-none focus:ring-2 focus:ring-medical-blue resize-none"
+                    ></textarea>
+                    <button
+                      type="submit"
+                      disabled={quoteStatus === "submitting"}
+                      className="w-full py-5 bg-medical-blue text-white rounded-2xl font-black text-lg shadow-lg hover:bg-medical-blue-dark transition-all disabled:opacity-60"
+                    >
+                      {quoteStatus === "submitting" ? "Checking..." : "Check Availability"}
+                    </button>
+                  </form>
+                )}
 
                 <div className="mt-10 pt-8 border-t border-gray-100 flex items-center justify-between">
                   <a
-                    href="tel:+918882383902"
+                    href="tel:+919555325902"
                     onClick={() => trackCallClick(`${service.name} (Sidebar Quote)`, "Pan-India")}
                     className="group flex items-center justify-between w-full"
                   >
@@ -185,7 +270,7 @@ const ServiceClient = ({ service }) => {
                         Emergency Help
                       </p>
                       <p className="text-xl font-black text-medical-red group-hover:underline">
-                        +9188823 83902
+                        +9195553 25902
                       </p>
                     </div>
                     <FaPhoneAlt className="text-2xl text-medical-red animate-pulse" />

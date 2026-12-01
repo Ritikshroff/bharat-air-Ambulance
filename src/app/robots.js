@@ -3,7 +3,7 @@ export default function robots() {
     rules: {
       userAgent: "*",
       allow: "/",
-      disallow: "/private/",
+      disallow: ["/private/", "/admin/", "/api/"],
     },
     sitemap: "https://bhartiyanairambulanceservices.in/sitemap.xml",
   };

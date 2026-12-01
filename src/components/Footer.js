@@ -1,9 +1,8 @@
 import React from "react";
+import Link from "next/link";
 import {
-  FaFacebookF,
-  FaInstagram,
-  FaTwitter,
-  FaYoutube,
+  FaWhatsapp,
+  FaBookOpen,
   FaPhoneAlt,
   FaEnvelope,
   FaMapMarkerAlt,
@@ -32,17 +31,36 @@ const Footer = () => {
               a trusted lifeline for families worldwide.
             </p>
             <div className="flex space-x-4">
-              {[FaFacebookF, FaInstagram, FaTwitter, FaYoutube].map(
-                (Icon, idx) => (
-                  <a
-                    key={idx}
-                    href="#"
-                    className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-medical-red transition-colors"
-                  >
-                    <Icon />
-                  </a>
-                ),
-              )}
+              <a
+                href="tel:+919555325902"
+                aria-label="Call 24/7 Emergency Helpline"
+                className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-medical-red transition-colors"
+              >
+                <FaPhoneAlt />
+              </a>
+              <a
+                href="https://wa.me/919555325902"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="WhatsApp 24/7 Emergency Desk"
+                className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-green-600 transition-colors"
+              >
+                <FaWhatsapp />
+              </a>
+              <a
+                href="mailto:info@bhartiyanairambulanceservices.in"
+                aria-label="Email Emergency Support"
+                className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-medical-blue transition-colors"
+              >
+                <FaEnvelope />
+              </a>
+              <Link
+                href="/News"
+                aria-label="Emergency Guides and Procedures"
+                className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-medical-red transition-colors"
+              >
+                <FaBookOpen />
+              </Link>
             </div>
           </div>
 
@@ -79,11 +97,11 @@ const Footer = () => {
                   Our Work
                 </a>
               </li>
-              {/* <li>
-                <a href="/news" className="hover:text-white transition-colors">
-                  News & Updates
+              <li>
+                <a href="/News" className="hover:text-white transition-colors">
+                  Emergency Guides & Cost
                 </a>
-              </li> */}
+              </li>
             </ul>
           </div>
 
@@ -148,7 +166,7 @@ const Footer = () => {
                 <FaPhoneAlt className="text-medical-red mt-1" />
                 <div>
                   <p className="text-white font-bold">24/7 Helpline</p>
-                  <p>+9188823 83902</p>
+                  <p>+9195553 25902</p>
                 </div>
               </div>
               <div className="flex gap-4">
@@ -171,6 +189,26 @@ const Footer = () => {
 
         {/* Major Services & Cities - Crawlable Internal Linking Matrix */}
         <div className="border-t border-white/10 pt-12 mb-16 space-y-8">
+          <div>
+            <h4 className="text-sm font-bold text-white uppercase tracking-wider mb-4">
+              Dead Body Transfer by Flight Cargo &amp; Intercity Ambulance (India &amp; Airport Hubs)
+            </h4>
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-y-2 gap-x-4 text-xs text-gray-400">
+              <a href="/dead-body-transportation-in-india" className="hover:text-medical-red transition-colors">Body Transfer in India</a>
+              <a href="/dead-body-transportation-in-igi-airport-delhi" className="hover:text-medical-red transition-colors">IGI Airport Delhi Cargo</a>
+              <a href="/dead-body-transportation-in-delhi-airport" className="hover:text-medical-red transition-colors">Delhi Airport Cargo</a>
+              <a href="/dead-body-transportation-in-delhi-ncr" className="hover:text-medical-red transition-colors">Body Transfer Delhi NCR</a>
+              <a href="/dead-body-transportation-in-delhi" className="hover:text-medical-red transition-colors">Body Transfer Delhi</a>
+              <a href="/dead-body-transportation-in-gurgaon" className="hover:text-medical-red transition-colors">Body Transfer Gurgaon</a>
+              <a href="/dead-body-transportation-in-noida" className="hover:text-medical-red transition-colors">Body Transfer Noida</a>
+              <a href="/dead-body-transportation-in-mumbai" className="hover:text-medical-red transition-colors">Body Transfer Mumbai</a>
+              <a href="/dead-body-transportation-in-bangalore" className="hover:text-medical-red transition-colors">Body Transfer Bangalore</a>
+              <a href="/dead-body-transportation-in-hyderabad" className="hover:text-medical-red transition-colors">Body Transfer Hyderabad</a>
+              <a href="/dead-body-transportation-in-chennai" className="hover:text-medical-red transition-colors">Body Transfer Chennai</a>
+              <a href="/dead-body-transportation-in-patna" className="hover:text-medical-red transition-colors">Body Transfer Patna</a>
+            </div>
+          </div>
+
           <div>
             <h4 className="text-sm font-bold text-white uppercase tracking-wider mb-4">
               Air Ambulance Services Across India
@@ -271,6 +309,24 @@ const Footer = () => {
             </div>
           </div>
 
+          <div>
+            <h4 className="text-sm font-bold text-white uppercase tracking-wider mb-4">
+              Emergency Procedures, Flight Cargo & NRI Repatriation Guides
+            </h4>
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-y-2 gap-x-4 text-xs text-gray-400">
+              <a href="/News/dead-body-transportation-by-flight-guide" className="hover:text-medical-red transition-colors">Dead Body Transport by Flight Cost</a>
+              <a href="/News/igi-airport-delhi-dead-body-cargo-apho-clearance-guide" className="hover:text-medical-red transition-colors">IGI Airport Delhi Cargo &amp; APHO Guide</a>
+              <a href="/News/dead-body-transport-by-road-train-vs-flight-india" className="hover:text-medical-red transition-colors">Road vs Train vs Flight Body Transfer</a>
+              <a href="/News/cremation-grounds-delhi-ncr-list-timings" className="hover:text-medical-red transition-colors">Delhi NCR Cremation Grounds &amp; Timings</a>
+              <a href="/News/dead-body-freezer-box-at-home-guide" className="hover:text-medical-red transition-colors">Freezer Box at Home Usage & FAQs</a>
+              <a href="/News/international-repatriation-mortal-remains-india" className="hover:text-medical-red transition-colors">International Repatriation Checklist</a>
+              <a href="/News/uae-dubai-to-india-dead-body-repatriation-guide" className="hover:text-medical-red transition-colors">Dubai / UAE to India Repatriation</a>
+              <a href="/News/usa-to-india-dead-body-repatriation-guide" className="hover:text-medical-red transition-colors">USA to India Dead Body Transport</a>
+              <a href="/News/uk-canada-to-india-dead-body-repatriation-guide" className="hover:text-medical-red transition-colors">UK & Canada to India Repatriation</a>
+              <a href="/News" className="hover:text-medical-red transition-colors font-semibold text-white/80">All Emergency Guides →</a>
+            </div>
+          </div>
+
           <p className="mt-4 text-[10px] text-gray-500">
             * 24/7 dedicated command center coordination serving all 50+ major cities and towns across India.
           </p>
@@ -278,7 +334,7 @@ const Footer = () => {
 
         <div className="pt-10 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
           <p className="text-gray-500 text-xs">
-            © 2024 Bharat Air Ambulance and Funeral Services. All Rights
+            © 2026 Bharat Air Ambulance and Funeral Services. All Rights
             Reserved.
           </p>
           <div className="flex items-center gap-6">
@@ -292,12 +348,12 @@ const Footer = () => {
             />
           </div>
           <div className="flex gap-6 text-xs text-gray-500">
-            <a href="#" className="hover:text-white">
+            <Link href="/privacy-policy" className="hover:text-white transition-colors">
               Privacy Policy
-            </a>
-            <a href="#" className="hover:text-white">
+            </Link>
+            <Link href="/terms-of-service" className="hover:text-white transition-colors">
               Terms of Service
-            </a>
+            </Link>
           </div>
         </div>
       </div>

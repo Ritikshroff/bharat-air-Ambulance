@@ -50,15 +50,15 @@ export async function generateMetadata({ params }) {
   const cityName = cityData.name;
 
   return {
-    title: `${service.name} in ${cityName} (${service.hindiName?.split(" ")[0] || ""}) | 24/7 Verified Support`,
-    description: `Best 24/7 ${service.name} in ${cityName}. Fast dispatch across ${cityData.zones?.slice(0, 2).join(", ") || cityName}, verified fleet, transparent pricing. Call +91 88823 83902.`,
+    title: `${service.name} in ${cityName} | 24/7 Fast Dispatch`,
+    description: `24/7 ${service.name} in ${cityName} (${cityData.zones?.slice(0, 2).join(", ") || cityName}). 15-30 min dispatch & transparent rates. Call +91 95553 25902.`,
     keywords: `${service.name.toLowerCase()} in ${cityName}, ${service.name.toLowerCase()} near me, ${service.alternateNames ? service.alternateNames.join(", ") : ""}, 24/7 ${cityName} ${service.name.toLowerCase()}, emergency ${service.name.toLowerCase()} contact ${cityName}`,
     alternates: {
       canonical: `https://bhartiyanairambulanceservices.in/${fullSlug}`,
     },
     openGraph: {
-      title: `${service.name} in ${cityName} | Bharat Emergency Logistics`,
-      description: `Immediate 24/7 ${service.name} in ${cityName}. Fast dispatch within 15-30 minutes. Contact emergency team now.`,
+      title: `${service.name} in ${cityName} | 24/7 Bharat Dispatch`,
+      description: `Immediate 24/7 ${service.name} in ${cityName}. Fast dispatch within 15-30 minutes. Call +91 95553 25902.`,
       url: `https://bhartiyanairambulanceservices.in/${fullSlug}`,
       type: "website",
       images: [{ url: service.imgSrc || "/images/slide1.jpg" }],
@@ -98,7 +98,8 @@ export default function DynamicProgrammaticLandingPage({ params }) {
         ],
         description: `24/7 Emergency ${service.name} (${service.hindiName || ""}) in ${cityName}. 15-30 minute dispatch, transparent pricing, hospital & cremation ground coordination.`,
         url: `https://bhartiyanairambulanceservices.in/${fullSlug}`,
-        telephone: "+918882383902",
+        image: `https://bhartiyanairambulanceservices.in${service.imgSrc || "/images/slide1.jpg"}`,
+        telephone: "+919555325902",
         priceRange: "₹₹",
         openingHoursSpecification: [
           {
@@ -135,7 +136,7 @@ export default function DynamicProgrammaticLandingPage({ params }) {
           "@type": "Organization",
           name: "Bharat Air Ambulance and Funeral Logistics",
           url: "https://bhartiyanairambulanceservices.in",
-          telephone: "+918882383902",
+          telephone: "+919555325902",
         },
       },
       {
@@ -264,16 +265,16 @@ export default function DynamicProgrammaticLandingPage({ params }) {
 
               <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start max-w-md mx-auto lg:mx-0">
                 <TrackedCallLink
-                  href="tel:+918882383902"
+                  href="tel:+919555325902"
                   serviceName={service.name}
                   cityName={cityName}
                   className="flex items-center justify-center gap-3 bg-white text-medical-blue hover:bg-medical-red hover:text-white px-8 py-4 md:py-5 rounded-2xl font-black text-lg md:text-xl transition-all shadow-2xl active:scale-95 group w-full sm:w-auto"
                 >
                   <FaPhoneAlt className="group-hover:rotate-12 transition-transform text-medical-red group-hover:text-white" />
-                  +91-88823 83902
+                  +91-95553 25902
                 </TrackedCallLink>
                 <TrackedWhatsAppLink
-                  href={`https://wa.me/918882383902?text=${whatsappMessage}`}
+                  href={`https://wa.me/919555325902?text=${whatsappMessage}`}
                   serviceName={service.name}
                   cityName={cityName}
                   className="flex items-center justify-center gap-3 bg-green-500 hover:bg-green-600 text-white px-8 py-4 md:py-5 rounded-2xl font-black text-lg md:text-xl transition-all shadow-2xl active:scale-95 w-full sm:w-auto"
@@ -362,7 +363,7 @@ export default function DynamicProgrammaticLandingPage({ params }) {
               </div>
               <div className="p-3 bg-medical-grey rounded-xl">
                 <span className="text-gray-400 block mb-1 uppercase text-[10px]">Emergency Line</span>
-                <span className="text-medical-red text-sm font-black">+91 88823 83902</span>
+                <span className="text-medical-red text-sm font-black">+91 95553 25902</span>
               </div>
             </div>
           </div>
@@ -635,15 +636,15 @@ export default function DynamicProgrammaticLandingPage({ params }) {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <TrackedCallLink
-              href="tel:+918882383902"
+              href="tel:+919555325902"
               serviceName={service.name}
               cityName={cityName}
               className="bg-white text-medical-dark hover:bg-gray-100 px-8 py-4 rounded-2xl font-black text-lg transition-transform active:scale-95 shadow-xl flex items-center justify-center gap-3"
             >
-              <FaPhoneAlt /> Call +91 88823 83902
+              <FaPhoneAlt /> Call +91 95553 25902
             </TrackedCallLink>
             <TrackedWhatsAppLink
-              href={`https://wa.me/918882383902?text=${whatsappMessage}`}
+              href={`https://wa.me/919555325902?text=${whatsappMessage}`}
               serviceName={service.name}
               cityName={cityName}
               className="bg-green-600 hover:bg-green-700 text-white px-8 py-4 rounded-2xl font-black text-lg transition-transform active:scale-95 shadow-xl flex items-center justify-center gap-3"

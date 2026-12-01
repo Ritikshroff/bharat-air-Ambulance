@@ -72,18 +72,18 @@ const Navbar = () => {
           </Link>
 
           <a
-            href="tel:+918882383902"
+            href="tel:+919555325902"
             onClick={() => trackCallClick("Navbar Header", "Pan-India")}
             className="bg-medical-red hover:bg-medical-red-dark text-white px-6 py-2.5 rounded-full font-bold shadow-md transition-all transform hover:scale-105 flex items-center gap-2"
           >
-            <span className="animate-pulse">●</span> EMERGENCY: +9188823 83902
+            <span className="animate-pulse">●</span> EMERGENCY: +9195553 25902
           </a>
         </div>
 
         {/* Mobile Menu Button */}
         <div className="flex items-center gap-4 lg:hidden">
           <a
-            href="tel:+918882383902"
+            href="tel:+919555325902"
             onClick={() => trackCallClick("Navbar Mobile Header Icon", "Pan-India")}
             className="bg-medical-red text-white p-2.5 rounded-full shadow-md"
           >
@@ -213,7 +213,7 @@ const Navbar = () => {
 
               <div className="pt-6 gap-4 flex flex-col">
                 <a
-                  href="tel:+918882383902"
+                  href="tel:+919555325902"
                   onClick={() => trackCallClick("Navbar Mobile Drawer", "Pan-India")}
                   className="bg-medical-red text-white text-center py-4 rounded-xl font-bold flex items-center justify-center gap-2"
                 >
@@ -227,7 +227,7 @@ const Navbar = () => {
                   Emergency Call
                 </a>
                 <a
-                  href="https://wa.me/918882383902"
+                  href="https://wa.me/919555325902"
                   onClick={() => trackWhatsAppClick("Navbar Mobile Drawer", "Pan-India")}
                   className="bg-green-100 text-green-700 text-center py-4 rounded-xl font-bold flex items-center justify-center gap-2"
                 >

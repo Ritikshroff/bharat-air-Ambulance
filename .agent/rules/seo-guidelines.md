@@ -2,7 +2,7 @@
 
 1. **Title & Meta Description Rules**:
    - Every page MUST have a unique `<title>` tag under 60 characters with primary keyword + location/brand.
-   - Meta descriptions MUST be under 155 characters, include a clear value proposition, and end with a call to action (e.g., "24/7 ICU Flight Support. Call +91 88823 83902").
+   - Meta descriptions MUST be under 155 characters, include a clear value proposition, and end with a call to action (e.g., "24/7 ICU Flight Support. Call +91 95553 25902").
    - Always specify a canonical URL in `alternates: { canonical: ... }`.
 
 2. **Heading Hierarchy**:
@@ -16,8 +16,8 @@
    - Include `BreadcrumbList` schema for seamless Google crawling.
 
 4. **Mobile & Core Web Vitals (CWV)**:
-   - All emergency phone numbers must be clickable `tel:+918882383902`.
-   - WhatsApp buttons must link directly to `https://wa.me/918882383902` with pre-filled context.
+   - All emergency phone numbers must be clickable `tel:+919555325902`.
+   - WhatsApp buttons must link directly to `https://wa.me/919555325902` with pre-filled context.
    - Images must use Next.js `<Image>` or compressed formats with explicit `alt` tags.
 
 5. **Internal Linking**:

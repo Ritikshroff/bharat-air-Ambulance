@@ -10,7 +10,7 @@ const WhatsAppButton = () => {
 
   return (
     <a
-      href={`https://wa.me/918882383902?text=${draftMessage}`}
+      href={`https://wa.me/919555325902?text=${draftMessage}`}
       target="_blank"
       rel="noopener noreferrer"
       onClick={() => trackWhatsAppClick("Floating Widget", "Pan-India")}

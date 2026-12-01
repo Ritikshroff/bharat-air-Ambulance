@@ -14,10 +14,9 @@ import EmergencyStickyBar from "@/components/EmergencyStickyBar";
 
 export const metadata = {
   metadataBase: new URL("https://bhartiyanairambulanceservices.in"),
-  title:
-    "Bharat Air Ambulance | Global Medical Repatriation & Funeral Services India",
+  title: "Dead Body Transfer by Flight & Air Ambulance India (24/7)",
   description:
-    "India's premier 24/7 Air Ambulance, Dead Body Freezer Box, Hearse Van, and International Repatriation network. Fast emergency response across all Indian cities. Call +91 88823 83902.",
+    "24/7 Dead Body Transport by Flight Cargo & AC Ambulance across India & IGI Airport Delhi. ICU Air Ambulance & Hearse Van. Call +91 95553 25902.",
   keywords:
     "global air ambulance, hearse van service, dead body freezer box on rent, international repatriation india, cremation services, asthi visarjan, dead body transportation, bharat medical transport",
   openGraph: {
@@ -59,7 +58,7 @@ const globalSchema = {
       name: "Bharat Air Ambulance & Funeral Logistics",
       url: "https://bhartiyanairambulanceservices.in",
       logo: "https://bhartiyanairambulanceservices.in/images/slide1.jpg",
-      telephone: "+918882383902",
+      telephone: "+919555325902",
       email: "info@bhartiyanairambulanceservices.in",
       address: {
         "@type": "PostalAddress",
@@ -73,9 +72,24 @@ const globalSchema = {
     {
       "@type": "EmergencyService",
       "@id": "https://bhartiyanairambulanceservices.in/#emergency-service",
-      name: "Bharat 24/7 Emergency Medical Flights & Mortuary Transport",
-      telephone: "+918882383902",
+      name: "Bharat 24/7 Dead Body Flight Cargo, Air Ambulance & Mortuary Transport",
+      url: "https://bhartiyanairambulanceservices.in",
+      image: "https://bhartiyanairambulanceservices.in/images/slide1.jpg",
+      telephone: "+919555325902",
       priceRange: "₹₹",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "Mahipalpur Extension, Near IGI Airport (DEL)",
+        addressLocality: "New Delhi",
+        addressRegion: "Delhi",
+        postalCode: "110037",
+        addressCountry: "IN",
+      },
+      geo: {
+        "@type": "GeoCoordinates",
+        latitude: 28.5450,
+        longitude: 77.1205,
+      },
       openingHoursSpecification: [
         {
           "@type": "OpeningHoursSpecification",

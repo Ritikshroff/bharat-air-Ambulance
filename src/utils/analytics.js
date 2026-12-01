@@ -27,7 +27,7 @@ export const trackCallClick = (service = "General Emergency", city = "India") =>
     service_name: service,
     city_name: city,
     contact_type: "phone",
-    phone_number: "+918882383902",
+    phone_number: "+919555325902",
   });
 };
 

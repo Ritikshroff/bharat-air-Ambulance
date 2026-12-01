@@ -14,6 +14,9 @@ export const metadata = {
   title: "Our Work & Mission Impact | Bharat Air Ambulance",
   description:
     "Showcasing our 15,000+ successful international medical missions and 1,500+ family repatriations across 150+ countries. Excellence in global care.",
+  alternates: {
+    canonical: "https://bhartiyanairambulanceservices.in/ourwork",
+  },
 };
 
 const OurWork = () => {
@@ -145,12 +148,12 @@ const OurWork = () => {
           </p>
           <div className="flex flex-col sm:flex-row gap-6 justify-center">
             <TrackedCallLink
-              href="tel:+918882383902"
+              href="tel:+919555325902"
               serviceName="Our Work - Emergency Coordination"
               cityName="Pan-India"
               className="bg-medical-red px-10 py-5 rounded-2xl font-black text-xl shadow-xl hover:scale-105 transition-transform"
             >
-              CALL +9188823 83902
+              CALL +9195553 25902
             </TrackedCallLink>
             <a
               href="/services"

@@ -1,8 +1,10 @@
+import Link from "next/link";
 import HeroSection from "../components/HeroSection";
 import ServiceCards from "../components/ServiceCards";
 import Statistics from "../components/Statistics";
 import FAQ from "../components/FAQ";
 import Tetomonial from "../components/Tetomonial";
+import { TrackedCallLink } from "@/components/TrackedCTA";
 import {
   FaPhoneAlt,
   FaClock,
@@ -11,12 +13,26 @@ import {
 } from "react-icons/fa";
 
 export const metadata = {
-  title: "Bharat Air Ambulance | Emergency Medical Repatriation India",
+  title: "Dead Body Transfer by Flight & Air Ambulance India (24/7)",
   description:
-    "Global Leader in Air Ambulance & Funeral Repatriation services from India. 24/7 ICU Flight Support, International Coffin Transport & Sacred Asthi Visarjan.",
+    "24/7 Dead Body Transport by Flight Cargo & AC Ambulance across India & IGI Airport Delhi. ICU Air Ambulance & Hearse Van. Call +91 95553 25902.",
+  alternates: {
+    canonical: "https://bhartiyanairambulanceservices.in",
+  },
 };
 
 export default function Home() {
+  const globalCorridors = [
+    { label: "UAE (Dubai)", href: "/News/uae-dubai-to-india-dead-body-repatriation-guide" },
+    { label: "United Kingdom", href: "/News/uk-canada-to-india-dead-body-repatriation-guide" },
+    { label: "USA", href: "/News/usa-to-india-dead-body-repatriation-guide" },
+    { label: "Singapore", href: "/News/international-repatriation-mortal-remains-india" },
+    { label: "Canada & Europe", href: "/News/uk-canada-to-india-dead-body-repatriation-guide" },
+    { label: "Domestic Air Cargo", href: "/News/dead-body-transportation-by-flight-guide" },
+    { label: "Pan-India Hearse Van", href: "/services/hearse-van-services" },
+    { label: "Air Ambulance India", href: "/services/air-ambulance" },
+  ];
+
   return (
     <main className="bg-white">
       <HeroSection />
@@ -26,8 +42,8 @@ export default function Home() {
         <div className="container mx-auto px-4 flex items-center justify-between gap-8 md:gap-4 overflow-x-auto scrollbar-hide">
           {[
             { icon: <FaClock />, text: "24/7 Availability" },
-            { icon: <FaCheckCircle />, text: "Medical Equipment" },
-            { icon: <FaGlobeAmericas />, text: "Pan-India Support" },
+            { icon: <FaCheckCircle />, text: "ICU Medical Equipment" },
+            { icon: <FaGlobeAmericas />, text: "40+ Cities & Global Support" },
           ].map((item, idx) => (
             <div
               key={idx}
@@ -41,9 +57,15 @@ export default function Home() {
               </span>
             </div>
           ))}
-          <div className="hidden lg:flex items-center gap-3 border-l border-white/20 pl-6 h-8 font-black text-lg text-white">
-            Call: +9188823 83902
-          </div>
+          <TrackedCallLink
+            href="tel:+919555325902"
+            serviceName="Homepage Trust Bar"
+            cityName="Pan-India"
+            className="hidden lg:flex items-center gap-3 border-l border-white/20 pl-6 h-8 font-black text-lg text-white hover:text-medical-red-light transition-colors"
+          >
+            <FaPhoneAlt className="text-sm" />
+            Call: +9195553 25902
+          </TrackedCallLink>
         </div>
       </div>
 
@@ -82,12 +104,12 @@ export default function Home() {
                   {
                     step: "02",
                     title: "Logistics Sync",
-                    desc: "Coordination with global aviation authorities and hospital medical teams.",
+                    desc: "Coordination with global aviation authorities, embassies, and hospital medical teams.",
                   },
                   {
                     step: "03",
                     title: "Medical Transit",
-                    desc: "Specialized aero-medical transfer with continuous critical care monitoring.",
+                    desc: "Specialized aero-medical transfer or dignified mortal remains transit with 24/7 tracking.",
                   },
                 ].map((item, idx) => (
                   <div key={idx} className="flex gap-6 md:gap-8 items-start">
@@ -113,26 +135,19 @@ export default function Home() {
                 </h3>
                 <p className="text-medical-dark/70 mb-8 md:mb-12 font-medium text-sm md:text-lg">
                   Connecting all major Indian cities with international hubs
-                  like Dubai, London, New York, and Singapore for seamless
+                  like Dubai, London, New York, Toronto, and Singapore for seamless
                   repatriation.
                 </p>
                 <ul className="grid grid-cols-2 gap-y-4 md:gap-y-6 gap-x-4">
-                  {[
-                    "UAE (Dubai)",
-                    "United Kingdom",
-                    "USA",
-                    "Singapore",
-                    "European Union",
-                    "Southeast Asia",
-                    "Pan-India Road",
-                    "Interstate Rail",
-                  ].map((city) => (
-                    <li
-                      key={city}
-                      className="flex items-center gap-2 md:gap-3 font-bold text-medical-blue text-sm md:text-base"
-                    >
-                      <span className="w-1.5 h-1.5 md:w-2 md:h-2 bg-medical-red rounded-full"></span>
-                      {city}
+                  {globalCorridors.map((corridor) => (
+                    <li key={corridor.label}>
+                      <Link
+                        href={corridor.href}
+                        className="flex items-center gap-2 md:gap-3 font-bold text-medical-blue hover:text-medical-red transition-colors text-sm md:text-base"
+                      >
+                        <span className="w-1.5 h-1.5 md:w-2 md:h-2 bg-medical-red rounded-full shrink-0"></span>
+                        {corridor.label}
+                      </Link>
                     </li>
                   ))}
                 </ul>

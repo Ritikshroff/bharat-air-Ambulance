@@ -16,6 +16,13 @@ export default function sitemap() {
     })
   );
 
+  const legalPages = ["/privacy-policy", "/terms-of-service"].map((route) => ({
+    url: `${baseUrl}${route}`,
+    lastModified: currentDate,
+    changeFrequency: "monthly",
+    priority: 0.3,
+  }));
+
   // Main individual service category pages
   const servicePages = servicesData.map((service) => ({
     url: `${baseUrl}/services/${service.id}`,
@@ -50,5 +57,6 @@ export default function sitemap() {
     ...servicePages,
     ...guidePages,
     ...programmaticPages,
+    ...legalPages,
   ];
 }

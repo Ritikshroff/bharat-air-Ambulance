@@ -6,14 +6,99 @@ export const cities = [
     hospitals: ["AIIMS New Delhi", "Safdarjung Hospital", "Apollo Hospital", "Max Super Speciality Saket", "Fortis Escorts"],
     cremationGrounds: ["Nigambodh Ghat (Kashmere Gate)", "Lodhi Road Electric Crematorium", "Punjabi Bagh Cremation Ground", "Green Park Shamshan Ghat"],
     mortuaries: ["AIIMS Mortuary Center", "Safdarjung Cold Storage", "Subroto Park Mortuary"],
-    zones: ["South Delhi", "Dwarka", "Rohini", "Connaught Place", "Noida", "Gurgaon"],
-    geo: { latitude: 28.6139, longitude: 77.2090 },
-    localContext: "In Delhi NCR, navigating through heavy traffic in areas like Ring Road, Connaught Place, and Gurugram expressway requires swift coordination. We maintain dedicated fleet bases in South Delhi, Dwarka, and East Delhi for 15-minute dispatch.",
+    zones: ["Mahipalpur", "IGI Airport (DEL)", "Vasant Kunj", "Aerocity", "Dwarka", "South Delhi", "Rohini", "Noida", "Gurgaon"],
+    geo: { latitude: 28.5450, longitude: 77.1205 },
+    localContext: "Headquartered in Mahipalpur Extension (just 5 minutes from IGI Airport DEL Air Cargo Terminal & NH-48), we operate Delhi NCR's fastest dead body flight cargo, international repatriation, and intercity mortuary ambulance dispatch across South Delhi, Dwarka, Gurgaon, Noida, AIIMS, and Safdarjung Hospital.",
     caseStudy: {
       patient: "Mr. Raj Sharma",
       from: "Max Hospital, Saket",
       to: "Singapore General Hospital",
       detail: "Successfully repatriated a cardiac patient requiring continuous ECMO support via a dedicated ICU charter flight."
+    }
+  },
+  {
+    name: "Mahipalpur",
+    slug: "mahipalpur",
+    airport: "Indira Gandhi International Airport (DEL) - 5 Mins Proximity",
+    hospitals: ["Indian Spinal Injuries Centre Vasant Kunj", "Fortis Flt. Lt. Rajan Dhall Hospital", "Manipal Hospital Dwarka", "AIIMS New Delhi", "Safdarjung Hospital"],
+    cremationGrounds: ["Vasant Kunj Cremation Ground", "Dwarka Sector 24 Crematorium", "Green Park Shamshan Ghat", "Nigambodh Ghat"],
+    mortuaries: ["IGI Airport Cargo Mortuary Holding", "Safdarjung Hospital Mortuary", "AIIMS Mortuary Center"],
+    zones: ["Mahipalpur Extension", "NH-48", "Aerocity", "Rangpuri", "Vasant Kunj", "Kapashera", "Rajokri"],
+    geo: { latitude: 28.5450, longitude: 77.1205 },
+    localContext: "Our primary 24/7 Command Office is located directly in Mahipalpur Extension, New Delhi (110037) right beside IGI Airport Cargo Terminal & NH-48. We provide 10-minute response for flight cargo body booking, APHO customs clearance, embalming, sealed zinc coffins, and intercity AC mortuary ambulances.",
+    caseStudy: {
+      patient: "Intercity Flight Cargo Dispatch",
+      from: "Safdarjung Hospital via Mahipalpur HQ",
+      to: "Patna Airport (PAT) via IndiGo Cargo",
+      detail: "Completed embalming, zinc coffin sealing, Police NOC, and airport HUM cargo handover within 3.5 hours from Mahipalpur hub."
+    }
+  },
+  {
+    name: "IGI Airport Delhi",
+    slug: "igi-airport-delhi",
+    airport: "Indira Gandhi International Airport (DEL) Air Cargo Complex",
+    hospitals: ["Manipal Hospital Dwarka", "Medanta Gurgaon", "ISIC Vasant Kunj", "Venkateshwar Hospital Dwarka", "AIIMS New Delhi"],
+    cremationGrounds: ["Dwarka Sector 24 Cremation Ground", "Green Park Crematorium", "Nigambodh Ghat", "Madanpuri Gurgaon"],
+    mortuaries: ["IGI Airport Cargo Terminal Hold", "AIIMS Mortuary Center", "Safdarjung Cold Storage"],
+    zones: ["Terminal 3 (T3)", "Terminal 2 (T2)", "Terminal 1 (T1)", "Cargo Terminal", "Aerocity", "Mahipalpur"],
+    geo: { latitude: 28.5562, longitude: 77.1000 },
+    localContext: "Stationed 5 minutes from Indira Gandhi International Airport (DEL) Air Cargo Terminal in Mahipalpur. Dedicated specialists handle domestic IndiGo/Air India HUM cargo booking, international arrival APHO & Customs clearance, and instant AC hearse transfers to Delhi NCR or onward states.",
+    caseStudy: {
+      patient: "International Arrival Clearance",
+      from: "Dubai (DXB) arriving DEL Cargo Terminal",
+      to: "Hometown Transfer via NH-48",
+      detail: "Cleared APHO health formalities and Customs in under 60 minutes and dispatched deceased respectfully in an AC mortuary ambulance."
+    }
+  },
+  {
+    name: "Delhi Airport",
+    slug: "delhi-airport",
+    airport: "Indira Gandhi International Airport (DEL) Air Cargo & T3",
+    hospitals: ["AIIMS New Delhi", "Safdarjung Hospital", "Medanta Gurgaon", "Manipal Hospital Dwarka", "ISIC Vasant Kunj"],
+    cremationGrounds: ["Green Park Crematorium", "Dwarka Sector 24 Crematorium", "Nigambodh Ghat", "Lodhi Road Crematorium"],
+    mortuaries: ["DEL Cargo Terminal Mortuary", "AIIMS Mortuary Center", "Safdarjung Cold Storage"],
+    zones: ["IGI Terminal 3", "DEL Air Cargo Complex", "Terminal 2", "Terminal 1", "Aerocity", "NH-48"],
+    geo: { latitude: 28.5562, longitude: 77.1000 },
+    localContext: "Operating 24/7 just 5 minutes from Delhi Airport (IGI DEL) Air Cargo Complex. Fast booking for IndiGo, Air India, and SpiceJet HUM cargo flights, international APHO customs clearances, and direct intercity mortuary ambulances across North India.",
+    caseStudy: {
+      patient: "Inbound International Repatriation",
+      from: "London Heathrow (LHR) to Delhi Airport (DEL)",
+      to: "Chandigarh / Punjab via AC Hearse",
+      detail: "Pre-cleared APHO & Customs documentation at Delhi Airport Cargo Terminal and arranged seamless onward road transfer."
+    }
+  },
+  {
+    name: "Delhi NCR",
+    slug: "delhi-ncr",
+    airport: "Indira Gandhi International Airport (DEL) & Hindon (HDO)",
+    hospitals: ["AIIMS New Delhi", "Medanta The Medicity Gurgaon", "Max Healthcare", "Apollo Indraprastha", "Fortis Noida"],
+    cremationGrounds: ["Nigambodh Ghat Delhi", "Lodhi Road Crematorium", "Sector 94 Noida", "Madanpuri Gurgaon"],
+    mortuaries: ["AIIMS Mortuary", "Safdarjung Mortuary", "Civil Hospital Gurgaon"],
+    zones: ["New Delhi", "South Delhi", "Dwarka", "Gurgaon", "Noida", "Faridabad", "Ghaziabad"],
+    geo: { latitude: 28.6139, longitude: 77.2090 },
+    localContext: "Complete Delhi NCR coverage connecting hospitals across Delhi, Gurgaon, Noida, Faridabad, and Ghaziabad directly to IGI Airport (DEL) cargo flights and intercity highways for 15-30 minute emergency dispatch.",
+    caseStudy: {
+      patient: "Interstate ICU & Body Transit",
+      from: "Delhi NCR Hospital Network",
+      to: "Pan-India & IGI Airport Cargo",
+      detail: "Seamless embalming, police NOC, zinc coffin packaging, and priority air cargo handover."
+    }
+  },
+  {
+    name: "India",
+    slug: "india",
+    airport: "All Major Indian Airports (DEL, BOM, BLR, MAA, HYD, CCU, AMD)",
+    hospitals: ["AIIMS New Delhi", "Apollo Hospitals", "Fortis Healthcare", "Max Healthcare", "Manipal Hospitals"],
+    cremationGrounds: ["Nigambodh Ghat Delhi", "Banganga Mumbai", "Wilson Garden Bangalore", "Har Ki Pauri Haridwar"],
+    mortuaries: ["Certified Government & International Airport Cargo Hubs Across India"],
+    zones: ["North India (Delhi NCR, UP, Bihar, Punjab)", "West India (Mumbai, Pune, Gujarat)", "South India (Bangalore, Chennai, Hyderabad)", "East India (Kolkata, Patna, Guwahati)"],
+    geo: { latitude: 20.5937, longitude: 78.9629 },
+    localContext: "National Command Center stationed at Delhi IGI Airport (DEL) coordinating 24/7 domestic flight cargo (IndiGo, Air India, SpiceJet), intercity AC mortuary ambulances, ICU air ambulances, and international repatriation across every Indian state and 150+ countries.",
+    caseStudy: {
+      patient: "Pan-India & NRI Repatriation",
+      from: "Major Global & Domestic Hubs",
+      to: "Any Hometown Across India",
+      detail: "End-to-end embalming, diplomatic/police NOC, APHO customs clearance, and doorstep delivery."
     }
   },
   {

@@ -97,12 +97,12 @@ export default function GuidesAndNewsPage() {
             hospitals, and municipal authorities.
           </p>
           <TrackedCallLink
-            href="tel:+918882383902"
+            href="tel:+919555325902"
             serviceName="News & Guides Hub - Documentation Help"
             cityName="Pan-India"
             className="inline-flex items-center gap-3 bg-medical-red hover:bg-medical-red-dark text-white px-8 py-4 rounded-xl font-black text-lg transition-transform active:scale-95 shadow-xl"
           >
-            <FaPhoneAlt /> Call +91 88823 83902
+            <FaPhoneAlt /> Call +91 95553 25902
           </TrackedCallLink>
         </div>
       </section>

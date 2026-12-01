@@ -35,7 +35,7 @@ export default function ComingSoon() {
             Return to Home
           </Link>
           <a
-            href="tel:+918882383902"
+            href="tel:+919555325902"
             className="px-8 py-4 border-2 border-medical-red text-medical-red rounded-2xl font-black hover:bg-medical-red hover:text-white transition-all"
           >
             Emergency Call

@@ -26,7 +26,7 @@ const HeroCarousel = () => {
                     />
                     <div className="absolute bottom-8 left-8 text-white">
                         <h2 className="text-2xl font-semibold italic">"Serving with compassion and care"</h2>
-                        <a href="tel:+918882383902" className="mt-4 inline-block bg-white text-black px-4 py-2 rounded">
+                        <a href="tel:+919555325902" className="mt-4 inline-block bg-white text-black px-4 py-2 rounded">
                             Call Now
                         </a>
                     </div>
@@ -42,7 +42,7 @@ const HeroCarousel = () => {
                     />
                     <div className="absolute bottom-8 left-8 text-white">
                         <h2 className="text-2xl font-semibold italic">"In times of grief, we stand with you"</h2>
-                        <a href="tel:+918882383902" className="mt-4 inline-block bg-white text-black px-4 py-2 rounded">
+                        <a href="tel:+919555325902" className="mt-4 inline-block bg-white text-black px-4 py-2 rounded">
                             Call Now
                         </a>
                     </div>
@@ -58,7 +58,7 @@ const HeroCarousel = () => {
                     />
                     <div className="absolute bottom-8 left-8 text-white">
                         <h2 className="text-2xl font-semibold italic">"Your trusted partner in sorrowful times"</h2>
-                        <a href="tel:+918882383902" className="mt-4 inline-block bg-white text-black px-4 py-2 rounded">
+                        <a href="tel:+919555325902" className="mt-4 inline-block bg-white text-black px-4 py-2 rounded">
                             Call Now
                         </a>
                     </div>

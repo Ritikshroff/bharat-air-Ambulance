@@ -8,7 +8,7 @@ import { trackCallClick, trackWhatsAppClick } from "@/utils/analytics";
  * Dispatches `emergency_call_click` to GTM dataLayer on user interaction.
  */
 export function TrackedCallLink({
-  href = "tel:+918882383902",
+  href = "tel:+919555325902",
   serviceName = "General Emergency",
   cityName = "Pan-India",
   className = "",
@@ -32,7 +32,7 @@ export function TrackedCallLink({
  * Dispatches `whatsapp_chat_click` to GTM dataLayer on user interaction.
  */
 export function TrackedWhatsAppLink({
-  href = "https://wa.me/918882383902",
+  href = "https://wa.me/919555325902",
   serviceName = "General Emergency",
   cityName = "Pan-India",
   className = "",

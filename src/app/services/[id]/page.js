@@ -12,14 +12,14 @@ export async function generateMetadata({ params }) {
   if (!service) return { title: "Service Not Found" };
 
   return {
-    title: `${service.title} | Bharat Emergency Logistics`,
-    description: `${service.shortDesc} 24/7 emergency coordination across India with direct hospital and airport access. Call +91 88823 83902.`,
+    title: `24/7 ${service.name} India | Rapid Dispatch & Clear Rates`,
+    description: `${service.shortDesc} 24/7 dispatch from IGI Airport Delhi across India & globally. Call +91 95553 25902.`,
     alternates: {
       canonical: `https://bhartiyanairambulanceservices.in/services/${service.id}`,
     },
     openGraph: {
-      title: `${service.title} | 24/7 Pan-India Service`,
-      description: service.shortDesc,
+      title: `24/7 ${service.name} India | Bharat Emergency Dispatch`,
+      description: `${service.shortDesc} Call +91 95553 25902 for immediate booking.`,
       url: `https://bhartiyanairambulanceservices.in/services/${service.id}`,
       images: [{ url: service.imgSrc || "/images/slide1.jpg" }],
     },
@@ -51,11 +51,13 @@ export default function Page({ params }) {
         name: service.title,
         serviceType: service.name,
         description: service.fullDesc,
+        image: `https://bhartiyanairambulanceservices.in${service.imgSrc || "/images/slide1.jpg"}`,
+        termsOfService: "https://bhartiyanairambulanceservices.in/terms-of-service",
         provider: {
           "@type": "Organization",
           name: "Bharat Air Ambulance and Funeral Logistics",
           url: "https://bhartiyanairambulanceservices.in",
-          telephone: "+918882383902",
+          telephone: "+919555325902",
         },
         areaServed: {
           "@type": "Country",

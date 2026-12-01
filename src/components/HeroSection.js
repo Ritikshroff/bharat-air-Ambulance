@@ -28,21 +28,22 @@ const HeroSection = () => {
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-medical-red opacity-75"></span>
               <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-medical-red"></span>
             </span>
-            GLOBAL MEDICAL REPATRIATION AVAILABLE
+            IGI AIRPORT DELHI (DEL) &amp; PAN-INDIA 24/7 CARGO DISPATCH
           </div>
           <h1 className="text-3xl md:text-5xl lg:text-7xl font-black text-medical-dark leading-[1.1] mb-6 md:mb-8">
-            Global <span className="text-medical-red">Air Ambulance</span>{" "}
-            <br /> From India to World
+            Dead Body Transfer &amp;{" "}
+            <span className="text-medical-red">Air Ambulance</span>{" "}
+            <br /> By Flight &amp; Road
           </h1>
           <p className="text-base md:text-lg lg:text-xl text-gray-600 mb-8 md:mb-10 max-w-xl mx-auto lg:mx-0 leading-relaxed">
-            World-class aero-medical transit and international repatriation
-            services. Bridging gaps for life-critical missions with 15+ years of
-            Indian leadership.
+            24/7 Intercity &amp; International mortal remains transfer via IndiGo/Air India
+            Cargo, AC Mortuary Ambulance, and ICU Air Ambulance — coordinated directly
+            from Delhi IGI Airport (DEL) across India &amp; globally.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 mb-8 md:mb-12 max-w-md mx-auto lg:mx-0">
             <motion.a
-              href="tel:+918882383902"
+              href="tel:+919555325902"
               onClick={() => trackCallClick("Homepage Hero", "Pan-India")}
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}

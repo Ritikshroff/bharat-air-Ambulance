@@ -1,32 +1,25 @@
-import Statistics from '@/components/Statistics';
-import React from 'react';
-import Link from 'next/link';
-import ComingSoon from '@/components/ComingSoon';
-import Head from 'next/head';
+import React from "react";
+import ComingSoon from "@/components/ComingSoon";
+
+export const metadata = {
+  title: "Corporate Medical & Repatriation Partnerships | Bharat Air Ambulance",
+  description:
+    "Corporate emergency medical evacuation, international repatriation, and employee assistance partnerships across India.",
+  alternates: {
+    canonical: "https://bhartiyanairambulanceservices.in/corporate",
+  },
+  robots: {
+    index: false,
+    follow: true,
+  },
+};
 
 function Corporate() {
-    return (
-        <div>
-            {/* SEO Meta Tags */}
-            <Head>
-                <title>Corporate Services | Bharat Air Ambulance and Funeral Services</title>
-                <meta
-                    name="description"
-                    content="Explore corporate services offered by Bharat Air Ambulance and Funeral Services. We provide professional, compassionate services to businesses and organizations."
-                />
-                <meta
-                    name="keywords"
-                    content="corporate services, funeral services, air ambulance, business services, professional services, emergency services"
-                />
-                <meta name="robots" content="index, follow" />
-                <meta name="author" content="Bharat Air Ambulance and Funeral Services" />
-                <link rel="canonical" href="https://bhartiyanairambulanceservices.in/corporate" />
-            </Head>
-
-            {/* Coming Soon Section */}
-            <ComingSoon />
-        </div>
-    );
+  return (
+    <div>
+      <ComingSoon />
+    </div>
+  );
 }
 
 export default Corporate;

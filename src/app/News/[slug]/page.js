@@ -5,12 +5,12 @@ import Link from "next/link";
 import { TrackedCallLink } from "@/components/TrackedCTA";
 import {
   FaPhoneAlt,
-  FaWhatsapp,
   FaClock,
   FaCalendarAlt,
   FaUserShield,
   FaArrowLeft,
-  FaCheckCircle,
+  FaArrowRight,
+  FaQuestionCircle,
 } from "react-icons/fa";
 
 export async function generateStaticParams() {
@@ -27,13 +27,13 @@ export async function generateMetadata({ params }) {
   }
 
   return {
-    title: `${guide.metaTitle} | Bharat Emergency Logistics`,
+    title: guide.metaTitle.length <= 48 ? `${guide.metaTitle} | Bharat` : guide.metaTitle,
     description: guide.metaDescription,
     alternates: {
       canonical: `https://bhartiyanairambulanceservices.in/News/${guide.slug}`,
     },
     openGraph: {
-      title: guide.title,
+      title: guide.metaTitle,
       description: guide.metaDescription,
       url: `https://bhartiyanairambulanceservices.in/News/${guide.slug}`,
       type: "article",
@@ -50,30 +50,82 @@ export default function GuideDetailPage({ params }) {
     notFound();
   }
 
-  const articleJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    headline: guide.title,
-    description: guide.metaDescription,
-    datePublished: guide.publishedDate,
-    dateModified: guide.publishedDate,
-    author: {
-      "@type": "Organization",
-      name: guide.author,
-      url: "https://bhartiyanairambulanceservices.in",
-    },
-    publisher: {
-      "@type": "Organization",
-      name: "Bharat Air Ambulance and Funeral Logistics",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://bhartiyanairambulanceservices.in/images/slide1.jpg",
+  const pageUrl = `https://bhartiyanairambulanceservices.in/News/${guide.slug}`;
+
+  const schemaGraph = [
+    {
+      "@type": "Article",
+      "@id": `${pageUrl}#article`,
+      headline: guide.title,
+      description: guide.metaDescription,
+      datePublished: guide.publishedDate,
+      dateModified: guide.publishedDate,
+      author: {
+        "@type": "Organization",
+        name: guide.author,
+        url: "https://bhartiyanairambulanceservices.in",
+      },
+      publisher: {
+        "@type": "Organization",
+        name: "Bharat Air Ambulance and Funeral Logistics",
+        logo: {
+          "@type": "ImageObject",
+          url: "https://bhartiyanairambulanceservices.in/images/slide1.jpg",
+        },
+      },
+      mainEntityOfPage: {
+        "@type": "WebPage",
+        "@id": pageUrl,
+      },
+      speakable: {
+        "@type": "SpeakableSpecification",
+        cssSelector: [".aeo-quick-answer", ".aeo-faq-question", ".aeo-faq-answer"],
       },
     },
-    mainEntityOfPage: {
-      "@type": "WebPage",
-      "@id": `https://bhartiyanairambulanceservices.in/News/${guide.slug}`,
+    {
+      "@type": "BreadcrumbList",
+      "@id": `${pageUrl}#breadcrumb`,
+      itemListElement: [
+        {
+          "@type": "ListItem",
+          position: 1,
+          name: "Home",
+          item: "https://bhartiyanairambulanceservices.in",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "Emergency Guides",
+          item: "https://bhartiyanairambulanceservices.in/News",
+        },
+        {
+          "@type": "ListItem",
+          position: 3,
+          name: guide.title,
+          item: pageUrl,
+        },
+      ],
     },
+  ];
+
+  if (guide.faqs && guide.faqs.length > 0) {
+    schemaGraph.push({
+      "@type": "FAQPage",
+      "@id": `${pageUrl}#faq`,
+      mainEntity: guide.faqs.map((faq) => ({
+        "@type": "Question",
+        name: faq.q,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: faq.a,
+        },
+      })),
+    });
+  }
+
+  const articleJsonLd = {
+    "@context": "https://schema.org",
+    "@graph": schemaGraph,
   };
 
   return (
@@ -110,6 +162,18 @@ export default function GuideDetailPage({ params }) {
           {guide.title}
         </h1>
 
+        {/* Quick Answer Box (AEO / AI Overview Optimized) */}
+        {guide.quickAnswer && (
+          <div className="aeo-quick-answer bg-blue-50/70 p-6 md:p-8 rounded-3xl border border-medical-blue/20 mb-8">
+            <p className="text-xs font-black text-medical-blue uppercase tracking-widest mb-2">
+              Quick Verified Answer
+            </p>
+            <p className="text-base md:text-lg text-medical-dark leading-relaxed font-semibold">
+              {guide.quickAnswer}
+            </p>
+          </div>
+        )}
+
         {/* Summary Card */}
         <div className="bg-medical-grey p-6 md:p-8 rounded-3xl border-l-4 border-medical-red mb-12">
           <p className="text-base md:text-lg text-gray-700 leading-relaxed font-medium">
@@ -129,14 +193,50 @@ export default function GuideDetailPage({ params }) {
             </p>
           </div>
           <TrackedCallLink
-            href="tel:+918882383902"
+            href="tel:+919555325902"
             serviceName={`Emergency Guide: ${guide.title}`}
             cityName="Pan-India"
             className="bg-medical-red hover:bg-medical-red-dark text-white px-8 py-3.5 rounded-xl font-black text-base flex items-center gap-2 shrink-0 transition-transform active:scale-95 shadow-lg"
           >
-            <FaPhoneAlt /> +91-88823 83902
+            <FaPhoneAlt /> +91-95553 25902
           </TrackedCallLink>
         </div>
+
+        {/* Structured Cost / Comparison Table (GEO / Featured Snippet) */}
+        {guide.comparisonTable && (
+          <div className="mb-12">
+            <h2 className="text-2xl md:text-3xl font-black text-medical-dark mb-5">
+              {guide.comparisonTable.heading}
+            </h2>
+            <div className="overflow-x-auto rounded-2xl border border-gray-200 shadow-sm">
+              <table className="w-full text-left border-collapse text-sm md:text-base">
+                <thead>
+                  <tr className="bg-medical-dark text-white">
+                    {guide.comparisonTable.columns.map((col, idx) => (
+                      <th key={idx} className="p-4 font-bold">
+                        {col}
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-gray-100">
+                  {guide.comparisonTable.rows.map((row, rIdx) => (
+                    <tr key={rIdx} className="hover:bg-gray-50">
+                      {row.map((cell, cIdx) => (
+                        <td
+                          key={cIdx}
+                          className={`p-4 ${cIdx === 0 ? "font-bold text-medical-dark" : "text-gray-700"}`}
+                        >
+                          {cell}
+                        </td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        )}
 
         {/* Content Sections */}
         <div className="space-y-10 text-gray-800 leading-relaxed">
@@ -152,8 +252,53 @@ export default function GuideDetailPage({ params }) {
           ))}
         </div>
 
+        {/* Frequently Asked Questions */}
+        {guide.faqs && guide.faqs.length > 0 && (
+          <div className="mt-14 pt-10 border-t border-gray-100">
+            <h2 className="text-2xl md:text-3xl font-black text-medical-dark mb-6 flex items-center gap-3">
+              <FaQuestionCircle className="text-medical-red" />
+              Frequently Asked Questions
+            </h2>
+            <div className="space-y-4">
+              {guide.faqs.map((faq, idx) => (
+                <div
+                  key={idx}
+                  className="bg-medical-grey p-6 rounded-2xl border border-gray-100"
+                >
+                  <h3 className="aeo-faq-question text-lg font-black text-medical-dark mb-2">
+                    {faq.q}
+                  </h3>
+                  <p className="aeo-faq-answer text-gray-700 leading-relaxed">
+                    {faq.a}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {/* Contextual Related Services & City Links */}
+        {guide.relatedLinks && guide.relatedLinks.length > 0 && (
+          <div className="mt-12 p-6 md:p-8 bg-gray-50 rounded-3xl border border-gray-100">
+            <h3 className="text-lg font-black text-medical-dark mb-4">
+              Related Emergency Services & Guides
+            </h3>
+            <div className="flex flex-wrap gap-3">
+              {guide.relatedLinks.map((item, idx) => (
+                <Link
+                  key={idx}
+                  href={item.href}
+                  className="inline-flex items-center gap-2 bg-white hover:bg-medical-blue hover:text-white text-medical-dark border border-gray-200 px-4 py-2.5 rounded-xl text-sm font-bold transition-all shadow-sm"
+                >
+                  {item.label} <FaArrowRight className="text-xs" />
+                </Link>
+              ))}
+            </div>
+          </div>
+        )}
+
         {/* E-E-A-T Author & Review Box */}
-        <div className="mt-16 pt-8 border-t border-gray-100 flex items-center gap-4 text-xs text-gray-500">
+        <div className="mt-12 pt-8 border-t border-gray-100 flex items-center gap-4 text-xs text-gray-500">
           <div className="w-10 h-10 bg-medical-dark text-white rounded-full flex items-center justify-center font-black">
             <FaUserShield size={20} />
           </div>

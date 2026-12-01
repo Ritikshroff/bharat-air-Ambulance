@@ -13,7 +13,7 @@ Produce validated, comprehensive JSON-LD structured data markup for emergency me
 ### 1. Homepage & Global Layout
 - **Organization / EmergencyService**:
   - `name`: Bharat Air Ambulance & Funeral Logistics
-  - `telephone`: `+918882383902`
+  - `telephone`: `+919555325902`
   - `openingHoursSpecification`: `Mo-Su 00:00-24:00`
   - `priceRange`: `₹₹`
   - `areaServed`: `India, International`

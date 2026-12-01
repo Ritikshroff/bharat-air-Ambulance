@@ -4,9 +4,12 @@ import { FaPhoneAlt, FaCheckCircle } from "react-icons/fa";
 import { TrackedCallLink } from "@/components/TrackedCTA";
 
 export const metadata = {
-  title: "Emergency Medical & Funeral Services | Bharat Air Ambulance",
+  title: "24/7 Emergency Medical & Body Transfer Services | Bharat",
   description:
-    "Comprehensive medical transportation including Air Ambulance, Freezer Box, Repatriation, and Funeral services. Trusted pan-India and global reach.",
+    "24/7 Dead Body Flight Cargo, Intercity Ambulance, Air Ambulance, Freezer Box & Hearse Van across 40+ Indian cities. Call +91 95553 25902.",
+  alternates: {
+    canonical: "https://bhartiyanairambulanceservices.in/services",
+  },
 };
 
 const Services = () => {
@@ -71,13 +74,13 @@ const Services = () => {
               specific case.
             </p>
             <TrackedCallLink
-              href="tel:+918882383902"
+              href="tel:+919555325902"
               serviceName="Services Hub - Medical Expert"
               cityName="Pan-India"
               className="w-full bg-medical-red text-white py-4 rounded-xl flex items-center justify-center gap-3 font-black shadow-lg shadow-red-100 hover:scale-105 transition-transform"
             >
               <FaPhoneAlt />
-              +9188823 83902
+              +9195553 25902
             </TrackedCallLink>
           </div>
         </div>
