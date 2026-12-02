@@ -46,6 +46,20 @@ export const guidesData = [
 - **Ambulance Ramp & X-Ray Clearance**: Dedicated mortuary van escort inside the airport cargo bay for customs/security screening without family hassle.
 - **Destination Airport Receipt**: An attendant from our destination city hub collects the coffin from arrival cargo and transfers it straight to a home/cremation-ground hearse van.`,
       },
+      {
+        heading: "4. Popular Domestic Dead Body Flight Routes & Cargo Corridors",
+        body: `We coordinate daily Human Remains (HUM) air cargo dispatches across all major airport sectors in India:
+- **From Delhi (DEL / IGI Airport)**: Delhi to Patna, Delhi to Pune, Delhi to Goa, Delhi to Kolkata, Delhi to Mumbai, Delhi to Guwahati, Delhi to Bangalore, and Varanasi/Lucknow.
+- **From Chennai (MAA) & Bangalore (BLR)**: Chennai to Pune, Chennai to Patna, Chennai to Goa, Chennai to Bhubaneswar, Chennai to Aizawl, Bangalore to Delhi, and Bangalore to Jammu.
+- **From Mumbai (BOM), Pune (PNQ) & Kolkata (CCU)**: Mumbai to Kolkata, Pune to Patna, Pune to Jaipur, and Kolkata to Jammu.
+*Connecting flights to Tier-2 cities or nearest airports with AC Hearse onward delivery are arranged within the same day.*`,
+      },
+      {
+        heading: "5. Embalming Cost in India, Coffin Certificate & Carrying Asthi on Flights",
+        body: `- **Embalming Cost in India**: Certified chemical preservation at government or authorized hospital centers typically ranges from **₹4,000 to ₹8,500** depending on the city and facility.
+- **Hermetically Sealed Zinc-Lined Coffin & Certificate**: Standard airline-approved wooden coffin box with airtight zinc inner lining and Coffin Sealing Certificate costs **₹6,000 to ₹15,000**.
+- **Carrying Asthi (Cremated Ashes) in Flight**: Cremated ashes inside a clean, non-metallic (wooden/biodegradable/clay) X-ray-scannable urn can be carried inside **hand/cabin baggage** on IndiGo and Air India flights along with the official Death Certificate and Cremation Ground Certificate.`,
+      },
     ],
     faqs: [
       {
@@ -57,6 +71,14 @@ export const guidesData = [
         a: "IndiGo bills Human Remains (HUM) cargo on gross weight (usually 80–120 KG with zinc coffin) plus airway bill handling fees. Most domestic metro-to-metro shipments range from ₹28,000 to ₹60,000 all-inclusive for cargo freight.",
       },
       {
+        q: "How much does embalming and coffin certification cost in India?",
+        a: "Certified embalming in India generally costs ₹4,000 to ₹8,500, and an IATA-approved zinc-lined airtight coffin box with sealing certificate costs ₹6,000 to ₹15,000.",
+      },
+      {
+        q: "How to carry Asthi (cremated ashes) in a domestic flight in India?",
+        a: "Pack the ashes inside a sealed, X-ray-scannable wooden or biodegradable urn (avoid thick lead/metal containers) and carry it in hand luggage along with the Death Certificate and Cremation Certificate.",
+      },
+      {
         q: "Can a family member travel on the same flight as the dead body?",
         a: "Yes. Family members can book standard passenger tickets on the same IndiGo or Air India flight while the sealed coffin travels in the cargo hold. The accompanying passenger can also act as the consignee at destination arrival.",
       },
@@ -66,10 +88,14 @@ export const guidesData = [
       },
     ],
     relatedLinks: [
-      { label: "Book Domestic Repatriation", href: "/services/repatriation-services" },
-      { label: "Hearse Van in Delhi", href: "/hearse-van-service-in-delhi" },
-      { label: "Hearse Van in Mumbai", href: "/hearse-van-service-in-mumbai" },
-      { label: "Hearse Van in Bangalore", href: "/hearse-van-service-in-bangalore" },
+      { label: "Body Transport in India", href: "/dead-body-transportation-in-india" },
+      { label: "Body Transport Chennai", href: "/dead-body-transportation-in-chennai" },
+      { label: "Body Transport Pune", href: "/dead-body-transportation-in-pune" },
+      { label: "Body Transport Patna", href: "/dead-body-transportation-in-patna" },
+      { label: "Body Transport Bangalore", href: "/dead-body-transportation-in-bangalore" },
+      { label: "IGI Airport Cargo & APHO Guide", href: "/News/igi-airport-delhi-dead-body-cargo-apho-clearance-guide" },
+      { label: "Road vs Train vs Flight Cost", href: "/News/dead-body-transport-by-road-train-vs-flight-india" },
+      { label: "UAE / Gulf to India Repatriation", href: "/News/uae-dubai-to-india-dead-body-repatriation-guide" },
       { label: "Freezer Box at Home Guide", href: "/News/dead-body-freezer-box-at-home-guide" },
     ],
   },
@@ -464,6 +490,63 @@ Our Mahipalpur command office prepares documents in advance, clears customs swif
       { label: "Flight Cargo Cost Breakdown", href: "/News/dead-body-transportation-by-flight-guide" },
       { label: "Body Transfer Delhi", href: "/dead-body-transportation-in-delhi" },
       { label: "Body Transfer Patna", href: "/dead-body-transportation-in-patna" },
+    ],
+  },
+  {
+    slug: "air-ambulance-service-cost-by-flight-india",
+    title: "Air Ambulance Service in India: Cost per Hour, Ambulance by Flight & Delhi ICU Dispatch",
+    metaTitle: "Air Ambulance Service Cost India: Flight & ICU Charter",
+    metaDescription: "24/7 Air Ambulance Service & Ambulance by Flight in India & Delhi. Compare ICU charter vs commercial stretcher cost. Call +91 95553 25902.",
+    publishedDate: "2026-12-02",
+    author: "Bharat Aero-Medical Operations",
+    category: "Air Ambulance & ICU Flight",
+    readTime: "6 min read",
+    quickAnswer:
+      "Air ambulance service (ambulance by flight) in India costs ₹1.2 Lakh to ₹3.5 Lakh+ for commercial flight medical stretchers and ₹2.5 Lakh to ₹9 Lakh+ for private ICU charter aircraft depending on flight hours, onboard specialist doctor team, and bed-to-bed ground ICU ambulance support.",
+    summary:
+      "Complete guide to booking a 24/7 Air Ambulance service or patient ambulance by flight in Delhi NCR, Mumbai, Bangalore, Hyderabad, Chennai, and across India — comparing private charter jets vs. commercial airline stretchers.",
+    comparisonTable: {
+      heading: "Air Ambulance Service & Flight Transfer Options in India",
+      columns: ["Flight Ambulance Option", "Indicative Cost Range", "Activation Time", "Best Medical Use Case"],
+      rows: [
+        ["Commercial Flight Stretcher / Wheelchair", "₹1.2 Lakh – ₹3.5 Lakh", "4 to 8 Hours", "Stable ICU/post-op patients on IndiGo / Air India routes"],
+        ["Private ICU Charter Jet (King Air / Learjet)", "₹2.5 Lakh – ₹9.0 Lakh+", "2 to 4 Hours", "Ventilator, ECMO, trauma & critical cardiac emergencies"],
+        ["International Air Ambulance (India ↔ Abroad)", "Custom Route Quote", "4 to 12 Hours", "UAE, Singapore, UK, USA medical evacuation"],
+        ["Bed-to-Bed Ground ICU Ambulance (Delhi NCR)", "Included in Package", "15 to 30 Mins", "Hospital-to-IGI Airport DEL tarmac & destination pickup"],
+      ],
+    },
+    contentSections: [
+      {
+        heading: "1. Private ICU Charter vs. Commercial Ambulance Service by Flight",
+        body: `Families needing urgent medical transfer have two primary air ambulance service choices across India:
+- **Private ICU Charter Aircraft**: Dedicated Beechcraft King Air, Pilatus, or Jet fitted with aviation-certified ventilator, multi-para cardiac monitor, infusion pumps, oxygen cylinders, and an intensivist doctor + flight paramedic team. Takeoff within **2 to 4 hours**.
+- **Commercial Airline Medical Stretcher**: Cost-effective alternative on scheduled IndiGo or Air India flights where 6–9 seats are converted into an ICU stretcher bay with airline medical clearance (MEDIF) and escorting doctor.`,
+      },
+      {
+        heading: "2. Ambulance Service in Delhi NCR & Major Indian Hospitals (Bed-to-Bed)",
+        body: `Our aero-medical command center near **Delhi IGI Airport (DEL)** coordinates complete bed-to-bed transfers connecting **AIIMS New Delhi, Safdarjung, Medanta Gurgaon, Max Saket, Fortis, Apollo, Manipal Bangalore, Kokilaben Mumbai, and Narayana Health** directly onto runway tarmacs — eliminating airport transfer delays.`,
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does an air ambulance service cost per hour in India?",
+        a: "Private turboprop air ambulance charters typically range around ₹1.5 Lakh to ₹2.5 Lakh per flying hour plus ground ambulance and crew charges, while commercial flight stretchers offer a significantly lower total package for stable routes.",
+      },
+      {
+        q: "What is an ambulance service by flight (commercial stretcher)?",
+        a: "An ambulance service by flight uses a dedicated stretcher enclosure installed inside a commercial airliner accompanied by our critical care doctor, costing far less than chartering a private medical jet.",
+      },
+      {
+        q: "Does your service include ground ICU ambulance in Delhi and destination city?",
+        a: "Yes. Every air ambulance booking is complete bed-to-bed — our ground ICU ambulance transfers the patient from the origin hospital ICU straight to the aircraft and from the destination airport to the receiving hospital.",
+      },
+    ],
+    relatedLinks: [
+      { label: "Air Ambulance in India", href: "/air-ambulance-service-in-india" },
+      { label: "Air Ambulance in Delhi", href: "/air-ambulance-service-in-delhi" },
+      { label: "Air Ambulance in Mumbai", href: "/air-ambulance-service-in-mumbai" },
+      { label: "Air Ambulance in Bangalore", href: "/air-ambulance-service-in-bangalore" },
+      { label: "Book Air Ambulance Service", href: "/services/air-ambulance" },
     ],
   },
 ];

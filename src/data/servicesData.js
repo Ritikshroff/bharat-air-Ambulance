@@ -15,29 +15,33 @@ export const servicesData = [
   {
     id: "air-ambulance",
     name: "Air Ambulance",
-    hindiName: "हवाई एम्बुलेंस सेवा (Air Ambulance)",
+    hindiName: "हवाई एम्बुलेंस सेवा (Air Ambulance Service)",
     alternateNames: [
+      "Air Ambulance Service",
+      "Ambulance Service by Flight",
+      "ICU Ambulance Service in Delhi",
       "Medical Flight Transfer",
       "ICU Air Charter",
+      "Commercial Stretcher Flight Ambulance",
       "Aero-Medical Evacuation",
       "हवाई एम्बुलेंस",
     ],
     slugPrefix: "air-ambulance-service-in-",
-    title: "Global Air Ambulance & Medical Repatriation",
+    title: "24/7 Air Ambulance Service & Medical Transfer by Flight",
     quickAnswer:
-      "Air ambulance service provides bed-to-bed emergency aero-medical transport for critical patients requiring ICU support. Equipped with ventilators, cardiac monitors, and onboard doctor teams, flights are activated within 2 to 4 hours across India and internationally.",
+      "Our Air Ambulance service provides 24/7 bed-to-bed emergency ambulance transfer by flight (ICU Charter Aircraft & Commercial Airline Stretcher) plus ground ICU ambulance support across Delhi NCR, India, and internationally. Equipped with ventilators and specialist doctors, takeoff is activated within 2 to 4 hours.",
     imgSrc: "/images/slide1.jpg",
     icon: <FaStarOfLife className="text-medical-red" />,
     shortDesc:
-      "World-class aero-medical transportation for critical patients across borders.",
+      "24/7 ICU Air Ambulance service & ambulance transfer by flight across India and globally.",
     fullDesc:
-      "Our Global Air Ambulance service provides bed-to-bed medical transportation for patients who require urgent or specialized care in India or abroad. Equipped with the latest ICU technology and staffed by aero-medical experts, we ensure a safe and rapid transit.",
+      "Our Air Ambulance service provides rapid bed-to-bed ambulance transportation by flight for critical ICU, trauma, cardiac, and transplant patients across India and abroad. Whether booking a private ICU charter aircraft or an affordable commercial flight stretcher with ground ICU ambulance coordination in Delhi NCR and major metros, our aero-medical doctors manage every step safely.",
     features: [
-      "Advanced ICU-equipped Aircraft",
-      "Specialized Aero-Medical Crew",
-      "Global Network for International Repatriation",
-      "Bed-to-Bed Transfer with Ground Support",
-      "Fastest Permission & Clearance Handling",
+      "Advanced ICU Charter & Commercial Flight Stretcher Ambulance",
+      "Specialized Aero-Medical Doctor & Paramedic Crew",
+      "24/7 Ground ICU Ambulance Bed-to-Bed Support in Delhi & All Cities",
+      "Global Network for International Medical Repatriation",
+      "Fastest DGCA & Airport Runway Clearance Handling",
     ],
   },
   {
@@ -240,12 +244,12 @@ export const servicesData = [
 export const serviceFaqMap = {
   "air-ambulance": (city, cityName) => [
     {
-      q: `What is the activation time for an air ambulance in ${cityName}?`,
+      q: `What is the activation time for an air ambulance service in ${cityName}?`,
       a: `Inquiry response is within 15 minutes. Flight takeoff from ${city.airport} is typically activated within 2 to 4 hours post medical clearance and aviation permits.`,
     },
     {
-      q: `Do you provide complete bed-to-bed transfer in ${cityName}?`,
-      a: `Yes, we provide full bedside-to-bedside transfer, including ground ICU ambulance from hospital in ${cityName} to airport, onboard doctor care, and transfer to destination hospital.`,
+      q: `Do you provide ambulance service by flight and ground ICU transfer in ${cityName}?`,
+      a: `Yes, we provide complete bed-to-bed ambulance service by flight (both private ICU charter aircraft and cost-effective commercial airline medical stretchers), including ground ICU ambulance pickup from any hospital in ${cityName}.`,
     },
     {
       q: `Can family members travel with the patient on the air ambulance?`,

@@ -49,16 +49,26 @@ export async function generateMetadata({ params }) {
   const cityData = getCityData(citySlug);
   const cityName = cityData.name;
 
+  const pageTitle =
+    service.id === "air-ambulance"
+      ? `Air Ambulance Service in ${cityName} | Flight & ICU (24/7)`
+      : `${service.name} in ${cityName} | 24/7 Fast Dispatch`;
+
+  const pageDesc =
+    service.id === "air-ambulance"
+      ? `24/7 Air Ambulance Service & Ambulance by Flight in ${cityName} (${cityData.zones?.slice(0, 2).join(", ") || cityName}). ICU charter & stretcher. Call +91 95553 25902.`
+      : `24/7 ${service.name} in ${cityName} (${cityData.zones?.slice(0, 2).join(", ") || cityName}). 15-30 min dispatch & transparent rates. Call +91 95553 25902.`;
+
   return {
-    title: `${service.name} in ${cityName} | 24/7 Fast Dispatch`,
-    description: `24/7 ${service.name} in ${cityName} (${cityData.zones?.slice(0, 2).join(", ") || cityName}). 15-30 min dispatch & transparent rates. Call +91 95553 25902.`,
-    keywords: `${service.name.toLowerCase()} in ${cityName}, ${service.name.toLowerCase()} near me, ${service.alternateNames ? service.alternateNames.join(", ") : ""}, 24/7 ${cityName} ${service.name.toLowerCase()}, emergency ${service.name.toLowerCase()} contact ${cityName}`,
+    title: pageTitle,
+    description: pageDesc,
+    keywords: `${service.name.toLowerCase()} service in ${cityName}, ${service.name.toLowerCase()} in ${cityName}, ambulance service in ${cityName}, ambulance service by flight, ${service.name.toLowerCase()} near me, ${service.alternateNames ? service.alternateNames.join(", ") : ""}`,
     alternates: {
       canonical: `https://bhartiyanairambulanceservices.in/${fullSlug}`,
     },
     openGraph: {
-      title: `${service.name} in ${cityName} | 24/7 Bharat Dispatch`,
-      description: `Immediate 24/7 ${service.name} in ${cityName}. Fast dispatch within 15-30 minutes. Call +91 95553 25902.`,
+      title: pageTitle,
+      description: pageDesc,
       url: `https://bhartiyanairambulanceservices.in/${fullSlug}`,
       type: "website",
       images: [{ url: service.imgSrc || "/images/slide1.jpg" }],
@@ -605,7 +615,7 @@ export default function DynamicProgrammaticLandingPage({ params }) {
           {/* Same service in other major cities */}
           <div className="pt-10 border-t border-white/10">
             <h3 className="text-xl md:text-2xl font-black mb-6 text-center md:text-left">
-              {service.name} in Other Major Indian Cities & Neighborhoods
+              {service.name} in Other Major Indian Cities &amp; Neighborhoods
             </h3>
             <div className="flex flex-wrap gap-3 justify-center md:justify-start">
               {cities
@@ -620,6 +630,57 @@ export default function DynamicProgrammaticLandingPage({ params }) {
                     {service.name} in {c.name}
                   </Link>
                 ))}
+            </div>
+          </div>
+
+          {/* Essential Cost, Cargo & Legal Procedure Guides */}
+          <div className="mt-10 pt-10 border-t border-white/10">
+            <h3 className="text-xl md:text-2xl font-black mb-6 text-center md:text-left">
+              Cost Breakdown, Airport Cargo &amp; Legal Procedure Guides
+            </h3>
+            <div className="flex flex-wrap gap-3 justify-center md:justify-start">
+              <Link
+                href="/News/air-ambulance-service-cost-by-flight-india"
+                className="bg-medical-blue/30 hover:bg-medical-blue border border-medical-blue/40 px-4 py-2.5 rounded-xl text-xs md:text-sm font-bold transition-all"
+              >
+                Air Ambulance Service &amp; Flight Transfer Cost India
+              </Link>
+              <Link
+                href="/News/dead-body-transportation-by-flight-guide"
+                className="bg-medical-red/20 hover:bg-medical-red border border-medical-red/30 px-4 py-2.5 rounded-xl text-xs md:text-sm font-bold transition-all"
+              >
+                Dead Body Transport by Flight Cost &amp; NOC Rules
+              </Link>
+              <Link
+                href="/News/igi-airport-delhi-dead-body-cargo-apho-clearance-guide"
+                className="bg-white/5 hover:bg-medical-blue border border-white/10 px-4 py-2.5 rounded-xl text-xs md:text-sm font-bold transition-all"
+              >
+                IGI Airport Delhi Cargo &amp; APHO Clearance
+              </Link>
+              <Link
+                href="/News/dead-body-transport-by-road-train-vs-flight-india"
+                className="bg-white/5 hover:bg-medical-blue border border-white/10 px-4 py-2.5 rounded-xl text-xs md:text-sm font-bold transition-all"
+              >
+                Road Ambulance vs Flight vs Train Cost
+              </Link>
+              <Link
+                href="/News/international-repatriation-mortal-remains-india"
+                className="bg-white/5 hover:bg-medical-blue border border-white/10 px-4 py-2.5 rounded-xl text-xs md:text-sm font-bold transition-all"
+              >
+                International Repatriation Embassy NOC Checklist
+              </Link>
+              <Link
+                href="/News/dead-body-freezer-box-at-home-guide"
+                className="bg-white/5 hover:bg-medical-blue border border-white/10 px-4 py-2.5 rounded-xl text-xs md:text-sm font-bold transition-all"
+              >
+                Dead Body Freezer Box Temperature &amp; Rental Guide
+              </Link>
+              <Link
+                href="/News/cremation-grounds-delhi-ncr-list-timings"
+                className="bg-white/5 hover:bg-medical-blue border border-white/10 px-4 py-2.5 rounded-xl text-xs md:text-sm font-bold transition-all"
+              >
+                Delhi NCR Cremation Grounds &amp; Timings
+              </Link>
             </div>
           </div>
         </div>

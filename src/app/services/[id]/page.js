@@ -134,6 +134,50 @@ export default function Page({ params }) {
                 </Link>
               ))}
             </div>
+
+            <div className="mt-12 pt-10 border-t border-white/10">
+              <h3 className="text-xl md:text-2xl font-black mb-5">
+                Helpful Cost, Airline Cargo &amp; Legal Procedure Guides
+              </h3>
+              <div className="flex flex-wrap gap-3">
+                <Link
+                  href="/News/air-ambulance-service-cost-by-flight-india"
+                  className="bg-medical-blue/30 hover:bg-medical-blue border border-medical-blue/40 px-4 py-2.5 rounded-xl text-xs md:text-sm font-bold transition-all"
+                >
+                  Air Ambulance Service &amp; Flight Transfer Cost India
+                </Link>
+                <Link
+                  href="/News/dead-body-transportation-by-flight-guide"
+                  className="bg-medical-red/20 hover:bg-medical-red border border-medical-red/30 px-4 py-2.5 rounded-xl text-xs md:text-sm font-bold transition-all"
+                >
+                  Dead Body Transport by Flight Cost (IndiGo &amp; Air India)
+                </Link>
+                <Link
+                  href="/News/igi-airport-delhi-dead-body-cargo-apho-clearance-guide"
+                  className="bg-white/5 hover:bg-medical-blue border border-white/10 px-4 py-2.5 rounded-xl text-xs md:text-sm font-bold transition-all"
+                >
+                  IGI Airport Delhi Cargo &amp; APHO Clearance
+                </Link>
+                <Link
+                  href="/News/dead-body-transport-by-road-train-vs-flight-india"
+                  className="bg-white/5 hover:bg-medical-blue border border-white/10 px-4 py-2.5 rounded-xl text-xs md:text-sm font-bold transition-all"
+                >
+                  Road Ambulance vs Flight vs Train Cost
+                </Link>
+                <Link
+                  href="/News/international-repatriation-mortal-remains-india"
+                  className="bg-white/5 hover:bg-medical-blue border border-white/10 px-4 py-2.5 rounded-xl text-xs md:text-sm font-bold transition-all"
+                >
+                  International Repatriation Embassy NOC Guide
+                </Link>
+                <Link
+                  href="/News/dead-body-freezer-box-at-home-guide"
+                  className="bg-white/5 hover:bg-medical-blue border border-white/10 px-4 py-2.5 rounded-xl text-xs md:text-sm font-bold transition-all"
+                >
+                  Freezer Box Temperature &amp; Rental FAQs
+                </Link>
+              </div>
+            </div>
           </div>
         </section>
       )}

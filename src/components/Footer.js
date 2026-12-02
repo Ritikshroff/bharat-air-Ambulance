@@ -214,6 +214,7 @@ const Footer = () => {
               Air Ambulance Services Across India
             </h4>
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-y-2 gap-x-4 text-xs text-gray-400">
+              <a href="/air-ambulance-service-in-india" className="hover:text-medical-red transition-colors">Air Ambulance India</a>
               <a href="/air-ambulance-service-in-delhi" className="hover:text-medical-red transition-colors">Air Ambulance Delhi</a>
               <a href="/air-ambulance-service-in-mumbai" className="hover:text-medical-red transition-colors">Air Ambulance Mumbai</a>
               <a href="/air-ambulance-service-in-bangalore" className="hover:text-medical-red transition-colors">Air Ambulance Bangalore</a>
@@ -224,8 +225,7 @@ const Footer = () => {
               <a href="/air-ambulance-service-in-ahmedabad" className="hover:text-medical-red transition-colors">Air Ambulance Ahmedabad</a>
               <a href="/air-ambulance-service-in-lucknow" className="hover:text-medical-red transition-colors">Air Ambulance Lucknow</a>
               <a href="/air-ambulance-service-in-patna" className="hover:text-medical-red transition-colors">Air Ambulance Patna</a>
-              <a href="/air-ambulance-service-in-chandigarh" className="hover:text-medical-red transition-colors">Air Ambulance Chandigarh</a>
-              <a href="/air-ambulance-service-in-guwahati" className="hover:text-medical-red transition-colors">Air Ambulance Guwahati</a>
+              <a href="/air-ambulance-service-in-delhi-airport" className="hover:text-medical-red transition-colors">Delhi Airport Air Ambulance</a>
             </div>
           </div>
 
@@ -314,6 +314,7 @@ const Footer = () => {
               Emergency Procedures, Flight Cargo & NRI Repatriation Guides
             </h4>
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-y-2 gap-x-4 text-xs text-gray-400">
+              <a href="/News/air-ambulance-service-cost-by-flight-india" className="hover:text-medical-red transition-colors">Air Ambulance Service &amp; Cost India</a>
               <a href="/News/dead-body-transportation-by-flight-guide" className="hover:text-medical-red transition-colors">Dead Body Transport by Flight Cost</a>
               <a href="/News/igi-airport-delhi-dead-body-cargo-apho-clearance-guide" className="hover:text-medical-red transition-colors">IGI Airport Delhi Cargo &amp; APHO Guide</a>
               <a href="/News/dead-body-transport-by-road-train-vs-flight-india" className="hover:text-medical-red transition-colors">Road vs Train vs Flight Body Transfer</a>

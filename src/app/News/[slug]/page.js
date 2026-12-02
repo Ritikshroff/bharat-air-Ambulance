@@ -2,9 +2,10 @@ import React from "react";
 import { guidesData, getGuideBySlug } from "@/data/guidesData";
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import { TrackedCallLink } from "@/components/TrackedCTA";
+import { TrackedCallLink, TrackedWhatsAppLink } from "@/components/TrackedCTA";
 import {
   FaPhoneAlt,
+  FaWhatsapp,
   FaClock,
   FaCalendarAlt,
   FaUserShield,
@@ -185,21 +186,31 @@ export default function GuideDetailPage({ params }) {
         <div className="bg-medical-blue text-white p-6 md:p-8 rounded-3xl shadow-xl flex flex-col md:flex-row items-center justify-between gap-6 mb-12">
           <div>
             <h3 className="text-xl font-black mb-1">
-              Facing an Immediate Emergency?
+              Need Exact Route Cost or Urgent Cargo Booking?
             </h3>
             <p className="text-white/80 text-sm">
-              Our 24/7 command center assists with flight cargo, ambulance, and
-              paperwork.
+              24/7 command center for IndiGo/Air India cargo, embalming, NOC &amp;
+              ambulance dispatch.
             </p>
           </div>
-          <TrackedCallLink
-            href="tel:+919555325902"
-            serviceName={`Emergency Guide: ${guide.title}`}
-            cityName="Pan-India"
-            className="bg-medical-red hover:bg-medical-red-dark text-white px-8 py-3.5 rounded-xl font-black text-base flex items-center gap-2 shrink-0 transition-transform active:scale-95 shadow-lg"
-          >
-            <FaPhoneAlt /> +91-95553 25902
-          </TrackedCallLink>
+          <div className="flex flex-col sm:flex-row gap-3 w-full md:w-auto shrink-0">
+            <TrackedCallLink
+              href="tel:+919555325902"
+              serviceName={`Emergency Guide: ${guide.title}`}
+              cityName="Pan-India"
+              className="bg-medical-red hover:bg-medical-red-dark text-white px-6 py-3.5 rounded-xl font-black text-base flex items-center justify-center gap-2 transition-transform active:scale-95 shadow-lg"
+            >
+              <FaPhoneAlt /> +91-95553 25902
+            </TrackedCallLink>
+            <TrackedWhatsAppLink
+              href={`https://wa.me/919555325902?text=${encodeURIComponent(`Hello Bharat Emergency Team, I need route cost and assistance regarding: ${guide.title}`)}`}
+              serviceName={`Emergency Guide: ${guide.title}`}
+              cityName="Pan-India"
+              className="bg-green-500 hover:bg-green-600 text-white px-6 py-3.5 rounded-xl font-black text-base flex items-center justify-center gap-2 transition-transform active:scale-95 shadow-lg"
+            >
+              <FaWhatsapp size={20} /> WhatsApp Cost
+            </TrackedWhatsAppLink>
+          </div>
         </div>
 
         {/* Structured Cost / Comparison Table (GEO / Featured Snippet) */}
@@ -234,6 +245,27 @@ export default function GuideDetailPage({ params }) {
                   ))}
                 </tbody>
               </table>
+            </div>
+            <div className="mt-4 p-4 md:p-5 bg-green-50 border border-green-100 rounded-2xl flex flex-col sm:flex-row items-center justify-between gap-4">
+              <p className="text-sm font-bold text-medical-dark text-center sm:text-left">
+                Want exact today&apos;s charges for your city-to-city route?
+              </p>
+              <div className="flex flex-wrap gap-2.5 justify-center shrink-0">
+                <TrackedWhatsAppLink
+                  href={`https://wa.me/919555325902?text=${encodeURIComponent(`Hello Bharat Team, please share exact cost for my route from guide: ${guide.title}`)}`}
+                  serviceName={`Guide Table CTA: ${guide.title}`}
+                  cityName="Pan-India"
+                  className="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-xl font-bold text-xs sm:text-sm flex items-center gap-1.5"
+                >
+                  <FaWhatsapp size={16} /> Get Quote on WhatsApp
+                </TrackedWhatsAppLink>
+                <a
+                  href="#quote"
+                  className="bg-medical-blue hover:bg-medical-blue-dark text-white px-4 py-2 rounded-xl font-bold text-xs sm:text-sm"
+                >
+                  Request Callback
+                </a>
+              </div>
             </div>
           </div>
         )}
