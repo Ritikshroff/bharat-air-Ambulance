@@ -12,9 +12,9 @@ import {
 } from "react-icons/fa";
 
 export const metadata = {
-  title: "Emergency Procedures, Legal Guidelines & Mortuary Guides | Bharat",
+  title: "Air Ambulance & Body Transfer Guides India | 24/7",
   description:
-    "Authoritative guides on domestic dead body transport by flight, international mortal remains repatriation, electric cremation grounds in Delhi NCR, and freezer box rentals.",
+    "Guides on Worldwide & Domestic Air Ambulance, Road ICU rates, Flight Body Cargo, APHO customs & cremation in India. Call +91 95553 25902.",
   alternates: {
     canonical: "https://bhartiyanairambulanceservices.in/News",
   },

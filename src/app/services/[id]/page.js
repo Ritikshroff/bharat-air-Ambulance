@@ -1,8 +1,9 @@
 import React from "react";
-import { servicesData, serviceToPrefixMap } from "@/data/servicesData";
+import { servicesData, serviceToPrefixMap, isValidServiceCityCombo } from "@/data/servicesData";
 import { cities } from "@/data/cities";
 import ServiceClient from "./ServiceClient";
 import Link from "next/link";
+import { notFound } from "next/navigation";
 import { FaMapMarkerAlt } from "react-icons/fa";
 
 export async function generateMetadata({ params }) {
@@ -11,9 +12,17 @@ export async function generateMetadata({ params }) {
 
   if (!service) return { title: "Service Not Found" };
 
+  const rawTitle = `24/7 ${service.name} India | Clear Rates`;
+  const title = rawTitle.length <= 60 ? rawTitle : `${service.name} India | 24/7`;
+  const rawDesc = `${service.shortDesc} 24/7 dispatch from Delhi IGI across India. Call +91 95553 25902.`;
+  const description =
+    rawDesc.length <= 155
+      ? rawDesc
+      : `24/7 ${service.name} across Delhi NCR & Pan-India. Instant dispatch. Call +91 95553 25902.`;
+
   return {
-    title: `24/7 ${service.name} India | Rapid Dispatch & Clear Rates`,
-    description: `${service.shortDesc} 24/7 dispatch from IGI Airport Delhi across India & globally. Call +91 95553 25902.`,
+    title,
+    description,
     alternates: {
       canonical: `https://bhartiyanairambulanceservices.in/services/${service.id}`,
     },
@@ -37,7 +46,7 @@ export default function Page({ params }) {
   const service = servicesData.find((s) => s.id === id);
 
   if (!service) {
-    return <ServiceClient service={null} />;
+    notFound();
   }
 
   const prefix = serviceToPrefixMap[service.id];
@@ -123,16 +132,30 @@ export default function Page({ params }) {
               </h2>
             </div>
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3">
-              {cities.map((city) => (
-                <Link
-                  key={city.slug}
-                  href={`/${prefix}${city.slug}`}
-                  className="bg-white/5 hover:bg-medical-red border border-white/10 p-3 rounded-xl text-xs font-bold transition-all flex items-center gap-2 group"
-                >
-                  <FaMapMarkerAlt className="text-medical-red group-hover:text-white shrink-0" />
-                  <span className="truncate">{city.name}</span>
-                </Link>
-              ))}
+              {cities
+                .filter((city) => isValidServiceCityCombo(service.id, city.slug))
+                .map((city) => (
+                  <Link
+                    key={city.slug}
+                    href={`/${prefix}${city.slug}`}
+                    className="bg-white/5 hover:bg-medical-red border border-white/10 p-3 rounded-xl text-xs font-bold transition-all flex items-center gap-2 group"
+                  >
+                    <FaMapMarkerAlt className="text-medical-red group-hover:text-white shrink-0" />
+                    <span className="truncate">{city.name}</span>
+                  </Link>
+                ))}
+            </div>
+
+            <div className="mt-10 p-6 md:p-8 rounded-3xl bg-white/5 border border-white/10">
+              <h3 className="text-base md:text-lg font-black text-white mb-2">
+                24/7 Service Active Across All 28 Indian States, UTs &amp; Global Countries
+              </h3>
+              <p className="text-xs md:text-sm text-gray-300 leading-relaxed mb-3">
+                <strong>Interstate All-India:</strong> Delhi NCR, Uttar Pradesh, Bihar, Maharashtra, Gujarat, Rajasthan, Karnataka, Tamil Nadu, Telangana, West Bengal, Odisha, Madhya Pradesh, Chhattisgarh, Jharkhand, Punjab, Haryana, Kerala, Assam, Uttarakhand, Himachal Pradesh, J&amp;K, Goa, Andhra Pradesh, Tripura, Manipur, Meghalaya, Nagaland, Mizoram, Arunachal Pradesh, Sikkim &amp; all UTs.
+              </p>
+              <p className="text-xs md:text-sm text-gray-300 leading-relaxed">
+                <strong>Worldwide Corridors (↔ India / Delhi DEL):</strong> UAE (Dubai, Abu Dhabi, Sharjah), Saudi Arabia (Riyadh, Jeddah), Qatar, Kuwait, Oman, Bahrain, USA, UK, Canada, Singapore, Australia, Germany, Thailand, Nepal &amp; Bangladesh.
+              </p>
             </div>
 
             <div className="mt-12 pt-10 border-t border-white/10">
@@ -141,10 +164,22 @@ export default function Page({ params }) {
               </h3>
               <div className="flex flex-wrap gap-3">
                 <Link
+                  href="/News/international-air-ambulance-worldwide-india-guide"
+                  className="bg-medical-red/20 hover:bg-medical-red border border-medical-red/40 px-4 py-2.5 rounded-xl text-xs md:text-sm font-bold transition-all"
+                >
+                  Worldwide Air Ambulance (Dubai, USA, UK, SG ↔ India)
+                </Link>
+                <Link
                   href="/News/air-ambulance-service-cost-by-flight-india"
                   className="bg-medical-blue/30 hover:bg-medical-blue border border-medical-blue/40 px-4 py-2.5 rounded-xl text-xs md:text-sm font-bold transition-all"
                 >
                   Air Ambulance Service &amp; Flight Transfer Cost India
+                </Link>
+                <Link
+                  href="/News/icu-road-ambulance-cost-per-km-india"
+                  className="bg-medical-blue/30 hover:bg-medical-blue border border-medical-blue/40 px-4 py-2.5 rounded-xl text-xs md:text-sm font-bold transition-all"
+                >
+                  Road ICU &amp; Ventilator Ambulance Cost Per Km India
                 </Link>
                 <Link
                   href="/News/dead-body-transportation-by-flight-guide"

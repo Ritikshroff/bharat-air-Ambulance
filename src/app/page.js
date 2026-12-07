@@ -13,24 +13,33 @@ import {
 } from "react-icons/fa";
 
 export const metadata = {
-  title: "Dead Body Transfer by Flight & Air Ambulance India (24/7)",
+  title: "Air Ambulance India & Worldwide | Road ICU & Cargo (24/7)",
   description:
-    "24/7 Dead Body Transport by Flight Cargo & AC Ambulance across India & IGI Airport Delhi. ICU Air Ambulance & Hearse Van. Call +91 95553 25902.",
+    "24/7 Air Ambulance Worldwide & Pan-India from Delhi IGI Airport. Road ICU Ambulance & Dead Body Flight Cargo/Repatriation. Call +91 95553 25902.",
   alternates: {
     canonical: "https://bhartiyanairambulanceservices.in",
   },
 };
 
+const ALL_INDIAN_STATES_AND_UTS = [
+  "Delhi NCR", "Maharashtra", "Uttar Pradesh", "Bihar", "Gujarat", "Rajasthan",
+  "Karnataka", "Tamil Nadu", "Telangana", "West Bengal", "Odisha", "Madhya Pradesh",
+  "Chhattisgarh", "Jharkhand", "Assam", "Punjab", "Haryana", "Kerala",
+  "Uttarakhand", "Himachal Pradesh", "Jammu & Kashmir", "Andhra Pradesh", "Goa",
+  "Tripura", "Manipur", "Meghalaya", "Nagaland", "Mizoram", "Arunachal Pradesh",
+  "Sikkim", "Chandigarh", "Puducherry", "Ladakh",
+];
+
 export default function Home() {
   const globalCorridors = [
-    { label: "UAE (Dubai)", href: "/News/uae-dubai-to-india-dead-body-repatriation-guide" },
-    { label: "United Kingdom", href: "/News/uk-canada-to-india-dead-body-repatriation-guide" },
-    { label: "USA", href: "/News/usa-to-india-dead-body-repatriation-guide" },
-    { label: "Singapore", href: "/News/international-repatriation-mortal-remains-india" },
-    { label: "Canada & Europe", href: "/News/uk-canada-to-india-dead-body-repatriation-guide" },
-    { label: "Domestic Air Cargo", href: "/News/dead-body-transportation-by-flight-guide" },
-    { label: "Pan-India Hearse Van", href: "/services/hearse-van-services" },
-    { label: "Air Ambulance India", href: "/services/air-ambulance" },
+    { label: "Worldwide Air Ambulance Guide", href: "/News/international-air-ambulance-worldwide-india-guide" },
+    { label: "Delhi ↔ Pan-India Air Ambulance", href: "/News/air-ambulance-service-cost-by-flight-india" },
+    { label: "UAE / Dubai ↔ India", href: "/News/uae-dubai-to-india-dead-body-repatriation-guide" },
+    { label: "USA ↔ Delhi / India", href: "/News/usa-to-india-dead-body-repatriation-guide" },
+    { label: "UK & Canada ↔ India", href: "/News/uk-canada-to-india-dead-body-repatriation-guide" },
+    { label: "Singapore, Saudi & Qatar", href: "/News/international-repatriation-mortal-remains-india" },
+    { label: "Road ICU Ambulance Cost/Km", href: "/News/icu-road-ambulance-cost-per-km-india" },
+    { label: "All Air Ambulance Services", href: "/services/air-ambulance" },
   ];
 
   return (
@@ -41,9 +50,9 @@ export default function Home() {
       <div className="bg-medical-blue py-6">
         <div className="container mx-auto px-4 flex items-center justify-between gap-8 md:gap-4 overflow-x-auto scrollbar-hide">
           {[
-            { icon: <FaClock />, text: "24/7 Availability" },
-            { icon: <FaCheckCircle />, text: "ICU Medical Equipment" },
-            { icon: <FaGlobeAmericas />, text: "40+ Cities & Global Support" },
+            { icon: <FaClock />, text: "24/7 Flight & Ground Dispatch" },
+            { icon: <FaCheckCircle />, text: "Charter Jet & Road ICU" },
+            { icon: <FaGlobeAmericas />, text: "All 28 States & Worldwide Support" },
           ].map((item, idx) => (
             <div
               key={idx}
@@ -91,25 +100,25 @@ export default function Home() {
           <div className="grid lg:grid-cols-2 gap-16 md:gap-24 items-center">
             <div>
               <h2 className="text-3xl md:text-5xl font-black text-medical-dark mb-8 md:mb-12 leading-[1.1]">
-                Global Repatriation <br />
-                <span className="text-medical-blue">Across 150+ Countries</span>
+                Worldwide Air Ambulance &amp; <br />
+                <span className="text-medical-blue">All-India Interstate Dispatch</span>
               </h2>
               <div className="space-y-10 md:space-y-12">
                 {[
                   {
                     step: "01",
-                    title: "Case Activation",
-                    desc: "Contact our international command center with patient location and destination.",
+                    title: "24/7 Global & Delhi NCR Command",
+                    desc: "Call from any Indian state or abroad (Dubai, Saudi, Qatar, USA, UK, Canada, Singapore, Europe) with hospital & patient details.",
                   },
                   {
                     step: "02",
-                    title: "Logistics Sync",
-                    desc: "Coordination with global aviation authorities, embassies, and hospital medical teams.",
+                    title: "Flight Permits, Stretcher & Airport Clearances",
+                    desc: "Immediate MEDIF airline stretcher / Charter Jet takeoff permits, DGCA routing, Embassy NOC, or APHO customs clearance.",
                   },
                   {
                     step: "03",
-                    title: "Medical Transit",
-                    desc: "Specialized aero-medical transfer or dignified mortal remains transit with 24/7 tracking.",
+                    title: "Bed-to-Bed ICU Flight or Road Transfer",
+                    desc: "Critical-care doctors onboard Charter/Commercial flights, GPS Road ICU Ventilator vans, or dignified mortal remains transit across every Indian state.",
                   },
                 ].map((item, idx) => (
                   <div key={idx} className="flex gap-6 md:gap-8 items-start">
@@ -129,16 +138,16 @@ export default function Home() {
               </div>
             </div>
             <div className="relative mt-12 lg:mt-0">
-              <div className="bg-medical-blue-light rounded-[2.5rem] md:rounded-[4rem] p-8 md:p-16 relative z-10 border border-medical-blue/5">
-                <h3 className="text-2xl md:text-3xl font-black text-medical-blue mb-6">
-                  Global Reach
+              <div className="bg-medical-blue-light rounded-[2.5rem] md:rounded-[4rem] p-8 md:p-14 relative z-10 border border-medical-blue/5">
+                <h3 className="text-2xl md:text-3xl font-black text-medical-blue mb-4">
+                  Worldwide &amp; All-28-States Reach
                 </h3>
-                <p className="text-medical-dark/70 mb-8 md:mb-12 font-medium text-sm md:text-lg">
-                  Connecting all major Indian cities with international hubs
-                  like Dubai, London, New York, Toronto, and Singapore for seamless
-                  repatriation.
+                <p className="text-medical-dark/70 mb-6 md:mb-8 font-medium text-sm md:text-lg">
+                  Direct <strong>Delhi IGI (DEL)</strong> &amp; metro airport corridors connecting{" "}
+                  <strong>UAE, Saudi, Qatar, USA, UK, Canada, Singapore &amp; Australia</strong>{" "}
+                  with every state &amp; UT across India.
                 </p>
-                <ul className="grid grid-cols-2 gap-y-4 md:gap-y-6 gap-x-4">
+                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-y-3 md:gap-y-4 gap-x-4 mb-8">
                   {globalCorridors.map((corridor) => (
                     <li key={corridor.label}>
                       <Link
@@ -151,6 +160,21 @@ export default function Home() {
                     </li>
                   ))}
                 </ul>
+                <div className="pt-6 border-t border-medical-blue/10">
+                  <p className="text-xs font-black uppercase tracking-wider text-medical-dark/60 mb-3">
+                    Accepting 24/7 Calls From All Indian States &amp; UTs:
+                  </p>
+                  <div className="flex flex-wrap gap-1.5">
+                    {ALL_INDIAN_STATES_AND_UTS.map((st) => (
+                      <span
+                        key={st}
+                        className="bg-white/80 text-medical-dark px-2.5 py-1 rounded-lg text-[11px] font-bold border border-medical-blue/10"
+                      >
+                        {st}
+                      </span>
+                    ))}
+                  </div>
+                </div>
               </div>
               {/* Decorative elements */}
               <div className="absolute -top-12 -right-12 w-64 h-64 bg-medical-red/5 rounded-full blur-3xl hidden md:block"></div>

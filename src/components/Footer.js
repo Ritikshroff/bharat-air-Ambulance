@@ -196,7 +196,7 @@ const Footer = () => {
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-y-2 gap-x-4 text-xs text-gray-400">
               <a href="/dead-body-transportation-in-india" className="hover:text-medical-red transition-colors">Body Transfer in India</a>
               <a href="/dead-body-transportation-in-igi-airport-delhi" className="hover:text-medical-red transition-colors">IGI Airport Delhi Cargo</a>
-              <a href="/dead-body-transportation-in-delhi-airport" className="hover:text-medical-red transition-colors">Delhi Airport Cargo</a>
+              <a href="/dead-body-repatriation-in-delhi" className="hover:text-medical-red transition-colors">International Repatriation Delhi</a>
               <a href="/dead-body-transportation-in-delhi-ncr" className="hover:text-medical-red transition-colors">Body Transfer Delhi NCR</a>
               <a href="/dead-body-transportation-in-delhi" className="hover:text-medical-red transition-colors">Body Transfer Delhi</a>
               <a href="/dead-body-transportation-in-gurgaon" className="hover:text-medical-red transition-colors">Body Transfer Gurgaon</a>
@@ -211,21 +211,53 @@ const Footer = () => {
 
           <div>
             <h4 className="text-sm font-bold text-white uppercase tracking-wider mb-4">
-              Air Ambulance Services Across India
+              Air Ambulance Services (Worldwide ↔ Delhi NCR &amp; All 28 States)
             </h4>
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-y-2 gap-x-4 text-xs text-gray-400">
               <a href="/air-ambulance-service-in-india" className="hover:text-medical-red transition-colors">Air Ambulance India</a>
               <a href="/air-ambulance-service-in-delhi" className="hover:text-medical-red transition-colors">Air Ambulance Delhi</a>
+              <a href="/air-ambulance-service-in-delhi-ncr" className="hover:text-medical-red transition-colors">Air Ambulance Delhi NCR</a>
+              <a href="/air-ambulance-service-in-igi-airport-delhi" className="hover:text-medical-red transition-colors">IGI Airport Delhi Air Ambulance</a>
               <a href="/air-ambulance-service-in-mumbai" className="hover:text-medical-red transition-colors">Air Ambulance Mumbai</a>
               <a href="/air-ambulance-service-in-bangalore" className="hover:text-medical-red transition-colors">Air Ambulance Bangalore</a>
               <a href="/air-ambulance-service-in-hyderabad" className="hover:text-medical-red transition-colors">Air Ambulance Hyderabad</a>
               <a href="/air-ambulance-service-in-chennai" className="hover:text-medical-red transition-colors">Air Ambulance Chennai</a>
               <a href="/air-ambulance-service-in-kolkata" className="hover:text-medical-red transition-colors">Air Ambulance Kolkata</a>
-              <a href="/air-ambulance-service-in-pune" className="hover:text-medical-red transition-colors">Air Ambulance Pune</a>
               <a href="/air-ambulance-service-in-ahmedabad" className="hover:text-medical-red transition-colors">Air Ambulance Ahmedabad</a>
               <a href="/air-ambulance-service-in-lucknow" className="hover:text-medical-red transition-colors">Air Ambulance Lucknow</a>
               <a href="/air-ambulance-service-in-patna" className="hover:text-medical-red transition-colors">Air Ambulance Patna</a>
-              <a href="/air-ambulance-service-in-delhi-airport" className="hover:text-medical-red transition-colors">Delhi Airport Air Ambulance</a>
+              <a href="/air-ambulance-service-in-bhubaneswar" className="hover:text-medical-red transition-colors">Air Ambulance Bhubaneswar</a>
+              <a href="/air-ambulance-service-in-guwahati" className="hover:text-medical-red transition-colors">Air Ambulance Guwahati</a>
+              <a href="/air-ambulance-service-in-raipur" className="hover:text-medical-red transition-colors">Air Ambulance Raipur</a>
+              <a href="/air-ambulance-service-in-kochi" className="hover:text-medical-red transition-colors">Air Ambulance Kochi</a>
+              <a href="/air-ambulance-service-in-amritsar" className="hover:text-medical-red transition-colors">Air Ambulance Amritsar</a>
+              <a href="/air-ambulance-service-in-srinagar" className="hover:text-medical-red transition-colors">Air Ambulance Srinagar</a>
+            </div>
+          </div>
+
+          <div>
+            <h4 className="text-sm font-bold text-white uppercase tracking-wider mb-4">
+              24/7 Road, ICU &amp; Ventilator Ambulance Services
+            </h4>
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-y-2 gap-x-4 text-xs text-gray-400">
+              <a href="/ambulance-service-in-delhi" className="hover:text-medical-red transition-colors">Ambulance Delhi</a>
+              <a href="/ambulance-service-in-delhi-ncr" className="hover:text-medical-red transition-colors">Ambulance Delhi NCR</a>
+              <a href="/ambulance-service-in-ahmedabad" className="hover:text-medical-red transition-colors">Ambulance Ahmedabad</a>
+              <a href="/ambulance-service-in-lucknow" className="hover:text-medical-red transition-colors">Ambulance Lucknow</a>
+              <a href="/ambulance-service-in-varanasi" className="hover:text-medical-red transition-colors">Ambulance Varanasi</a>
+              <a href="/ambulance-service-in-bhagalpur" className="hover:text-medical-red transition-colors">Ambulance Bhagalpur</a>
+              <a href="/ambulance-service-in-darbhanga" className="hover:text-medical-red transition-colors">Ambulance Darbhanga</a>
+              <a href="/ambulance-service-in-gorakhpur" className="hover:text-medical-red transition-colors">Ambulance Gorakhpur</a>
+              <a href="/ambulance-service-in-prayagraj" className="hover:text-medical-red transition-colors">Ambulance Prayagraj</a>
+              <a href="/ambulance-service-in-kanpur" className="hover:text-medical-red transition-colors">Ambulance Kanpur</a>
+              <a href="/ambulance-service-in-patna" className="hover:text-medical-red transition-colors">Ambulance Patna</a>
+              <a href="/ambulance-service-in-bhubaneswar" className="hover:text-medical-red transition-colors">Ambulance Bhubaneswar</a>
+              <a href="/ambulance-service-in-raipur" className="hover:text-medical-red transition-colors">Ambulance Raipur</a>
+              <a href="/ambulance-service-in-siliguri" className="hover:text-medical-red transition-colors">Ambulance Siliguri</a>
+              <a href="/ambulance-service-in-deoghar" className="hover:text-medical-red transition-colors">Ambulance Deoghar</a>
+              <a href="/ambulance-service-in-jodhpur" className="hover:text-medical-red transition-colors">Ambulance Jodhpur</a>
+              <a href="/ambulance-service-in-mumbai" className="hover:text-medical-red transition-colors">Ambulance Mumbai</a>
+              <a href="/ambulance-service-in-bangalore" className="hover:text-medical-red transition-colors">Ambulance Bangalore</a>
             </div>
           </div>
 
@@ -314,7 +346,9 @@ const Footer = () => {
               Emergency Procedures, Flight Cargo & NRI Repatriation Guides
             </h4>
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-y-2 gap-x-4 text-xs text-gray-400">
+              <a href="/News/international-air-ambulance-worldwide-india-guide" className="hover:text-medical-red transition-colors">Worldwide Air Ambulance ↔ India</a>
               <a href="/News/air-ambulance-service-cost-by-flight-india" className="hover:text-medical-red transition-colors">Air Ambulance Service &amp; Cost India</a>
+              <a href="/News/icu-road-ambulance-cost-per-km-india" className="hover:text-medical-red transition-colors">Road ICU Ambulance Cost Per Km India</a>
               <a href="/News/dead-body-transportation-by-flight-guide" className="hover:text-medical-red transition-colors">Dead Body Transport by Flight Cost</a>
               <a href="/News/igi-airport-delhi-dead-body-cargo-apho-clearance-guide" className="hover:text-medical-red transition-colors">IGI Airport Delhi Cargo &amp; APHO Guide</a>
               <a href="/News/dead-body-transport-by-road-train-vs-flight-india" className="hover:text-medical-red transition-colors">Road vs Train vs Flight Body Transfer</a>

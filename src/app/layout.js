@@ -14,15 +14,15 @@ import EmergencyStickyBar from "@/components/EmergencyStickyBar";
 
 export const metadata = {
   metadataBase: new URL("https://bhartiyanairambulanceservices.in"),
-  title: "Dead Body Transfer by Flight & Air Ambulance India (24/7)",
+  title: "Air Ambulance India & Worldwide | Road ICU & Cargo (24/7)",
   description:
-    "24/7 Dead Body Transport by Flight Cargo & AC Ambulance across India & IGI Airport Delhi. ICU Air Ambulance & Hearse Van. Call +91 95553 25902.",
+    "24/7 Air Ambulance Worldwide & Pan-India from Delhi IGI Airport. Road ICU Ambulance & Dead Body Flight Cargo/Repatriation. Call +91 95553 25902.",
   keywords:
-    "global air ambulance, hearse van service, dead body freezer box on rent, international repatriation india, cremation services, asthi visarjan, dead body transportation, bharat medical transport",
+    "air ambulance india, international air ambulance, worldwide medical evacuation india, delhi air ambulance, road icu ambulance, ventilator ambulance, dead body transport by flight, international repatriation india",
   openGraph: {
-    title: "Bharat Air Ambulance | 24/7 Global Repatriation & Emergency Logistics",
+    title: "Bharat Air Ambulance | Worldwide & Pan-India ICU Flight & Logistics",
     description:
-      "24/7 Global Medical Transportation & Funeral Logistics. Bridging India with the World with speed, dignity, and care.",
+      "24/7 Worldwide & Interstate Air Ambulance, Road ICU Ventilator Ambulance, and Mortal Remains Flight Cargo from Delhi IGI (DEL).",
     url: "https://bhartiyanairambulanceservices.in",
     type: "website",
     images: [{ url: "/images/slide1.jpg" }],
@@ -32,8 +32,9 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Bharat Air Ambulance & Emergency Mortuary Logistics",
-    description: "24/7 Global Air Ambulance, Dead Body Freezer Box on Rent, Hearse Van, and International Repatriation.",
+    title: "Bharat Air Ambulance Worldwide & Pan-India ICU Dispatch",
+    description:
+      "24/7 Worldwide & All-India Air Ambulance, Road ICU Ventilator Transfer, Dead Body Flight Cargo & Repatriation.",
     images: ["/images/slide1.jpg"],
   },
   robots: {
@@ -67,12 +68,28 @@ const globalSchema = {
         postalCode: "110037",
         addressCountry: "IN",
       },
-      areaServed: "IN",
+      areaServed: [
+        "India",
+        "United Arab Emirates",
+        "Saudi Arabia",
+        "Qatar",
+        "Kuwait",
+        "Oman",
+        "United States",
+        "United Kingdom",
+        "Canada",
+        "Singapore",
+        "Australia",
+        "Germany",
+        "Thailand",
+        "Nepal",
+        "Bangladesh",
+      ],
     },
     {
       "@type": "EmergencyService",
       "@id": "https://bhartiyanairambulanceservices.in/#emergency-service",
-      name: "Bharat 24/7 Dead Body Flight Cargo, Air Ambulance & Mortuary Transport",
+      name: "Bharat 24/7 Worldwide Air Ambulance, Road ICU & Dead Body Repatriation",
       url: "https://bhartiyanairambulanceservices.in",
       image: "https://bhartiyanairambulanceservices.in/images/slide1.jpg",
       telephone: "+919555325902",

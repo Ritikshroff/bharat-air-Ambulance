@@ -4,9 +4,19 @@ import { trackCallClick } from "@/utils/analytics";
 
 const faqData = [
   {
-    question: "How fast can an Air Ambulance be arranged in India?",
+    question: "How fast can an Air Ambulance be arranged in India & Worldwide?",
     answer:
-      "Our aero-medical team activates domestic ICU Air Ambulance charters and commercial stretcher transfers within 2 to 4 hours across India. Every flight includes onboard critical care doctors, ICU ventilators, cardiac monitors, and bed-to-bed ground ambulance support.",
+      "Our aero-medical team stationed near Delhi IGI Airport (DEL) activates domestic ICU Air Ambulance charters and commercial flight stretchers within 2 to 4 hours across all 28 Indian states, and 4 to 12 hours globally (UAE, Saudi, Qatar, USA, UK, Canada, Singapore, Australia) with critical care doctors, ventilators, and bed-to-bed ground ICU support.",
+  },
+  {
+    question: "Do you arrange International Air Ambulance & Dead Body Repatriation from abroad to India?",
+    answer:
+      "Yes. We specialize in bringing both critical ICU patients (via private medevac jets or international airline stretchers) and mortal remains back to Delhi NCR or any hometown across India from Dubai/UAE, Saudi Arabia, Qatar, Kuwait, USA, UK, Canada, Singapore, Europe, and Australia — handling MEDIF permits, Embassy NOC, and APHO customs clearance.",
+  },
+  {
+    question: "What is the cost of Road & ICU Ventilator Ambulance across India?",
+    answer:
+      "We dispatch 24/7 GPS-tracked BLS (₹1,500–₹3,500 local) and ICU Ventilator/Cardiac ACLS ambulances (₹22–₹45/km outstation) across Delhi NCR and all Indian states within 15–25 minutes for local hospital shifts, airport transfers, and long-distance highway transfers.",
   },
   {
     question: "What is the cost of transporting a dead body by flight in India?",
@@ -14,9 +24,9 @@ const faqData = [
       "Domestic air cargo freight for mortal remains on IndiGo, Air India, or SpiceJet typically ranges from ₹25,000 to ₹65,000 depending on route distance and gross coffin weight (80–120 KG), plus embalming, hermetically sealed zinc-lined coffin box, and police NOC coordination.",
   },
   {
-    question: "Are your Hearse Van, Freezer Box & Funeral services available in multiple cities?",
+    question: "Are your Air Ambulance, Road Ambulance, Hearse Van & Freezer Box services available in every state?",
     answer:
-      "Yes, we provide 24/7 AC Hearse Vans (Shav Vahan), Dead Body Freezer Boxes on rent, cremation management, and Asthi Visarjan across 40+ major cities and neighborhood hubs in India including Delhi NCR, Mumbai, Bangalore, Hyderabad, Chennai, Ahmedabad, Kolkata, Pune, Lucknow, and Jaipur.",
+      "Yes, we accept 24/7 bookings from all 28 Indian states and Union Territories — including Delhi NCR, UP, Bihar, Odisha, Maharashtra, Gujarat, Karnataka, Tamil Nadu, Telangana, West Bengal, Rajasthan, Punjab, Kerala, Chhattisgarh, Jharkhand, Assam/Northeast, J&K, and Uttarakhand.",
   },
   {
     question: "How long does a Dead Body Freezer Box preserve mortal remains at home?",
@@ -24,14 +34,9 @@ const faqData = [
       "Our stainless steel mobile mortuary freezer boxes maintain sub-zero temperatures between -2°C and -15°C to safely preserve the body at home for 48 to 72 hours on a standard domestic 220V power socket. Home delivery and setup take 30 to 45 minutes.",
   },
   {
-    question: "What to do if a family death occurs away from home or abroad?",
-    answer:
-      "Call our 24/7 command center at +91 95553 25902 immediately. For domestic cases, we arrange local hospital discharge, police NOC, embalming, sealed coffin boxing, and flight cargo or interstate AC hearse transport. For international cases (UAE, USA, UK, Canada, Singapore), we coordinate Indian Embassy/Consulate NOC, passport cancellation, and Indian APHO airport customs clearance.",
-  },
-  {
     question: "Can you coordinate complete cremation and Asthi Visarjan arrangements?",
     answer:
-      "Yes. From booking electric, CNG, or traditional wood cremation slots at municipal ghats (such as Nigambodh Ghat, Lodhi Road, Banganga, Wilson Garden, and local shamshan ghats) to providing pandit ji, antim sanskar samagri, and sacred Asthi Visarjan in Haridwar, Varanasi, or Allahabad, our team handles every ritual respectfully.",
+      "Yes. From booking electric, CNG, or traditional wood cremation slots at municipal ghats (such as Nigambodh Ghat, Lodhi Road, Banganga, Wilson Garden, and local shamshan ghats) to providing pandit ji, antim sanskar samagri, and sacred Asthi Visarjan in Haridwar, Varanasi, or Prayagraj Sangam, our team handles every ritual respectfully.",
   },
 ];
 

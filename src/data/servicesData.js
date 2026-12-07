@@ -45,6 +45,36 @@ export const servicesData = [
     ],
   },
   {
+    id: "ambulance-service",
+    name: "Road & ICU Ambulance",
+    hindiName: "24/7 आईसीयू एवं रोड एम्बुलेंस सेवा (Road & ICU Ambulance)",
+    alternateNames: [
+      "ICU Ambulance Service",
+      "Ventilator Ambulance",
+      "ALS & BLS Ambulance",
+      "Cardiac Ambulance Service",
+      "Outstation Patient Transfer Ambulance",
+      "रोड एवं वेंटिलेटर एम्बुलेंस",
+    ],
+    slugPrefix: "ambulance-service-in-",
+    title: "24/7 Road, ICU Ventilator, ALS & BLS Ambulance Service",
+    quickAnswer:
+      "Our Road & ICU Ambulance service dispatches ALS Ventilator, Cardiac, Oxygen, and BLS ambulances within 15 to 20 minutes across Delhi NCR and all major Indian states. Includes trained paramedics, ICU doctors on request, multipara monitors, and hospital-to-hospital or airport transfers.",
+    imgSrc: "/images/slide2.jpg",
+    icon: <FaHospitalSymbol className="text-medical-red" />,
+    shortDesc:
+      "24/7 ALS Ventilator, Cardiac, BLS & outstation patient transfer ambulances across India.",
+    fullDesc:
+      "We operate GPS-tracked BLS, ACLS, Ventilator ICU, and Cardiac road ambulances for intra-city emergencies, hospital bed-to-bed shifts, airport runway pickups (Delhi IGI & state airports), and long-distance interstate transfers connecting AIIMS, Medanta, Apollo, Max, and regional medical colleges.",
+    features: [
+      "15–20 Minute Local Dispatch Across Major Hospital Corridors",
+      "Full ICU Ventilator, Multipara Monitor, BiPAP & Infusion Pumps",
+      "Trained Critical Care Paramedics & Emergency Physicians on Call",
+      "Delhi NCR ↔ Any State Outstation Patient Transfer Support",
+      "Direct Tarmac & Terminal Transfer for Air Ambulance Connections",
+    ],
+  },
+  {
     id: "freezer-box-services",
     name: "Dead Body Freezer Box",
     hindiName: "डेड बॉडी फ्रीज़र बॉक्स (Dead Body Freezer Box on Rent)",
@@ -245,15 +275,29 @@ export const serviceFaqMap = {
   "air-ambulance": (city, cityName) => [
     {
       q: `What is the activation time for an air ambulance service in ${cityName}?`,
-      a: `Inquiry response is within 15 minutes. Flight takeoff from ${city.airport} is typically activated within 2 to 4 hours post medical clearance and aviation permits.`,
+      a: `Inquiry response is within 15 minutes. Flight takeoff from ${city.airport} (especially between ${cityName} and Delhi NCR / metro super-speciality hubs) is typically activated within 2 to 4 hours post medical clearance and aviation permits.`,
     },
     {
       q: `Do you provide ambulance service by flight and ground ICU transfer in ${cityName}?`,
-      a: `Yes, we provide complete bed-to-bed ambulance service by flight (both private ICU charter aircraft and cost-effective commercial airline medical stretchers), including ground ICU ambulance pickup from any hospital in ${cityName}.`,
+      a: `Yes, we provide complete bed-to-bed ambulance service by flight (both private ICU charter aircraft and cost-effective commercial airline medical stretchers), including ground ICU ambulance pickup from ${city.hospitals?.slice(0, 2).join(" or ") || `any hospital in ${cityName}`}.`,
     },
     {
-      q: `Can family members travel with the patient on the air ambulance?`,
-      a: `Yes, up to 1-2 attendants can usually accompany the patient depending on the aircraft type and medical equipment load.`,
+      q: `Can family members travel with the patient on the air ambulance from ${cityName}?`,
+      a: `Yes, up to 1-2 attendants can accompany the patient depending on the aircraft type (King Air / Learjet / Commercial Stretcher) and ICU equipment load.`,
+    },
+  ],
+  "ambulance-service": (city, cityName) => [
+    {
+      q: `How fast can an ICU ventilator or BLS ambulance reach hospitals in ${cityName}?`,
+      a: `Our nearest GPS-tracked fleet hub serving ${city.zones?.slice(0, 3).join(", ") || cityName} dispatches within 15 to 20 minutes to ${city.hospitals?.slice(0, 2).join(", ") || "major hospitals"} and residential sectors.`,
+    },
+    {
+      q: `Do you provide outstation ICU road ambulance from ${cityName} to Delhi NCR or AIIMS hubs?`,
+      a: `Yes, we run 24/7 interstate ventilator and cardiac ambulances between ${cityName} and AIIMS Delhi, Medanta Gurgaon, Max, Apollo, and state super-speciality centers with an emergency paramedic or ICU doctor onboard.`,
+    },
+    {
+      q: `What types of road ambulances are available in ${cityName}?`,
+      a: `We provide Basic Life Support (BLS with oxygen), Advanced Life Support (ALS with ICU ventilator, defibrillator, syringe pumps), Neonatal/Pediatric NICU transfers, and Airport Transfer ambulances connecting ${city.airport}.`,
     },
   ],
   "freezer-box-services": (city, cityName) => [
@@ -357,6 +401,7 @@ export const getServiceFaqs = (serviceId, city, cityName) => {
 // Mapping helpers to resolve any incoming programmatic slug
 export const serviceSlugMap = {
   "air-ambulance-service-in-": "air-ambulance",
+  "ambulance-service-in-": "ambulance-service",
   "dead-body-freezer-box-in-": "freezer-box-services",
   "hearse-van-service-in-": "hearse-van-services",
   "cremation-services-in-": "cremation-services",
@@ -368,6 +413,7 @@ export const serviceSlugMap = {
 
 export const serviceToPrefixMap = {
   "air-ambulance": "air-ambulance-service-in-",
+  "ambulance-service": "ambulance-service-in-",
   "freezer-box-services": "dead-body-freezer-box-in-",
   "hearse-van-services": "hearse-van-service-in-",
   "cremation-services": "cremation-services-in-",
@@ -375,6 +421,213 @@ export const serviceToPrefixMap = {
   "repatriation-services": "dead-body-repatriation-in-",
   "funeral-services": "funeral-services-in-",
   "asthi-visarjan": "asthi-visarjan-services-in-",
+};
+
+export const LIVING_PATIENT_SERVICES = ["air-ambulance", "ambulance-service"];
+
+const CONSOLIDATED_OVERLAPPING_CITIES = ["mahipalpur", "delhi-airport"];
+const AIRPORT_AND_NATIONAL_SERVICES = [
+  "air-ambulance",
+  "ambulance-service",
+  "dead-body-transportation",
+  "repatriation-services",
+  "hearse-van-services",
+];
+
+/**
+ * Single source of truth for static params, dynamic route guards, and sitemap.js.
+ * Prevents doorway overlap and illogical airport/national cremation/funeral combinations.
+ */
+export const isValidServiceCityCombo = (serviceId, citySlug) => {
+  if (!serviceId || !citySlug) return false;
+  if (CONSOLIDATED_OVERLAPPING_CITIES.includes(citySlug)) return false;
+  if (
+    (citySlug === "igi-airport-delhi" || citySlug === "india") &&
+    !AIRPORT_AND_NATIONAL_SERVICES.includes(serviceId)
+  ) {
+    return false;
+  }
+  return true;
+};
+
+/**
+ * Generates genuinely localized, service-matched copy, pricing estimates,
+ * and mission highlights for [city]/page.js so zero doorway clones occur.
+ */
+export const getServiceCityContent = (service, cityData) => {
+  const cityName = cityData.name;
+  const primaryHospital = cityData.hospitals?.[0] || `leading hospitals in ${cityName}`;
+  const secondaryHospital = cityData.hospitals?.[1] || `emergency wards across ${cityName}`;
+  const primaryGhat = cityData.cremationGrounds?.[0] || `authorized cremation grounds in ${cityName}`;
+  const primaryMortuary = cityData.mortuaries?.[0] || `government mortuary cold storage in ${cityName}`;
+  const primaryZones = cityData.zones?.slice(0, 3).join(", ") || cityName;
+  const isDelhiBase = ["delhi", "delhi-ncr", "igi-airport-delhi"].includes(cityData.slug);
+
+  if (service.id === "air-ambulance") {
+    const directAnswer = isDelhiBase
+      ? `Our ${cityName} Air Ambulance hub (stationed 5 mins from IGI Airport DEL) operates 24/7 ICU charter aircraft and commercial flight stretchers connecting ${cityName} with every Indian state and international hospital. Ground-to-tarmac dispatch via ${primaryHospital} & ${secondaryHospital} activates within 2–4 hours.`
+      : `Our 24/7 Air Ambulance in ${cityName} connects ${primaryHospital} and ${secondaryHospital} directly via ${cityData.airport} to AIIMS Delhi, Medanta Gurgaon, Apollo, and international hospitals. Both private ICU charter flights and commercial airline stretchers activate within 2–4 hours.`;
+
+    const overviewText = isDelhiBase
+      ? `${cityData.localContext} Whether a critical patient requires evacuation outbound from ${primaryHospital} to Mumbai, Chennai, Hyderabad, Bangalore, Dubai, or Singapore — or inbound to Delhi NCR super-speciality hospitals from any Tier-2 city — our aero-medical flight doctors, ECMO specialists, and tarmac ICU ambulances handle end-to-end bed-to-bed shifting.`
+      : `${cityData.localContext} Our aero-medical command center coordinates bedside ICU pickup from ${primaryHospital} and nearby sectors (${primaryZones}), runway ambulance clearance at ${cityData.airport}, and guaranteed ICU bed admission in Delhi NCR or metro centers.`;
+
+    const operationSummary = {
+      tag: "Verified Air Ambulance Flight Corridor",
+      title: isDelhiBase ? `${cityName} ↔ Pan-India / Global Charter` : `${cityName} → Delhi NCR / Metro Air Shift`,
+      from: cityData.caseStudy?.from || primaryHospital,
+      to: cityData.caseStudy?.to || "AIIMS / Medanta / Super-Speciality Hub",
+      detail:
+        cityData.caseStudy?.detail && /charter|flight|air|ecmo|evacuation|stretch/i.test(cityData.caseStudy.detail)
+          ? cityData.caseStudy.detail
+          : `Transferred ventilator-dependent ICU patient from ${primaryHospital} via ${cityData.airport} with critical care doctor onboard and zero tarmac delay.`,
+    };
+
+    const pricingRows = [
+      { label: "Commercial Flight Medical Stretcher", range: "₹1.8L – ₹4.5L*", note: "Scheduled IndiGo / Air India with 4–6 seat stretcher & medical escort" },
+      { label: "Dedicated Turbo-Prop Charter (King Air)", range: "₹3.5L – ₹7.5L*", note: "Full private ICU setup, 2–4 hour departure from " + cityData.airport },
+      { label: "Long-Range Jet / International ICU Flight", range: "Custom Quote", note: "ECMO / pediatric / global medevac (Delhi DEL ↔ UAE, UK, USA, SG)" },
+    ];
+
+    const localizedFeatures = [
+      `Direct Bed-to-Bed Pickup at ${primaryHospital} & ${secondaryHospital}`,
+      `2–4 Hour Charter & Commercial Stretcher Activation via ${cityData.airport}`,
+      isDelhiBase
+        ? `Delhi IGI (DEL) Hub ↔ Every Indian State & Global ICU Evacuation`
+        : `${cityName} ↔ AIIMS Delhi, Medanta & Metro Super-Speciality Transfer`,
+      `Aero-Medical Critical Care Doctor, Flight Nurse & ICU Ventilator Setup`,
+      `Complete DGCA, MEDIF Airline Clearance & Tarmac Ground Ambulance`,
+    ];
+
+    return { directAnswer, overviewText, operationSummary, pricingRows, localizedFeatures };
+  }
+
+  if (service.id === "ambulance-service") {
+    const directAnswer = `Our 24/7 Road & ICU Ambulance in ${cityName} dispatches BLS, Oxygen, Cardiac ACLS, and Ventilator ambulances in 15–20 minutes across ${primaryZones}. Serving bed-to-bed shifts at ${primaryHospital}, ${secondaryHospital}, ${cityData.airport}, and interstate Delhi NCR routes.`;
+
+    const overviewText = `${cityData.localContext} Every ${cityName} ICU ambulance carries multipara patient monitors, transport ventilators, suction units, infusion syringe pumps, and experienced paramedics — ideal for intra-city emergencies, hospital discharge, railway/airport transfers, or long-distance transfers to Delhi NCR and metro trauma centers.`;
+
+    const operationSummary = {
+      tag: "Live Ground ICU Dispatch Protocol",
+      title: `${cityName} Road ICU & Outstation Transfer`,
+      from: `${primaryHospital} (${primaryZones.split(",")[0].trim()})`,
+      to: isDelhiBase ? "IGI Airport DEL / NCR Hospitals" : "Regional Super-Speciality / Delhi NCR",
+      detail: `Dispatched GPS-tracked ACLS ventilator ambulance within 18 minutes of call with trained ICU technician, continuous SpO2/ECG monitoring, and seamless hospital ER handover.`,
+    };
+
+    const pricingRows = [
+      { label: "Basic Life Support (BLS / Oxygen)", range: "₹1,500 – ₹3,500*", note: `Local shifts & discharges across ${cityName}` },
+      { label: "Advanced Cardiac ICU (Ventilator + Doctor)", range: "₹4,500 – ₹9,500*", note: "Full ICU monitor, BiPAP, defibrillator & paramedic" },
+      { label: "Outstation Interstate Transfer", range: "₹18 – ₹45 / km*", note: "Transparent toll/highway quote + optional ICU specialist" },
+    ];
+
+    const localizedFeatures = [
+      `15–20 Min GPS Dispatch Across ${primaryZones}`,
+      `Bedside Shifting for ${primaryHospital} & ${secondaryHospital}`,
+      `ICU Ventilator, Multipara ECG Monitor, BiPAP & Infusion Pumps Onboard`,
+      `Direct Airport Runway & Terminal Transfer at ${cityData.airport}`,
+      `24/7 Interstate ICU Transfers Connecting ${cityName} ↔ Delhi NCR & Metros`,
+    ];
+
+    return { directAnswer, overviewText, operationSummary, pricingRows, localizedFeatures };
+  }
+
+  if (service.id === "dead-body-transportation" || service.id === "repatriation-services") {
+    const directAnswer = `${service.quickAnswer} In ${cityName}, our coordinators operate 24/7 around ${primaryMortuary}, ${primaryHospital}, and ${cityData.airport} to complete Embalming, Sealed Zinc Coffins, Police NOC, and Airline/APHO cargo clearances.`;
+
+    const overviewText = `${cityData.localContext} Whether transporting mortal remains by IndiGo/Air India HUM cargo flight through ${cityData.airport}, clearing inbound international arrivals with APHO & Customs, or arranging 24/7 AC mortuary ambulances for 500–2,000 km interstate journeys, families receive one dedicated coordinator from first call to hometown arrival.`;
+
+    const operationSummary = {
+      tag: "Compliant Cargo & Repatriation Desk",
+      title: `${cityName} Air Cargo / AC Mortuary Transit`,
+      from: `${primaryHospital} / ${primaryMortuary}`,
+      to: `${cityData.airport} ↔ Hometown`,
+      detail: `Completed clinical embalming certification, IATA hermetically sealed zinc-lined coffin packaging, Police NOC, and airport cargo booking with live tracking for family members.`,
+    };
+
+    const pricingRows = service.id === "repatriation-services"
+      ? [
+          { label: "DEL / Airport APHO Inbound Arrival Clearance", range: "₹8,000 – ₹22,000*", note: "Customs + APHO quarantine clearance + terminal AC hearse pickup" },
+          { label: "Domestic Flight Cargo (HUM) Complete", range: "₹25,000 – ₹65,000*", note: "Embalming + zinc coffin + NOC + airline cargo freight" },
+          { label: "International Outbound / Inbound Repatriation", range: "Embassy + Air Quote", note: "UAE, USA, UK, Canada, Singapore, Europe end-to-end" },
+        ]
+      : [
+          { label: "Intercity AC Mortuary Ambulance", range: "₹18 – ₹28 / km*", note: "Door-to-door freezer/AC transit with 2–4 family seats" },
+          { label: "Domestic Airline Dead Body Cargo (By Flight)", range: "₹25,000 – ₹65,000*", note: `Via ${cityData.airport} including embalming & zinc coffin` },
+          { label: "Embalming + Zinc Coffin + Police NOC Only", range: "₹12,000 – ₹20,000*", note: "Certified documentation for family-booked flights" },
+        ];
+
+    const localizedFeatures = [
+      `24/7 Mortuary Collection from ${primaryHospital} & ${primaryMortuary}`,
+      `Airline HUM Cargo & APHO Clearance at ${cityData.airport}`,
+      `Certified Embalming & IATA Zinc-Lined Hermetic Coffin Sealing`,
+      `Complete Police NOC, Hospital Certificate & Embassy Paperwork Support`,
+      `GPS-Tracked Long-Distance AC Mortuary Vans Across ${primaryZones} & Highways`,
+    ];
+
+    return { directAnswer, overviewText, operationSummary, pricingRows, localizedFeatures };
+  }
+
+  // Local Mortuary Cooling, Hearse, Cremation, Funeral, Asthi Services
+  const directAnswer = `${service.quickAnswer} Our ${cityName} fleet operates across ${primaryZones} with 30–45 minute support near ${primaryHospital}, ${primaryMortuary}, and ${primaryGhat}.`;
+
+  const overviewText = `${cityData.localContext} For families in ${cityName}, we assign one compassionate manager who coordinates ${service.name.toLowerCase()} logistics seamlessly around ${primaryZones} and major grounds including ${primaryGhat}, ensuring dignified care with transparent pricing.`;
+
+  const operationSummary = {
+    tag: `Verified ${cityName} Dignified Care`,
+    title: `${service.name} in ${cityName}`,
+    from: `${primaryZones.split(",")[0].trim()} / ${primaryHospital}`,
+    to: service.id === "asthi-visarjan" ? "Haridwar / Varanasi / Prayagraj Sangam" : primaryGhat,
+    detail: `Provided prompt local arrival in ${cityName}, clean equipment & dignified staff support, and complete coordination with ${primaryGhat} without burdening the grieving family.`,
+  };
+
+  const pricingMap = {
+    "freezer-box-services": [
+      { label: "Standard Dead Body Freezer Box (24 Hours)", range: "₹2,500 – ₹4,500*", note: `Free delivery & setup across ${cityName}` },
+      { label: "VIP Glass Top -10°C Freezer Box (24 Hours)", range: "₹4,000 – ₹6,500*", note: "Dual compressor backup for extended preservation" },
+      { label: "Multi-Day Waiting Extension", range: "Discounted / Day", note: "Flexible retention for NRI relatives traveling" },
+    ],
+    "hearse-van-services": [
+      { label: "Standard AC Mortuary Van (Local City)", range: "₹2,500 – ₹5,000*", note: `Hospital / Home to ${primaryGhat}` },
+      { label: "VIP Floral & Glass Showcase Hearse", range: "₹6,500 – ₹14,000*", note: "Fresh marigold/rose decoration + family seating" },
+      { label: "Outstation Interstate Hearse Van", range: "₹18 – ₹28 / km*", note: "24/7 long-route drivers with cold-box option" },
+    ],
+    "cremation-services": [
+      { label: "Electric / CNG Crematorium Slot & Samagri", range: "₹7,500 – ₹15,000*", note: `Coordination at ${primaryGhat}` },
+      { label: "Traditional Wood Antim Sanskar + Pandit", range: "₹14,000 – ₹28,000*", note: "Includes wood, samagri kit & Vedic priest" },
+      { label: "End-to-End Cremation + Asthi Collection", range: "₹22,000 – ₹45,000*", note: "Hearse + Freezer Box + Samagri + Pandit" },
+    ],
+    "funeral-services": [
+      { label: "Essential Dignified Farewell Package", range: "₹15,000 – ₹25,000*", note: "Freezer box + Hearse + Samagri + Coordinator" },
+      { label: "Complete A-Z Multi-Faith Funeral Management", range: "₹28,000 – ₹55,000*", note: "Floral decor, ground booking, priest & Chautha setup" },
+    ],
+    "asthi-visarjan": [
+      { label: "Video-Streamed Vedic Asthi Visarjan", range: "₹5,500 – ₹11,000*", note: "Trusted courier pickup + live Ganga Ghat immersion by Purohit" },
+      { label: "Family Escorted Holy Immersion Package", range: "₹12,000 – ₹25,000*", note: "Haridwar / Varanasi / Prayagraj Sangam Purohit, boat & Pind Daan" },
+    ],
+  };
+
+  const localizedFeatures = [
+    `30–45 Min Rapid Response Across ${primaryZones}`,
+    `Direct Coordination Around ${primaryHospital} & ${primaryMortuary}`,
+    service.id === "asthi-visarjan"
+      ? `Vedic Purohit Immersion at Haridwar, Varanasi (Kashi) & Prayagraj Sangam`
+      : `Full Ground & Slot Coordination at ${primaryGhat}`,
+    service.id === "freezer-box-services"
+      ? `Digital -2°C to -15°C Stainless Steel Cabinets with Power Backup`
+      : `Dedicated Care Manager, Sanitized Fleet & Multi-Faith Respect`,
+    `Zero Hidden Charges — Clear Written Estimate on Call (+91 95553 25902)`,
+  ];
+
+  return {
+    directAnswer,
+    overviewText,
+    operationSummary,
+    pricingRows: pricingMap[service.id] || [
+      { label: `Standard ${service.name} (${cityName})`, range: "₹2,500+", note: "Instant transparent breakdown on call" },
+    ],
+    localizedFeatures,
+  };
 };
 
 export const resolveServiceFromSlug = (fullSlug) => {

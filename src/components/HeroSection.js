@@ -28,17 +28,17 @@ const HeroSection = () => {
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-medical-red opacity-75"></span>
               <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-medical-red"></span>
             </span>
-            IGI AIRPORT DELHI (DEL) &amp; PAN-INDIA 24/7 CARGO DISPATCH
+            IGI AIRPORT DELHI (DEL) &bull; PAN-INDIA &amp; WORLDWIDE 24/7 AIR DISPATCH
           </div>
-          <h1 className="text-3xl md:text-5xl lg:text-7xl font-black text-medical-dark leading-[1.1] mb-6 md:mb-8">
-            Dead Body Transfer &amp;{" "}
-            <span className="text-medical-red">Air Ambulance</span>{" "}
-            <br /> By Flight &amp; Road
+          <h1 className="text-3xl md:text-5xl lg:text-6xl font-black text-medical-dark leading-[1.1] mb-6 md:mb-8">
+            24/7 <span className="text-medical-red">Air Ambulance</span>, Road ICU &amp; Dead Body Transfer
           </h1>
           <p className="text-base md:text-lg lg:text-xl text-gray-600 mb-8 md:mb-10 max-w-xl mx-auto lg:mx-0 leading-relaxed">
-            24/7 Intercity &amp; International mortal remains transfer via IndiGo/Air India
-            Cargo, AC Mortuary Ambulance, and ICU Air Ambulance — coordinated directly
-            from Delhi IGI Airport (DEL) across India &amp; globally.
+            India&apos;s trusted aero-medical &amp; emergency logistics hub stationed near{" "}
+            <strong>Delhi IGI Airport (DEL)</strong> — operating{" "}
+            <strong>Worldwide &amp; All-28-States ICU Air Ambulance</strong>{" "}
+            (Charter &amp; Commercial Stretcher), 24/7 Road Ventilator Ambulance,
+            and Domestic/Global Flight Cargo &amp; Repatriation.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 mb-8 md:mb-12 max-w-md mx-auto lg:mx-0">

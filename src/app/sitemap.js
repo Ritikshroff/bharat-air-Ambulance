@@ -1,4 +1,4 @@
-import { servicesData, serviceToPrefixMap } from "@/data/servicesData";
+import { servicesData, serviceToPrefixMap, isValidServiceCityCombo } from "@/data/servicesData";
 import { cities } from "@/data/cities";
 import { guidesData } from "@/data/guidesData";
 
@@ -41,14 +41,18 @@ export default function sitemap() {
 
   // Programmatic high-intent local landing pages (Service x City combinations)
   const programmaticPages = [];
-  for (const prefix of Object.values(serviceToPrefixMap)) {
+  for (const [serviceId, prefix] of Object.entries(serviceToPrefixMap)) {
     for (const city of cities) {
-      programmaticPages.push({
-        url: `${baseUrl}/${prefix}${city.slug}`,
-        lastModified: currentDate,
-        changeFrequency: "weekly",
-        priority: 0.85,
-      });
+      if (isValidServiceCityCombo(serviceId, city.slug)) {
+        programmaticPages.push({
+          url: `${baseUrl}/${prefix}${city.slug}`,
+          lastModified: currentDate,
+          changeFrequency: "weekly",
+          priority: ["air-ambulance", "ambulance-service", "dead-body-transportation"].includes(serviceId)
+            ? 0.9
+            : 0.85,
+        });
+      }
     }
   }
 

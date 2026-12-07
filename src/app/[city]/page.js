@@ -5,6 +5,9 @@ import {
   serviceToPrefixMap,
   resolveServiceFromSlug,
   getServiceFaqs,
+  isValidServiceCityCombo,
+  getServiceCityContent,
+  LIVING_PATIENT_SERVICES,
 } from "@/data/servicesData";
 import {
   FaPhoneAlt,
@@ -20,6 +23,8 @@ import {
   FaFire,
   FaLanguage,
   FaInfoCircle,
+  FaPlane,
+  FaRupeeSign,
 } from "react-icons/fa";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -27,11 +32,13 @@ import { TrackedCallLink, TrackedWhatsAppLink } from "@/components/TrackedCTA";
 
 export async function generateStaticParams() {
   const params = [];
-  for (const prefix of Object.values(serviceToPrefixMap)) {
+  for (const [serviceId, prefix] of Object.entries(serviceToPrefixMap)) {
     for (const city of cities) {
-      params.push({
-        city: `${prefix}${city.slug}`,
-      });
+      if (isValidServiceCityCombo(serviceId, city.slug)) {
+        params.push({
+          city: `${prefix}${city.slug}`,
+        });
+      }
     }
   }
   return params;
@@ -41,7 +48,7 @@ export async function generateMetadata({ params }) {
   const fullSlug = params.city;
   const resolution = resolveServiceFromSlug(fullSlug);
 
-  if (!resolution.isValid) {
+  if (!resolution.isValid || !isValidServiceCityCombo(resolution.serviceId, resolution.citySlug)) {
     return { title: "Page Not Found" };
   }
 
@@ -49,15 +56,30 @@ export async function generateMetadata({ params }) {
   const cityData = getCityData(citySlug);
   const cityName = cityData.name;
 
+  const rawTitle =
+    service.id === "air-ambulance"
+      ? `Air Ambulance Service in ${cityName} | 24/7`
+      : service.id === "ambulance-service"
+      ? `Ambulance Service in ${cityName} | 24/7 ICU`
+      : `${service.name} in ${cityName} | 24/7 Care`;
   const pageTitle =
-    service.id === "air-ambulance"
-      ? `Air Ambulance Service in ${cityName} | Flight & ICU (24/7)`
-      : `${service.name} in ${cityName} | 24/7 Fast Dispatch`;
+    rawTitle.length <= 60
+      ? rawTitle
+      : service.id === "air-ambulance"
+      ? `Air Ambulance Service in ${cityName}`
+      : `${service.name} in ${cityName}`;
 
-  const pageDesc =
+  const zonesBrief = cityData.zones?.slice(0, 2).join(", ") || cityName;
+  const rawDesc =
     service.id === "air-ambulance"
-      ? `24/7 Air Ambulance Service & Ambulance by Flight in ${cityName} (${cityData.zones?.slice(0, 2).join(", ") || cityName}). ICU charter & stretcher. Call +91 95553 25902.`
-      : `24/7 ${service.name} in ${cityName} (${cityData.zones?.slice(0, 2).join(", ") || cityName}). 15-30 min dispatch & transparent rates. Call +91 95553 25902.`;
+      ? `24/7 Air Ambulance & Flight ICU in ${cityName}. Delhi NCR & Pan-India charter & stretcher. Call +91 95553 25902.`
+      : service.id === "ambulance-service"
+      ? `24/7 Road ICU, Ventilator & BLS Ambulance in ${cityName} (${zonesBrief}). 15-min dispatch. Call +91 95553 25902.`
+      : `24/7 ${service.name} in ${cityName} (${zonesBrief}). Fast dispatch & transparent rates. Call +91 95553 25902.`;
+  const pageDesc =
+    rawDesc.length <= 155
+      ? rawDesc
+      : `24/7 ${service.name} in ${cityName}. 15-30 min dispatch & transparent rates. Call +91 95553 25902.`;
 
   return {
     title: pageTitle,
@@ -80,7 +102,7 @@ export default function DynamicProgrammaticLandingPage({ params }) {
   const fullSlug = params.city;
   const resolution = resolveServiceFromSlug(fullSlug);
 
-  if (!resolution.isValid) {
+  if (!resolution.isValid || !isValidServiceCityCombo(resolution.serviceId, resolution.citySlug)) {
     notFound();
   }
 
@@ -93,6 +115,15 @@ export default function DynamicProgrammaticLandingPage({ params }) {
 
   const cityName = cityData.name;
   const faqs = getServiceFaqs(service.id, cityData, cityName);
+  const isLivingPatientService = LIVING_PATIENT_SERVICES.includes(service.id);
+  const { directAnswer, overviewText, operationSummary, pricingRows, localizedFeatures } =
+    getServiceCityContent(service, cityData);
+
+  const schemaDescription = isLivingPatientService
+    ? `24/7 Emergency ${service.name} (${service.hindiName || ""}) in ${cityName}. Fast ICU & ventilator dispatch, hospital-to-hospital & ${cityData.airport} transfer with transparent pricing.`
+    : service.id === "dead-body-transportation" || service.id === "repatriation-services"
+    ? `24/7 ${service.name} (${service.hindiName || ""}) in ${cityName}. Certified embalming, sealed zinc coffins, ${cityData.airport} cargo & APHO clearances with transparent pricing.`
+    : `24/7 ${service.name} (${service.hindiName || ""}) in ${cityName}. 15-30 minute dispatch, hospital & cremation ground coordination with transparent pricing.`;
 
   // Google Schema.org Structured Data: EmergencyService + FAQPage + BreadcrumbList + Speakable (AEO & GEO optimized)
   const jsonLd = {
@@ -106,7 +137,7 @@ export default function DynamicProgrammaticLandingPage({ params }) {
           service.hindiName || service.name,
           ...(service.alternateNames || []),
         ],
-        description: `24/7 Emergency ${service.name} (${service.hindiName || ""}) in ${cityName}. 15-30 minute dispatch, transparent pricing, hospital & cremation ground coordination.`,
+        description: schemaDescription,
         url: `https://bhartiyanairambulanceservices.in/${fullSlug}`,
         image: `https://bhartiyanairambulanceservices.in${service.imgSrc || "/images/slide1.jpg"}`,
         telephone: "+919555325902",
@@ -355,7 +386,7 @@ export default function DynamicProgrammaticLandingPage({ params }) {
               <span>Direct Answer &bull; {service.name} in {cityName}</span>
             </div>
             <p className="aeo-quick-answer text-base md:text-lg font-medium text-gray-800 leading-relaxed mb-6">
-              {service.quickAnswer || service.shortDesc}
+              {directAnswer}
             </p>
 
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-xs font-bold pt-4 border-t border-gray-100">
@@ -393,11 +424,11 @@ export default function DynamicProgrammaticLandingPage({ params }) {
                 <span className="text-medical-red">{service.name}</span>
               </h2>
               <p className="text-gray-600 text-base md:text-lg mb-8 leading-relaxed">
-                {service.fullDesc}
+                {overviewText}
               </p>
 
               <div className="space-y-4">
-                {service.features.map((feature, idx) => (
+                {(localizedFeatures || service.features).map((feature, idx) => (
                   <div
                     key={idx}
                     className="flex items-start gap-4 p-4 bg-medical-grey rounded-2xl border border-gray-100"
@@ -411,22 +442,54 @@ export default function DynamicProgrammaticLandingPage({ params }) {
               </div>
             </div>
 
-            <div className="relative">
-              <div className="relative h-[320px] md:h-[450px] rounded-[2.5rem] overflow-hidden shadow-2xl border-4 border-medical-grey">
+            <div className="relative space-y-6">
+              <div className="relative h-[300px] md:h-[400px] rounded-[2.5rem] overflow-hidden shadow-2xl border-4 border-medical-grey">
                 <img
                   src={service.imgSrc || "/images/slide1.jpg"}
                   alt={`${service.name} execution in ${cityName}`}
                   className="w-full h-full object-cover"
                 />
+                <div className="absolute bottom-4 right-4 bg-medical-dark/95 text-white px-5 py-3.5 rounded-2xl shadow-xl flex items-center gap-3">
+                  <div className="w-10 h-10 bg-medical-red rounded-xl flex items-center justify-center shrink-0">
+                    <FaStar className="text-white text-lg" />
+                  </div>
+                  <div>
+                    <p className="text-[10px] uppercase font-bold text-gray-400">Delhi NCR &amp; Pan-India</p>
+                    <p className="text-sm font-black">15,000+ Cases Handled</p>
+                  </div>
+                </div>
               </div>
-              <div className="absolute -bottom-6 -right-4 md:right-8 bg-medical-dark text-white p-6 rounded-2xl shadow-xl flex items-center gap-4">
-                <div className="w-12 h-12 bg-medical-red rounded-xl flex items-center justify-center shrink-0">
-                  <FaStar className="text-white text-xl" />
+
+              {/* Transparent Rate & Package Card */}
+              <div className="bg-medical-grey rounded-3xl p-6 md:p-7 border border-gray-200 shadow-sm">
+                <div className="flex items-center justify-between gap-3 mb-4">
+                  <h3 className="text-lg font-black text-medical-dark flex items-center gap-2">
+                    <FaRupeeSign className="text-medical-red" />
+                    Estimated {service.name} Cost ({cityName})
+                  </h3>
+                  <span className="text-[11px] font-bold text-medical-blue bg-white px-3 py-1 rounded-full border border-medical-blue/20">
+                    No Hidden Fees
+                  </span>
                 </div>
-                <div>
-                  <p className="text-xs uppercase font-bold text-gray-400">Trusted By</p>
-                  <p className="text-base font-black">15,000+ Families Pan-India</p>
+                <div className="space-y-3">
+                  {pricingRows.map((row, rIdx) => (
+                    <div
+                      key={rIdx}
+                      className="bg-white p-3.5 rounded-2xl border border-gray-100 flex flex-col sm:flex-row sm:items-center justify-between gap-2"
+                    >
+                      <div>
+                        <p className="text-sm font-bold text-medical-dark">{row.label}</p>
+                        <p className="text-xs text-gray-500">{row.note}</p>
+                      </div>
+                      <span className="text-sm font-black text-medical-blue shrink-0">
+                        {row.range}
+                      </span>
+                    </div>
+                  ))}
                 </div>
+                <p className="text-[11px] text-gray-500 mt-3 font-medium">
+                  *Exact quote shared on call (+91 95553 25902) within 5 minutes based on distance, medical equipment, or airline sector.
+                </p>
               </div>
             </div>
           </div>
@@ -470,31 +533,73 @@ export default function DynamicProgrammaticLandingPage({ params }) {
               </ul>
             </div>
 
-            {/* Cremation Grounds Card */}
-            <div className="bg-white p-8 rounded-3xl border border-gray-100 shadow-sm">
-              <div className="w-12 h-12 bg-medical-red/10 rounded-2xl flex items-center justify-center text-medical-red text-2xl mb-6">
-                <FaFire />
+            {/* Conditional 2nd Card: ICU Equipment & Air Corridor for Living Patients, Cremation/Mortuaries for Funeral/Cargo */}
+            {isLivingPatientService ? (
+              <div className="bg-white p-8 rounded-3xl border border-gray-100 shadow-sm">
+                <div className="w-12 h-12 bg-medical-red/10 rounded-2xl flex items-center justify-center text-medical-red text-2xl mb-6">
+                  <FaPlane />
+                </div>
+                <h3 className="text-xl font-black text-medical-dark mb-4">
+                  ICU Equipment &amp; Flight Corridor
+                </h3>
+                <p className="text-xs text-gray-500 mb-6">
+                  Onboard critical-care readiness via {cityData.airport} &amp; Delhi NCR Hub:
+                </p>
+                <ul className="space-y-3">
+                  <li className="flex items-center gap-2 text-sm font-bold text-gray-700">
+                    <span className="w-2 h-2 bg-medical-red rounded-full"></span>
+                    ICU Transport Ventilator, BiPAP &amp; Oxygen Manifold
+                  </li>
+                  <li className="flex items-center gap-2 text-sm font-bold text-gray-700">
+                    <span className="w-2 h-2 bg-medical-red rounded-full"></span>
+                    Multipara Monitor, Defibrillator &amp; Syringe Pumps
+                  </li>
+                  <li className="flex items-center gap-2 text-sm font-bold text-gray-700">
+                    <span className="w-2 h-2 bg-medical-red rounded-full"></span>
+                    Critical Care Doctor &amp; Trained ICU Paramedics
+                  </li>
+                  <li className="flex items-center gap-2 text-sm font-bold text-gray-700">
+                    <span className="w-2 h-2 bg-medical-red rounded-full"></span>
+                    Direct Transfer via {cityData.airport} &amp; Delhi IGI
+                  </li>
+                </ul>
               </div>
-              <h3 className="text-xl font-black text-medical-dark mb-4">
-                Cremation Grounds & Ghats
-              </h3>
-              <p className="text-xs text-gray-500 mb-6">
-                Slot booking, samagri setup, and hearse van transport to:
-              </p>
-              <ul className="space-y-3">
-                {(cityData.cremationGrounds || [
-                  `Municipal Cremation Ground ${cityName}`,
-                  `Electric Crematorium ${cityName}`,
-                ])
-                  .slice(0, 4)
-                  .map((ground, i) => (
-                    <li key={i} className="flex items-center gap-2 text-sm font-bold text-gray-700">
-                      <span className="w-2 h-2 bg-medical-red rounded-full"></span>
-                      {ground}
-                    </li>
-                  ))}
-              </ul>
-            </div>
+            ) : (
+              <div className="bg-white p-8 rounded-3xl border border-gray-100 shadow-sm">
+                <div className="w-12 h-12 bg-medical-red/10 rounded-2xl flex items-center justify-center text-medical-red text-2xl mb-6">
+                  <FaFire />
+                </div>
+                <h3 className="text-xl font-black text-medical-dark mb-4">
+                  {service.id === "dead-body-transportation" || service.id === "repatriation-services"
+                    ? "Mortuary & Airport Cargo Hubs"
+                    : "Cremation Grounds & Ghats"}
+                </h3>
+                <p className="text-xs text-gray-500 mb-6">
+                  {service.id === "dead-body-transportation" || service.id === "repatriation-services"
+                    ? `Certified cold storage, embalming & cargo dispatch in ${cityName}:`
+                    : "Slot booking, samagri setup, and hearse van transport to:"}
+                </p>
+                <ul className="space-y-3">
+                  {(service.id === "dead-body-transportation" || service.id === "repatriation-services"
+                    ? [
+                        cityData.airport,
+                        ...(cityData.mortuaries || [`Civil Hospital Mortuary ${cityName}`]),
+                      ]
+                    : cityData.cremationGrounds || [
+                        `Municipal Cremation Ground ${cityName}`,
+                        `Electric Crematorium ${cityName}`,
+                      ]
+                  )
+                    .slice(0, 4)
+                    .map((item, i) => (
+                      <li key={i} className="flex items-center gap-2 text-sm font-bold text-gray-700">
+                        <span className="w-2 h-2 bg-medical-red rounded-full"></span>
+                        {item}
+                      </li>
+                    ))}
+                </ul>
+              </div>
+            )}
 
             {/* Areas / Zones Card */}
             <div className="bg-white p-8 rounded-3xl border border-gray-100 shadow-sm">
@@ -524,31 +629,29 @@ export default function DynamicProgrammaticLandingPage({ params }) {
         </div>
       </section>
 
-      {/* Case Study / Real Experience */}
-      {cityData.caseStudy && (
-        <section className="py-16 md:py-24 bg-white overflow-hidden">
-          <div className="container mx-auto px-5">
-            <div className="bg-medical-dark rounded-[2.5rem] md:rounded-[3.5rem] p-8 md:p-16 text-white relative shadow-2xl">
-              <div className="relative z-10 max-w-3xl">
-                <span className="text-medical-red text-xs font-black tracking-widest uppercase mb-4 block">
-                  Verified Local Experience in {cityName}
-                </span>
-                <h3 className="text-2xl md:text-4xl font-black mb-6">
-                  {cityName} Operation: Mission Completed with Care
-                </h3>
-                <p className="text-gray-300 text-base md:text-xl font-medium leading-relaxed italic mb-8">
-                  "{cityData.caseStudy.detail}"
-                </p>
-                <div className="flex items-center gap-4 text-xs font-bold text-gray-400">
-                  <span>From: {cityData.caseStudy.from}</span>
-                  <span>&bull;</span>
-                  <span>To: {cityData.caseStudy.to}</span>
-                </div>
+      {/* Service-Matched Local Case Study */}
+      <section className="py-16 md:py-24 bg-white overflow-hidden">
+        <div className="container mx-auto px-5">
+          <div className="bg-medical-dark rounded-[2.5rem] md:rounded-[3.5rem] p-8 md:p-16 text-white relative shadow-2xl">
+            <div className="relative z-10 max-w-3xl">
+              <span className="text-medical-red text-xs font-black tracking-widest uppercase mb-4 block">
+                {operationSummary.tag} &bull; {cityName}
+              </span>
+              <h3 className="text-2xl md:text-4xl font-black mb-6">
+                {operationSummary.title}
+              </h3>
+              <p className="text-gray-300 text-base md:text-xl font-medium leading-relaxed italic mb-8">
+                &ldquo;{operationSummary.detail}&rdquo;
+              </p>
+              <div className="flex flex-wrap items-center gap-4 text-xs font-bold text-gray-400">
+                <span>Origin: {operationSummary.from}</span>
+                <span>&bull;</span>
+                <span>Destination: {operationSummary.to}</span>
               </div>
             </div>
           </div>
-        </section>
-      )}
+        </div>
+      </section>
 
       {/* Local FAQs Section (Google FAQ Schema Powered + Speakable) */}
       {faqs.length > 0 && (
@@ -595,7 +698,7 @@ export default function DynamicProgrammaticLandingPage({ params }) {
             </h3>
             <div className="flex flex-wrap gap-3 justify-center md:justify-start">
               {Object.entries(serviceToPrefixMap)
-                .filter(([id]) => id !== service.id)
+                .filter(([id]) => id !== service.id && isValidServiceCityCombo(id, citySlug))
                 .map(([id, prefix]) => {
                   const s = servicesData.find((item) => item.id === id);
                   if (!s) return null;
@@ -619,8 +722,8 @@ export default function DynamicProgrammaticLandingPage({ params }) {
             </h3>
             <div className="flex flex-wrap gap-3 justify-center md:justify-start">
               {cities
-                .filter((c) => c.slug !== citySlug)
-                .slice(0, 20)
+                .filter((c) => c.slug !== citySlug && isValidServiceCityCombo(service.id, c.slug))
+                .slice(0, 22)
                 .map((c) => (
                   <Link
                     key={c.slug}
@@ -640,10 +743,22 @@ export default function DynamicProgrammaticLandingPage({ params }) {
             </h3>
             <div className="flex flex-wrap gap-3 justify-center md:justify-start">
               <Link
+                href="/News/international-air-ambulance-worldwide-india-guide"
+                className="bg-medical-red/20 hover:bg-medical-red border border-medical-red/40 px-4 py-2.5 rounded-xl text-xs md:text-sm font-bold transition-all"
+              >
+                Worldwide Air Ambulance (Dubai, USA, UK, SG ↔ India)
+              </Link>
+              <Link
                 href="/News/air-ambulance-service-cost-by-flight-india"
                 className="bg-medical-blue/30 hover:bg-medical-blue border border-medical-blue/40 px-4 py-2.5 rounded-xl text-xs md:text-sm font-bold transition-all"
               >
                 Air Ambulance Service &amp; Flight Transfer Cost India
+              </Link>
+              <Link
+                href="/News/icu-road-ambulance-cost-per-km-india"
+                className="bg-medical-blue/30 hover:bg-medical-blue border border-medical-blue/40 px-4 py-2.5 rounded-xl text-xs md:text-sm font-bold transition-all"
+              >
+                Road ICU &amp; Ventilator Ambulance Cost Per Km India
               </Link>
               <Link
                 href="/News/dead-body-transportation-by-flight-guide"

@@ -17,23 +17,6 @@ export const cities = [
     }
   },
   {
-    name: "Mahipalpur",
-    slug: "mahipalpur",
-    airport: "Indira Gandhi International Airport (DEL) - 5 Mins Proximity",
-    hospitals: ["Indian Spinal Injuries Centre Vasant Kunj", "Fortis Flt. Lt. Rajan Dhall Hospital", "Manipal Hospital Dwarka", "AIIMS New Delhi", "Safdarjung Hospital"],
-    cremationGrounds: ["Vasant Kunj Cremation Ground", "Dwarka Sector 24 Crematorium", "Green Park Shamshan Ghat", "Nigambodh Ghat"],
-    mortuaries: ["IGI Airport Cargo Mortuary Holding", "Safdarjung Hospital Mortuary", "AIIMS Mortuary Center"],
-    zones: ["Mahipalpur Extension", "NH-48", "Aerocity", "Rangpuri", "Vasant Kunj", "Kapashera", "Rajokri"],
-    geo: { latitude: 28.5450, longitude: 77.1205 },
-    localContext: "Our primary 24/7 Command Office is located directly in Mahipalpur Extension, New Delhi (110037) right beside IGI Airport Cargo Terminal & NH-48. We provide 10-minute response for flight cargo body booking, APHO customs clearance, embalming, sealed zinc coffins, and intercity AC mortuary ambulances.",
-    caseStudy: {
-      patient: "Intercity Flight Cargo Dispatch",
-      from: "Safdarjung Hospital via Mahipalpur HQ",
-      to: "Patna Airport (PAT) via IndiGo Cargo",
-      detail: "Completed embalming, zinc coffin sealing, Police NOC, and airport HUM cargo handover within 3.5 hours from Mahipalpur hub."
-    }
-  },
-  {
     name: "IGI Airport Delhi",
     slug: "igi-airport-delhi",
     airport: "Indira Gandhi International Airport (DEL) Air Cargo Complex",
@@ -42,29 +25,12 @@ export const cities = [
     mortuaries: ["IGI Airport Cargo Terminal Hold", "AIIMS Mortuary Center", "Safdarjung Cold Storage"],
     zones: ["Terminal 3 (T3)", "Terminal 2 (T2)", "Terminal 1 (T1)", "Cargo Terminal", "Aerocity", "Mahipalpur"],
     geo: { latitude: 28.5562, longitude: 77.1000 },
-    localContext: "Stationed 5 minutes from Indira Gandhi International Airport (DEL) Air Cargo Terminal in Mahipalpur. Dedicated specialists handle domestic IndiGo/Air India HUM cargo booking, international arrival APHO & Customs clearance, and instant AC hearse transfers to Delhi NCR or onward states.",
+    localContext: "Stationed 5 minutes from Indira Gandhi International Airport (DEL) Air Cargo Terminal in Mahipalpur. Dedicated specialists handle domestic IndiGo/Air India HUM cargo booking, international arrival APHO & Customs clearance, and instant AC hearse & ICU air ambulance transfers between DEL and Delhi NCR or any state.",
     caseStudy: {
       patient: "International Arrival Clearance",
       from: "Dubai (DXB) arriving DEL Cargo Terminal",
       to: "Hometown Transfer via NH-48",
-      detail: "Cleared APHO health formalities and Customs in under 60 minutes and dispatched deceased respectfully in an AC mortuary ambulance."
-    }
-  },
-  {
-    name: "Delhi Airport",
-    slug: "delhi-airport",
-    airport: "Indira Gandhi International Airport (DEL) Air Cargo & T3",
-    hospitals: ["AIIMS New Delhi", "Safdarjung Hospital", "Medanta Gurgaon", "Manipal Hospital Dwarka", "ISIC Vasant Kunj"],
-    cremationGrounds: ["Green Park Crematorium", "Dwarka Sector 24 Crematorium", "Nigambodh Ghat", "Lodhi Road Crematorium"],
-    mortuaries: ["DEL Cargo Terminal Mortuary", "AIIMS Mortuary Center", "Safdarjung Cold Storage"],
-    zones: ["IGI Terminal 3", "DEL Air Cargo Complex", "Terminal 2", "Terminal 1", "Aerocity", "NH-48"],
-    geo: { latitude: 28.5562, longitude: 77.1000 },
-    localContext: "Operating 24/7 just 5 minutes from Delhi Airport (IGI DEL) Air Cargo Complex. Fast booking for IndiGo, Air India, and SpiceJet HUM cargo flights, international APHO customs clearances, and direct intercity mortuary ambulances across North India.",
-    caseStudy: {
-      patient: "Inbound International Repatriation",
-      from: "London Heathrow (LHR) to Delhi Airport (DEL)",
-      to: "Chandigarh / Punjab via AC Hearse",
-      detail: "Pre-cleared APHO & Customs documentation at Delhi Airport Cargo Terminal and arranged seamless onward road transfer."
+      detail: "Cleared APHO health formalities and Customs in under 60 minutes and dispatched respectfully with zero terminal delay."
     }
   },
   {
@@ -762,6 +728,227 @@ export const cities = [
       from: "Yashoda Secunderabad",
       to: "AIIMS Delhi",
       detail: "Charter jet evacuation handled with zero-delay air traffic green corridor."
+    }
+  },
+  {
+    name: "Bhagalpur",
+    slug: "bhagalpur",
+    airport: "Deoghar Airport (DGH) & Patna Airport (PAT) Air Corridor",
+    hospitals: ["Jawaharlal Nehru Medical College & Hospital (JLNMCH Mayaganj)", "Sadar Hospital Bhagalpur", "Tatarpur Superspeciality Clinic", "Glaze Hospital"],
+    cremationGrounds: ["Barari Shamshan Ghat", "Vikramshila Setu Ghat", "Sultanganj Ajgaibinath Ghat"],
+    mortuaries: ["JLNMCH Mayaganj Mortuary", "Sadar Hospital Cold Storage Bhagalpur"],
+    zones: ["Mayaganj", "Tilkamanjhi", "Adampur", "Zero Mile", "Sabour", "Nathnagar", "Kahalgaon"],
+    geo: { latitude: 25.2425, longitude: 86.9842 },
+    localContext: "Dedicated 24/7 ICU Road Ambulance, Air Ambulance evacuation via Deoghar (DGH) & Patna (PAT) to AIIMS Delhi, and AC hearse/freezer box dispatch serving JLNMCH Mayaganj, Zero Mile, Tilkamanjhi, and the entire Anga region.",
+    caseStudy: {
+      patient: "Critical Patient & Transfer Corridor",
+      from: "JLNMCH Mayaganj, Bhagalpur",
+      to: "AIIMS New Delhi via Deoghar / Patna Air Hub",
+      detail: "Arranged ALS ventilator road bridge to airport and seamless Delhi IGI arrival ambulance transfer to AIIMS ICU."
+    }
+  },
+  {
+    name: "Bhubaneswar",
+    slug: "bhubaneswar",
+    airport: "Biju Patnaik International Airport (BBI)",
+    hospitals: ["AIIMS Bhubaneswar (Sijua)", "Apollo Hospitals Sainik School", "KIMS Hospital Patia", "SUM Ultimate Medicare", "AMRI Hospital Khandagiri"],
+    cremationGrounds: ["Satyanagar Crematorium", "Swargadwar Puri Corridor", "Khandagiri Cremation Ground"],
+    mortuaries: ["AIIMS Bhubaneswar Mortuary", "Capital Hospital Cold Storage"],
+    zones: ["Patia", "Khandagiri", "Sijua (AIIMS)", "Saheed Nagar", "Jaydev Vihar", "Rasulgarh", "Cuttack Link"],
+    geo: { latitude: 20.2961, longitude: 85.8245 },
+    localContext: "Rapid aero-medical ICU charters and commercial stretcher transfers connecting Biju Patnaik Airport (BBI), AIIMS Bhubaneswar, and KIMS directly with Delhi NCR, Mumbai, Chennai, and Hyderabad hospitals, plus 24/7 freezer box & hearse dispatch.",
+    caseStudy: {
+      patient: "Trauma & Flight Transfer",
+      from: "AIIMS Bhubaneswar",
+      to: "Max Saket / AIIMS New Delhi",
+      detail: "Executed bedside-to-bedside air ambulance shift via BBI Airport with critical care doctor onboard."
+    }
+  },
+  {
+    name: "Darbhanga",
+    slug: "darbhanga",
+    airport: "Darbhanga Airport (DBR) - Direct Mithilanchal Flight Link",
+    hospitals: ["Darbhanga Medical College & Hospital (DMCH Laheriasarai)", "Paras Global Hospital", "R.B. Memorial Hospital", "Heritage Hospital"],
+    cremationGrounds: ["Shyama Mai Cremation Ground", "Bagmati Ghat", "Simaria Ghat Corridor"],
+    mortuaries: ["DMCH Laheriasarai Mortuary", "Darbhanga Sadar Cold Storage"],
+    zones: ["Laheriasarai", "Donar", "Tower Chowk", "Benta", "Madhubani Link", "Samastipur Link", "Kadirabad"],
+    geo: { latitude: 26.1542, longitude: 85.8918 },
+    localContext: "Using Darbhanga Airport (DBR) direct flights to Delhi (DEL) and Mumbai (BOM), we provide 2-4 hour air ambulance, commercial stretcher, ICU ventilator road ambulance, and inbound dead body cargo pickup for Mithilanchal, Madhubani, and Samastipur families.",
+    caseStudy: {
+      patient: "Mithilanchal-Delhi Corridor",
+      from: "DMCH Laheriasarai, Darbhanga",
+      to: "IGI Airport / AIIMS New Delhi",
+      detail: "Coordinated urgent ICU road transfer to DBR Airport and priority medical evacuation flight to Delhi NCR."
+    }
+  },
+  {
+    name: "Gorakhpur",
+    slug: "gorakhpur",
+    airport: "Mahayogi Gorakhnath Airport (GOP)",
+    hospitals: ["AIIMS Gorakhpur (Kunraghat)", "BRD Medical College", "Regency Hospital Gorakhpur", "Fatima Hospital", "Star Hospital"],
+    cremationGrounds: ["Rajghat Rapti River Crematorium", "Barhalganj Mukti Dham"],
+    mortuaries: ["BRD Medical College Mortuary", "AIIMS Gorakhpur Mortuary"],
+    zones: ["Kunraghat (AIIMS)", "Golghar", "Civil Lines", "Medical College Road", "Mohaddipur", "Kushinagar Link", "Deoria Link"],
+    geo: { latitude: 26.7606, longitude: 83.3732 },
+    localContext: "Serving Purvanchal, Kushinagar, Deoria, Basti, and Nepal border districts from AIIMS Gorakhpur & BRD Medical College with 24/7 ICU ventilator ambulances, GOP Airport air ambulances to Delhi/Lucknow, and freezer box/hearse dispatch.",
+    caseStudy: {
+      patient: "Critical Cardiac Evacuation",
+      from: "AIIMS Gorakhpur",
+      to: "Medanta / AIIMS Delhi NCR",
+      detail: "Seamless GOP Airport transfer and Delhi IGI green-corridor ambulance admission."
+    }
+  },
+  {
+    name: "Prayagraj",
+    slug: "prayagraj",
+    airport: "Prayagraj Airport (IXD)",
+    hospitals: ["Swaroop Rani Nehru (SRN) Hospital", "Kamala Nehru Memorial Hospital", "United Medicity", "Nazareth Hospital", "Phoenix Hospital"],
+    cremationGrounds: ["Rasoolabad Shamshan Ghat", "Daraganj Ganga Ghat", "Phaphamau Ghat", "Triveni Sangam Asthi Zone"],
+    mortuaries: ["SRN Hospital Post-Mortem & Cold Storage", "Tej Bahadur Sapru Hospital Mortuary"],
+    zones: ["Civil Lines", "Katra", "Naini", "Jhunsi", "Phaphamau", "George Town", "Bamrauli"],
+    geo: { latitude: 25.4358, longitude: 81.8463 },
+    localContext: "Stationed across Civil Lines, SRN Hospital, and Bamrauli IXD Airport for 24/7 ICU ambulances, air evacuations to Delhi NCR, sacred Ganga Ghat cremation coordination, and Vedic Asthi Visarjan rituals at Triveni Sangam.",
+    caseStudy: {
+      patient: "Sangam & Intercity Corridor",
+      from: "SRN Hospital Civil Lines",
+      to: "Delhi NCR & Triveni Sangam Logistics",
+      detail: "Managed critical intercity ICU ambulance dispatch along Purvanchal corridor and complete funeral support."
+    }
+  },
+  {
+    name: "Kanpur",
+    slug: "kanpur",
+    airport: "Kanpur Airport (KNU Chakeri) & Lucknow (LKO)",
+    hospitals: ["LLR Hospital (Hallet Hospital)", "LPS Institute of Cardiology", "Regency Hospital Sarvodaya Nagar", "Rama Hospital", "Madhuraj Hospital"],
+    cremationGrounds: ["Bhairav Ghat Crematorium", "Bhagwat Das Ghat", "Siddhnath Ghat Jajmau", "Bithoor Brahmavart Ghat"],
+    mortuaries: ["Hallet Hospital Mortuary", "Ursula Horsman Memorial Mortuary"],
+    zones: ["Swaroop Nagar", "Kakadeo", "Sarvodaya Nagar", "Govind Nagar", "Kalyanpur", "Chakeri", "Unnao Link"],
+    geo: { latitude: 26.4499, longitude: 80.3319 },
+    localContext: "Fast 20-minute response near Hallet & LPS Cardiology Institute for ventilator road ambulances to Lucknow/Delhi, charter air ambulances via KNU/LKO, freezer box home rental, and dignified hearse support to Bhairav Ghat & Bithoor.",
+    caseStudy: {
+      patient: "Cardiology Transfer",
+      from: "LPS Institute of Cardiology, Kanpur",
+      to: "Fortis Escorts / AIIMS Delhi",
+      detail: "Dispatched cardiac ICU road ambulance and coordinated specialist admission without delay."
+    }
+  },
+  {
+    name: "Raipur",
+    slug: "raipur",
+    airport: "Swami Vivekananda Airport (RPR)",
+    hospitals: ["AIIMS Raipur (Tatibandh)", "Ramkrishna Care Hospital", "MMI Narayana Multispeciality", "Balco Medical Centre (Nava Raipur)", "NH MMI"],
+    cremationGrounds: ["Mahadev Ghat Kharun River", "Marwad Shamshan Ghat", "Devendra Nagar Muktidham"],
+    mortuaries: ["Mekahara (Dr. B.R. Ambedkar Memorial) Mortuary", "AIIMS Raipur Cold Storage"],
+    zones: ["Tatibandh", "Shankar Nagar", "Civil Lines", "Pandri", "Nava Raipur", "Pachpedi Naka", "Bhilai-Durg Link"],
+    geo: { latitude: 21.2514, longitude: 81.6296 },
+    localContext: "Chhattisgarh's primary medical logistics hub serving AIIMS Raipur, MMI Narayana, and Bhilai-Durg with 24/7 air ambulance evacuations from RPR Airport to Delhi NCR & Hyderabad, ICU road ambulances, and airport cargo transfers.",
+    caseStudy: {
+      patient: "Oncology & Air Shift",
+      from: "Balco Medical Centre, Nava Raipur",
+      to: "Delhi NCR via RPR Airport",
+      detail: "Seamless commercial medical stretcher escort and DEL airport ICU ground pickup."
+    }
+  },
+  {
+    name: "Siliguri",
+    slug: "siliguri",
+    airport: "Bagdogra International Airport (IXB)",
+    hospitals: ["North Bengal Medical College & Hospital (NBMCH)", "Neotia Getwel Multispecialty", "Medica North Bengal Clinic", "Desun Hospital Siliguri"],
+    cremationGrounds: ["Kiran Chandra Memorial Burning Ghat", "Mahananda Shamshan Ghat"],
+    mortuaries: ["NBMCH Sushrutanagar Mortuary", "Siliguri District Hospital Cold Storage"],
+    zones: ["Matigara", "Sevoke Road", "Pradhan Nagar", "Hakim Para", "Bagdogra", "Sushrutanagar", "Darjeeling-Sikkim Corridor"],
+    geo: { latitude: 26.7271, longitude: 88.3953 },
+    localContext: "Gateway serving North Bengal, Darjeeling, Sikkim, Kalimpong, and Bhutan borders via Bagdogra Airport (IXB) for air ambulances to Delhi & Kolkata, hilly-terrain 4x4/ICU ambulances, freezer boxes, and airline dead body cargo.",
+    caseStudy: {
+      patient: "Himalayan Medical Evacuation",
+      from: "Neotia Getwel / Bagdogra IXB",
+      to: "IGI Airport Delhi / Kolkata",
+      detail: "Transferred high-altitude trauma patient from hills to IXB charter aircraft with ventilator stability."
+    }
+  },
+  {
+    name: "Deoghar",
+    slug: "deoghar",
+    airport: "Deoghar Airport (DGH) - Direct Santhal Pargana Air Hub",
+    hospitals: ["AIIMS Deoghar (Devipur)", "Sadar Hospital Deoghar", "Megha Hospital", "Tridev Hospital"],
+    cremationGrounds: ["Ajay River Mukti Dham", "Harila Jori Ghat"],
+    mortuaries: ["AIIMS Deoghar Mortuary", "Sadar Hospital Deoghar Cold Storage"],
+    zones: ["Devipur (AIIMS)", "Tower Chowk", "Baidyanath Dham", "Jasidih", "Dumka Link", "Giridih Link", "Banka Link"],
+    geo: { latitude: 24.4852, longitude: 86.6948 },
+    localContext: "Connecting AIIMS Deoghar and Deoghar Airport (DGH) directly with Delhi NCR, Ranchi, Kolkata, and Bhagalpur/Banka via 24/7 ICU ambulances, air ambulance flights, and dead body cargo clearance & AC hearse transport.",
+    caseStudy: {
+      patient: "Santhal Pargana Air Link",
+      from: "AIIMS Deoghar (Devipur)",
+      to: "Delhi NCR via DGH Airport",
+      detail: "Dispatched ICU road ambulance to Deoghar terminal and handed over safely at Delhi IGI Hospital Network."
+    }
+  },
+  {
+    name: "Jodhpur",
+    slug: "jodhpur",
+    airport: "Jodhpur Airport (JDH)",
+    hospitals: ["AIIMS Jodhpur (Basni)", "Mathura Das Mathur (MDM) Hospital", "Mahatma Gandhi Hospital", "Goyal Hospital", "Vasundhara Hospital"],
+    cremationGrounds: ["Siwanchi Gate Shamshan Ghat", "Kaga Kothi Crematorium", "Mandore Muktidham"],
+    mortuaries: ["AIIMS Jodhpur Mortuary", "MDM Hospital Cold Storage"],
+    zones: ["Basni (AIIMS)", "Shastri Nagar", "Sardarpura", "Paota", "Ratanada", "Mandore", "Barmer-Jaisalmer Link"],
+    geo: { latitude: 26.2389, longitude: 73.0243 },
+    localContext: "Western Rajasthan's emergency anchor serving AIIMS Jodhpur, MDM Hospital, Barmer, Jaisalmer, and Pali with 24/7 ICU road ambulances, JDH air ambulances to Delhi & Ahmedabad, dead body freezer boxes, and hearse vans.",
+    caseStudy: {
+      patient: "Desert Corridor Evacuation",
+      from: "AIIMS Jodhpur (Basni)",
+      to: "IGI Airport / Medanta Delhi NCR",
+      detail: "Arranged dedicated ICU charter pickup at Jodhpur JDH and seamless Delhi NCR ICU admission."
+    }
+  },
+  {
+    name: "Kochi",
+    slug: "kochi",
+    airport: "Cochin International Airport (COK)",
+    hospitals: ["Aster Medcity Cheranalloor", "Amrita Institute of Medical Sciences (AIMS)", "VPS Lakeshore Hospital", "Rajagiri Hospital"],
+    cremationGrounds: ["Ravipuram Electric Crematorium", "Pachalam Cremation Ground", "Edappally Shanthi Kavadam"],
+    mortuaries: ["Ernakulam General Hospital Mortuary", "AIMS Kochi Mortuary Cold Storage"],
+    zones: ["Edappally", "Kakkanad", "Aluva", "Ernakulam South", "Vyttila", "Fort Kochi", "Thrissur-Kottayam Link"],
+    geo: { latitude: 9.9312, longitude: 76.2673 },
+    localContext: "Kerala's #1 NRI Gulf-India Air Ambulance and International Repatriation gateway at COK Airport. Daily coordination for Dubai, Saudi, Qatar, Kuwait & Oman medical evacuations, APHO customs body clearance, and Amrita/Aster ICU transfers.",
+    caseStudy: {
+      patient: "Gulf-Kerala ICU Air Shift",
+      from: "Dubai / Riyadh Hospital",
+      to: "Aster Medcity / Amrita Hospital Kochi via COK",
+      detail: "Managed international commercial medical stretcher and tarmac ICU ambulance pickup at Cochin Airport cleanly."
+    }
+  },
+  {
+    name: "Amritsar",
+    slug: "amritsar",
+    airport: "Sri Guru Ram Dass Jee International Airport (ATQ)",
+    hospitals: ["Fortis Escorts Hospital Amritsar", "Amandeep Hospital Model Town", "Guru Nanak Dev Hospital", "EMC Hospital"],
+    cremationGrounds: ["Durgiana Mandir Cremation Ground", "Chatiwind Shamshan Ghat", "Ram Bagh Municipal Ground"],
+    mortuaries: ["Government Medical College & Guru Nanak Dev Mortuary", "Civil Hospital Cold Storage Amritsar"],
+    zones: ["Ranjit Avenue", "Majitha Road", "Model Town", "GT Road", "Airport Road", "Jalandhar-Tarn Taran Link"],
+    geo: { latitude: 31.6340, longitude: 74.8723 },
+    localContext: "Punjab's NRI & Border Healthcare Hub serving UK, Canada, USA, and Australia Punjabi diaspora via ATQ & Delhi DEL Airports — providing 24/7 international body clearance, air ambulance flights to AIIMS/PGI, and intercity ICU vans.",
+    caseStudy: {
+      patient: "Punjab-Delhi ICU Transfer",
+      from: "Fortis Escorts Amritsar",
+      to: "Medanta / AIIMS Delhi NCR",
+      detail: "Coordinated urgent cardiac air ambulance transfer from ATQ Airport with critical care doctor onboard."
+    }
+  },
+  {
+    name: "Srinagar",
+    slug: "srinagar",
+    airport: "Sheikh ul-Alam International Airport (SXR)",
+    hospitals: ["SKIMS (Sher-i-Kashmir Institute of Medical Sciences, Soura)", "SMHS Hospital Karan Nagar", "Ujala Cygnus Kashmir", "Paras Health Srinagar"],
+    cremationGrounds: ["Karan Nagar Shamshan Ghat", "Sonwar Bagh Cremation Ground"],
+    mortuaries: ["SKIMS Soura Mortuary", "SMHS Hospital Cold Storage Srinagar"],
+    zones: ["Soura", "Karan Nagar", "Lal Chowk", "Raj Bagh", "Hyderpora", "Airport Road", "Anantnag-Baramulla Link"],
+    geo: { latitude: 34.0837, longitude: 74.7973 },
+    localContext: "Kashmir Valley's critical aero-medical lifeline connecting SKIMS Soura & SXR Airport directly with AIIMS New Delhi, Safdarjung, and Medanta Gurgaon via 2-4 hour charter jets and commercial medical stretchers.",
+    caseStudy: {
+      patient: "Kashmir-Delhi Trauma Flight",
+      from: "SKIMS Soura, Srinagar",
+      to: "AIIMS Trauma Centre, New Delhi",
+      detail: "Evacuated polytrauma ventilator patient via SXR charter flight to Delhi IGI DEL with zero runway delay."
     }
   }
 ];
