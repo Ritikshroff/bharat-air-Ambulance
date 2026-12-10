@@ -166,7 +166,12 @@ const Footer = () => {
                 <FaPhoneAlt className="text-medical-red mt-1" />
                 <div>
                   <p className="text-white font-bold">24/7 Helpline</p>
-                  <p>+9195553 25902</p>
+                  <a href="tel:+919555325902" className="block hover:text-white transition-colors">
+                    +91 95553 25902
+                  </a>
+                  <a href="tel:+918882383902" className="block text-xs text-gray-400 hover:text-white transition-colors mt-1">
+                    Air Dispatch Desk: +91 88823 83902
+                  </a>
                 </div>
               </div>
               <div className="flex gap-4">
