@@ -31,7 +31,8 @@ export default function TermsOfServicePage() {
           Terms of Service
         </h1>
         <p className="text-sm text-gray-500 font-medium mb-12">
-          Last Updated: December 2026 &bull; Bharat Air Ambulance &amp; Funeral Logistics
+          Last Updated: December 2026 &bull; Bharat Air Ambulance &amp; Funeral
+          Logistics
         </p>
 
         <div className="space-y-8 text-gray-700 leading-relaxed text-base md:text-lg">
@@ -40,7 +41,11 @@ export default function TermsOfServicePage() {
               1. Scope of Emergency &amp; Logistics Services
             </h2>
             <p>
-              Bharat Air Ambulance &amp; Funeral Logistics coordinates emergency ICU air charter transfers, commercial stretcher escorts, domestic and international mortal remains repatriation, AC/Non-AC Hearse Vans, dead body freezer box rentals, cremation arrangements, and Asthi Visarjan support across India.
+              Bharat Air Ambulance &amp; Funeral Logistics coordinates emergency
+              ICU air charter transfers, commercial stretcher escorts, domestic
+              and international mortal remains repatriation, AC/Non-AC Hearse
+              Vans, dead body freezer box rentals, cremation arrangements, and
+              Asthi Visarjan support across India.
             </p>
           </section>
 
@@ -49,7 +54,13 @@ export default function TermsOfServicePage() {
               2. Statutory Documentation &amp; Regulatory Clearances
             </h2>
             <p>
-              All air ambulance and mortal remains cargo operations strictly adhere to DGCA, IATA, airline cargo, Ministry of External Affairs (MEA), Airport Health Organization (APHO), and local municipal/police guidelines. Families or authorized representatives must provide authentic government ID, hospital death certificates, and required clearances before transport activation.
+              All air ambulance and mortal remains cargo operations strictly
+              adhere to DGCA, IATA, airline cargo, Ministry of External Affairs
+              (MEA), Airport Health Organization (APHO), and local
+              municipal/police guidelines. Families or authorized
+              representatives must provide authentic government ID, hospital
+              death certificates, and required clearances before transport
+              activation.
             </p>
           </section>
 
@@ -58,7 +69,11 @@ export default function TermsOfServicePage() {
               3. Pricing, Quotes &amp; Dispatch Timelines
             </h2>
             <p>
-              Dispatch estimates (15–30 minutes for urban ground units; 2–4 hours for aircraft activation) depend on traffic, weather, airport slot permissions, and hospital readiness. Final pricing estimates are communicated transparently prior to dispatch confirmation with no hidden charges.
+              Dispatch estimates (15–30 minutes for urban ground units; 2–4
+              hours for aircraft activation) depend on traffic, weather, airport
+              slot permissions, and hospital readiness. Final pricing estimates
+              are communicated transparently prior to dispatch confirmation with
+              no hidden charges.
             </p>
           </section>
 
@@ -67,7 +82,10 @@ export default function TermsOfServicePage() {
               4. Inquiries &amp; Support
             </h2>
             <p>
-              For booking confirmations, documentation help, or billing support, contact our 24/7 command center at <strong>+91 95553 25902</strong> or email <strong>info@bhartiyanairambulanceservices.in</strong>.
+              For booking confirmations, documentation help, or billing support,
+              contact our 24/7 command center at{" "}
+              <strong>+91 95553 25902</strong> or email{" "}
+              <strong>bharatairambulanceservice@gmail.com</strong>.
             </p>
           </section>
         </div>
@@ -75,7 +93,9 @@ export default function TermsOfServicePage() {
         <div className="mt-12 bg-medical-blue text-white p-8 rounded-3xl flex flex-col sm:flex-row items-center justify-between gap-6">
           <div>
             <h3 className="text-xl font-black mb-1">24/7 Dispatch Desk</h3>
-            <p className="text-white/80 text-sm">Speak directly with an operations coordinator anytime.</p>
+            <p className="text-white/80 text-sm">
+              Speak directly with an operations coordinator anytime.
+            </p>
           </div>
           <TrackedCallLink
             href="tel:+919555325902"

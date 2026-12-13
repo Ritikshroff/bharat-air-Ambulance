@@ -20,7 +20,8 @@ export const metadata = {
   keywords:
     "air ambulance india, international air ambulance, worldwide medical evacuation india, delhi air ambulance, road icu ambulance, ventilator ambulance, dead body transport by flight, international repatriation india",
   openGraph: {
-    title: "Bharat Air Ambulance | Worldwide & Pan-India ICU Flight & Logistics",
+    title:
+      "Bharat Air Ambulance | Worldwide & Pan-India ICU Flight & Logistics",
     description:
       "24/7 Worldwide & Interstate Air Ambulance, Road ICU Ventilator Ambulance, and Mortal Remains Flight Cargo from Delhi IGI (DEL).",
     url: "https://bhartiyanairambulanceservices.in",
@@ -60,7 +61,7 @@ const globalSchema = {
       url: "https://bhartiyanairambulanceservices.in",
       logo: "https://bhartiyanairambulanceservices.in/images/slide1.jpg",
       telephone: "+919555325902",
-      email: "info@bhartiyanairambulanceservices.in",
+      email: "bharatairambulanceservice@gmail.com",
       address: {
         "@type": "PostalAddress",
         streetAddress: "Mahipalpur Extension",
@@ -104,7 +105,7 @@ const globalSchema = {
       },
       geo: {
         "@type": "GeoCoordinates",
-        latitude: 28.5450,
+        latitude: 28.545,
         longitude: 77.1205,
       },
       openingHoursSpecification: [
@@ -178,7 +179,10 @@ export default function RootLayout({ children }) {
           {children}
 
           {/* Global Trust & Contact Section */}
-          <section id="quote" className="py-24 bg-white border-t border-gray-100">
+          <section
+            id="quote"
+            className="py-24 bg-white border-t border-gray-100"
+          >
             <div className="container mx-auto px-4">
               <div className="grid lg:grid-cols-2 gap-12 items-stretch">
                 <CreativeEffect />

@@ -31,7 +31,8 @@ export default function PrivacyPolicyPage() {
           Privacy Policy
         </h1>
         <p className="text-sm text-gray-500 font-medium mb-12">
-          Last Updated: December 2026 &bull; Bharat Air Ambulance &amp; Funeral Logistics
+          Last Updated: December 2026 &bull; Bharat Air Ambulance &amp; Funeral
+          Logistics
         </p>
 
         <div className="space-y-8 text-gray-700 leading-relaxed text-base md:text-lg">
@@ -40,12 +41,24 @@ export default function PrivacyPolicyPage() {
               1. Information We Collect
             </h2>
             <p>
-              When you contact our 24/7 emergency helpline, submit a callback request, or coordinate medical/mortuary transport, we collect only the details necessary to execute your request quickly and safely:
+              When you contact our 24/7 emergency helpline, submit a callback
+              request, or coordinate medical/mortuary transport, we collect only
+              the details necessary to execute your request quickly and safely:
             </p>
             <ul className="list-disc pl-6 space-y-2">
-              <li>Contact details (caller name, phone number, email, and pickup/destination address).</li>
-              <li>Patient medical transfer requirements or mortuary logistics information required for hospital, police, airline cargo, or municipal clearances.</li>
-              <li>Basic website analytics (page views and CTA interactions) via Google Tag Manager to improve emergency response accessibility.</li>
+              <li>
+                Contact details (caller name, phone number, email, and
+                pickup/destination address).
+              </li>
+              <li>
+                Patient medical transfer requirements or mortuary logistics
+                information required for hospital, police, airline cargo, or
+                municipal clearances.
+              </li>
+              <li>
+                Basic website analytics (page views and CTA interactions) via
+                Google Tag Manager to improve emergency response accessibility.
+              </li>
             </ul>
           </section>
 
@@ -54,10 +67,17 @@ export default function PrivacyPolicyPage() {
               2. How We Use &amp; Protect Family Information
             </h2>
             <p>
-              We treat every medical and bereavement case with strict confidentiality and dignity. Your information is shared strictly with verified operational personnel — including attending aviation/hospital medical teams, airport cargo officers, embassy/consulate authorities (for international repatriation), or municipal cremation/burial coordinators directly involved in your case.
+              We treat every medical and bereavement case with strict
+              confidentiality and dignity. Your information is shared strictly
+              with verified operational personnel — including attending
+              aviation/hospital medical teams, airport cargo officers,
+              embassy/consulate authorities (for international repatriation), or
+              municipal cremation/burial coordinators directly involved in your
+              case.
             </p>
             <p>
-              We never sell, rent, or distribute caller phone numbers or family records to third-party marketing agencies.
+              We never sell, rent, or distribute caller phone numbers or family
+              records to third-party marketing agencies.
             </p>
           </section>
 
@@ -66,20 +86,34 @@ export default function PrivacyPolicyPage() {
               3. Data Retention &amp; Contact
             </h2>
             <p>
-              Operational records are retained only as long as required for legal aviation, hospital, or municipal compliance. To request correction or deletion of your inquiry details, contact our Mahipalpur Extension, New Delhi headquarters:
+              Operational records are retained only as long as required for
+              legal aviation, hospital, or municipal compliance. To request
+              correction or deletion of your inquiry details, contact our
+              Mahipalpur Extension, New Delhi headquarters:
             </p>
             <div className="bg-medical-grey p-6 rounded-2xl border border-gray-100 space-y-2 text-sm md:text-base">
-              <p><strong>Email:</strong> info@bhartiyanairambulanceservices.in</p>
-              <p><strong>24/7 Helpline:</strong> +91 95553 25902</p>
-              <p><strong>Address:</strong> Mahipalpur Extension, New Delhi 110037, India</p>
+              <p>
+                <strong>Email:</strong> bharatairambulanceservice@gmail.com
+              </p>
+              <p>
+                <strong>24/7 Helpline:</strong> +91 95553 25902
+              </p>
+              <p>
+                <strong>Address:</strong> Mahipalpur Extension, New Delhi
+                110037, India
+              </p>
             </div>
           </section>
         </div>
 
         <div className="mt-12 bg-medical-blue text-white p-8 rounded-3xl flex flex-col sm:flex-row items-center justify-between gap-6">
           <div>
-            <h3 className="text-xl font-black mb-1">Need Immediate Emergency Assistance?</h3>
-            <p className="text-white/80 text-sm">Our 24/7 command center is available around the clock.</p>
+            <h3 className="text-xl font-black mb-1">
+              Need Immediate Emergency Assistance?
+            </h3>
+            <p className="text-white/80 text-sm">
+              Our 24/7 command center is available around the clock.
+            </p>
           </div>
           <TrackedCallLink
             href="tel:+919555325902"
