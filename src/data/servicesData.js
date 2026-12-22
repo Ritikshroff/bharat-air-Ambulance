@@ -484,8 +484,8 @@ export const getServiceCityContent = (service, cityData) => {
     };
 
     const pricingRows = [
-      { label: "Commercial Flight Medical Stretcher", range: "₹1.8L – ₹4.5L*", note: "Scheduled IndiGo / Air India with 4–6 seat stretcher & medical escort" },
-      { label: "Dedicated Turbo-Prop Charter (King Air)", range: "₹3.5L – ₹7.5L*", note: "Full private ICU setup, 2–4 hour departure from " + cityData.airport },
+      { label: "Commercial Flight Medical Stretcher", range: "~₹1.8L – ₹4.5L", note: "Scheduled IndiGo / Air India with 4–6 seat stretcher & medical escort" },
+      { label: "Dedicated Turbo-Prop Charter (King Air)", range: "~₹3.5L – ₹7.5L", note: "Full private ICU setup, 2–4 hour departure from " + cityData.airport },
       { label: "Long-Range Jet / International ICU Flight", range: "Custom Quote", note: "ECMO / pediatric / global medevac (Delhi DEL ↔ UAE, UK, USA, SG)" },
     ];
 
@@ -515,11 +515,22 @@ export const getServiceCityContent = (service, cityData) => {
       detail: `Dispatched GPS-tracked ACLS ventilator ambulance within 18 minutes of call with trained ICU technician, continuous SpO2/ECG monitoring, and seamless hospital ER handover.`,
     };
 
-    const pricingRows = [
-      { label: "Basic Life Support (BLS / Oxygen)", range: "₹1,500 – ₹3,500*", note: `Local shifts & discharges across ${cityName}` },
-      { label: "Advanced Cardiac ICU (Ventilator + Doctor)", range: "₹4,500 – ₹9,500*", note: "Full ICU monitor, BiPAP, defibrillator & paramedic" },
-      { label: "Outstation Interstate Transfer", range: "₹18 – ₹45 / km*", note: "Transparent toll/highway quote + optional ICU specialist" },
-    ];
+    const isNcrHub = [
+      "delhi", "delhi-ncr", "igi-airport-delhi", "noida", "gurgaon",
+      "faridabad", "ghaziabad", "greater-noida", "south-delhi", "dwarka", "rohini",
+    ].includes(cityData.slug);
+
+    const pricingRows = isNcrHub
+      ? [
+          { label: "Delhi NCR Local / Oxygen BLS Ambulance", range: "~₹2,000 – ₹4,000", note: `Anywhere in ${cityName} & all Delhi NCR hospitals` },
+          { label: "Delhi NCR Cardiac ICU (Ventilator + Doctor)", range: "~₹4,500 – ₹9,500", note: "Full ICU monitor, BiPAP, defibrillator & paramedic" },
+          { label: "Outstation Interstate Transfer (Delhi ↔ Any State)", range: "~₹20 – ₹45 / km", note: "Transparent highway quote + optional ICU specialist" },
+        ]
+      : [
+          { label: "Airport Tarmac & ICU Hospital Transfer", range: "~₹4,500 – ₹9,500", note: `Ventilator / Cardiac ambulance to ${cityData.airport} & major ICUs` },
+          { label: "Outstation Interstate ICU (↔ Delhi NCR)", range: "~₹22 – ₹45 / km", note: `Long-distance ICU transfer connecting ${cityName} with AIIMS / Medanta Delhi` },
+          { label: "Commercial Flight Stretcher Ground Bridge", range: "Included in Air Pkg", note: "Bed-to-bed ground ICU support with flight ambulance" },
+        ];
 
     const localizedFeatures = [
       `15–20 Min GPS Dispatch Across ${primaryZones}`,
@@ -545,16 +556,21 @@ export const getServiceCityContent = (service, cityData) => {
       detail: `Completed clinical embalming certification, IATA hermetically sealed zinc-lined coffin packaging, Police NOC, and airport cargo booking with live tracking for family members.`,
     };
 
+    const isNortheastOrLeh = ["guwahati", "siliguri"].includes(cityData.slug);
+    const airCargoRange = isNortheastOrLeh
+      ? "~₹35,000 – ₹40,000"
+      : "~₹28,000 – ₹32,000";
+
     const pricingRows = service.id === "repatriation-services"
       ? [
-          { label: "DEL / Airport APHO Inbound Arrival Clearance", range: "₹8,000 – ₹22,000*", note: "Customs + APHO quarantine clearance + terminal AC hearse pickup" },
-          { label: "Domestic Flight Cargo (HUM) Complete", range: "₹25,000 – ₹65,000*", note: "Embalming + zinc coffin + NOC + airline cargo freight" },
+          { label: "DEL / Airport APHO Inbound Arrival Clearance", range: "~₹8,000 – ₹22,000", note: "Customs + APHO quarantine clearance + terminal AC hearse pickup" },
+          { label: "Domestic Flight Cargo (Delhi ↔ Major Cities)", range: airCargoRange, note: "Air cargo freight (Northeast / Guwahati / Leh: ~₹35k–₹40k)" },
           { label: "International Outbound / Inbound Repatriation", range: "Embassy + Air Quote", note: "UAE, USA, UK, Canada, Singapore, Europe end-to-end" },
         ]
       : [
-          { label: "Intercity AC Mortuary Ambulance", range: "₹18 – ₹28 / km*", note: "Door-to-door freezer/AC transit with 2–4 family seats" },
-          { label: "Domestic Airline Dead Body Cargo (By Flight)", range: "₹25,000 – ₹65,000*", note: `Via ${cityData.airport} including embalming & zinc coffin` },
-          { label: "Embalming + Zinc Coffin + Police NOC Only", range: "₹12,000 – ₹20,000*", note: "Certified documentation for family-booked flights" },
+          { label: "Domestic Flight Cargo (Delhi ↔ City)", range: airCargoRange, note: "Approx. air cargo charges (Northeast / Guwahati / Leh: ~₹35k–₹40k)" },
+          { label: "Road Ambulance / AC Mortuary Van (Separate)", range: "~₹12 – ₹25 / km", note: "Varies by ambulance type (BLS / ICU / AC Van), location & route" },
+          { label: "Embalming + Zinc Coffin + Police NOC", range: "~₹12,000 – ₹20,000", note: "Certified documentation for airline cargo transit" },
         ];
 
     const localizedFeatures = [
@@ -569,9 +585,22 @@ export const getServiceCityContent = (service, cityData) => {
   }
 
   // Local Mortuary Cooling, Hearse, Cremation, Funeral, Asthi Services
-  const directAnswer = `${service.quickAnswer} Our ${cityName} fleet operates across ${primaryZones} with 30–45 minute support near ${primaryHospital}, ${primaryMortuary}, and ${primaryGhat}.`;
+  const isUrbanFuneralMetro = [
+    "delhi", "delhi-ncr", "gurgaon", "noida", "south-delhi", "dwarka",
+    "mumbai", "navi-mumbai", "thane", "andheri", "bandra",
+    "bangalore", "whitefield", "koramangala", "hyderabad", "gachibowli",
+    "chennai", "pune", "kolkata", "ahmedabad", "chandigarh", "jaipur", "lucknow",
+  ].includes(cityData.slug);
 
-  const overviewText = `${cityData.localContext} For families in ${cityName}, we assign one compassionate manager who coordinates ${service.name.toLowerCase()} logistics seamlessly around ${primaryZones} and major grounds including ${primaryGhat}, ensuring dignified care with transparent pricing.`;
+  const directAnswer =
+    service.id === "funeral-services" && isUrbanFuneralMetro
+      ? `Our End-to-End Urban Funeral Management in ${cityName} handles everything under one roof: 30-min Freezer Box, AC/Floral Hearse Van, Electric/Wood Cremation Slot at ${primaryGhat}, Vedic Pandit, Samagri Kit, Prayer Hall/Chautha & Death Certificate guidance across ${primaryZones}.`
+      : `${service.quickAnswer} Our ${cityName} fleet operates across ${primaryZones} with 30–45 minute support near ${primaryHospital}, ${primaryMortuary}, and ${primaryGhat}.`;
+
+  const overviewText =
+    service.id === "funeral-services" && isUrbanFuneralMetro
+      ? `${cityData.localContext} Urban families in ${cityName} rely on our complete A-to-Z Funeral Care Manager so they don't have to coordinate separate vendors during grief — covering home freezer setup, hearse transport, ${primaryGhat} slot booking, samagri, pandit/priest, floral tribute, and Chautha arrangements.`
+      : `${cityData.localContext} For families in ${cityName}, we assign one compassionate manager who coordinates ${service.name.toLowerCase()} logistics seamlessly around ${primaryZones} and major grounds including ${primaryGhat}, ensuring dignified care with transparent pricing.`;
 
   const operationSummary = {
     tag: `Verified ${cityName} Dignified Care`,
@@ -583,27 +612,27 @@ export const getServiceCityContent = (service, cityData) => {
 
   const pricingMap = {
     "freezer-box-services": [
-      { label: "Standard Dead Body Freezer Box (24 Hours)", range: "₹2,500 – ₹4,500*", note: `Free delivery & setup across ${cityName}` },
-      { label: "VIP Glass Top -10°C Freezer Box (24 Hours)", range: "₹4,000 – ₹6,500*", note: "Dual compressor backup for extended preservation" },
+      { label: "Standard Dead Body Freezer Box (24 Hours)", range: "~₹2,500 – ₹4,500", note: `Free delivery & setup across ${cityName}` },
+      { label: "VIP Glass Top -10°C Freezer Box (24 Hours)", range: "~₹4,000 – ₹6,500", note: "Dual compressor backup for extended preservation" },
       { label: "Multi-Day Waiting Extension", range: "Discounted / Day", note: "Flexible retention for NRI relatives traveling" },
     ],
     "hearse-van-services": [
-      { label: "Standard AC Mortuary Van (Local City)", range: "₹2,500 – ₹5,000*", note: `Hospital / Home to ${primaryGhat}` },
-      { label: "VIP Floral & Glass Showcase Hearse", range: "₹6,500 – ₹14,000*", note: "Fresh marigold/rose decoration + family seating" },
-      { label: "Outstation Interstate Hearse Van", range: "₹18 – ₹28 / km*", note: "24/7 long-route drivers with cold-box option" },
+      { label: "Standard AC Mortuary Van (Local City)", range: "~₹2,500 – ₹5,000", note: `Hospital / Home to ${primaryGhat}` },
+      { label: "VIP Floral & Glass Showcase Hearse", range: "~₹6,500 – ₹14,000", note: "Fresh marigold/rose decoration + family seating" },
+      { label: "Outstation Interstate Hearse Van", range: "~₹18 – ₹28 / km", note: "24/7 long-route drivers with cold-box option" },
     ],
     "cremation-services": [
-      { label: "Electric / CNG Crematorium Slot & Samagri", range: "₹7,500 – ₹15,000*", note: `Coordination at ${primaryGhat}` },
-      { label: "Traditional Wood Antim Sanskar + Pandit", range: "₹14,000 – ₹28,000*", note: "Includes wood, samagri kit & Vedic priest" },
-      { label: "End-to-End Cremation + Asthi Collection", range: "₹22,000 – ₹45,000*", note: "Hearse + Freezer Box + Samagri + Pandit" },
+      { label: "Electric / CNG Crematorium Slot & Samagri", range: "~₹7,500 – ₹15,000", note: `Coordination at ${primaryGhat}` },
+      { label: "Traditional Wood Antim Sanskar + Pandit", range: "~₹14,000 – ₹28,000", note: "Includes wood, samagri kit & Vedic priest" },
+      { label: "End-to-End Cremation + Asthi Collection", range: "~₹22,000 – ₹45,000", note: "Hearse + Freezer Box + Samagri + Pandit" },
     ],
     "funeral-services": [
-      { label: "Essential Dignified Farewell Package", range: "₹15,000 – ₹25,000*", note: "Freezer box + Hearse + Samagri + Coordinator" },
-      { label: "Complete A-Z Multi-Faith Funeral Management", range: "₹28,000 – ₹55,000*", note: "Floral decor, ground booking, priest & Chautha setup" },
+      { label: "Essential Dignified Farewell Package", range: "~₹15,000 – ₹25,000", note: "Freezer box + Hearse + Samagri + Coordinator" },
+      { label: "Complete A-Z Multi-Faith Funeral Management", range: "~₹28,000 – ₹55,000", note: "Floral decor, ground booking, priest & Chautha setup" },
     ],
     "asthi-visarjan": [
-      { label: "Video-Streamed Vedic Asthi Visarjan", range: "₹5,500 – ₹11,000*", note: "Trusted courier pickup + live Ganga Ghat immersion by Purohit" },
-      { label: "Family Escorted Holy Immersion Package", range: "₹12,000 – ₹25,000*", note: "Haridwar / Varanasi / Prayagraj Sangam Purohit, boat & Pind Daan" },
+      { label: "Video-Streamed Vedic Asthi Visarjan", range: "~₹5,500 – ₹11,000", note: "Trusted courier pickup + live Ganga Ghat immersion by Purohit" },
+      { label: "Family Escorted Holy Immersion Package", range: "~₹12,000 – ₹25,000", note: "Haridwar / Varanasi / Prayagraj Sangam Purohit, boat & Pind Daan" },
     ],
   };
 
@@ -624,7 +653,7 @@ export const getServiceCityContent = (service, cityData) => {
     overviewText,
     operationSummary,
     pricingRows: pricingMap[service.id] || [
-      { label: `Standard ${service.name} (${cityName})`, range: "₹2,500+", note: "Instant transparent breakdown on call" },
+      { label: `Standard ${service.name} (${cityName})`, range: "~₹2,500+", note: "Instant transparent breakdown on call" },
     ],
     localizedFeatures,
   };

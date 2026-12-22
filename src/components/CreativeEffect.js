@@ -64,13 +64,13 @@ const CreativeEffect = () => {
 
       <div className="mt-12 p-6 bg-white rounded-2xl border border-medical-blue/5 shadow-sm">
         <p className="text-xs font-bold text-gray-400 uppercase tracking-widest mb-4 text-center">
-          Accredited Excellence
+          24/7 Operational Standards
         </p>
-        <div className="flex justify-center flex-wrap gap-8 grayscale opacity-40">
-          <div className="font-black text-xl italic">NABH</div>
-          <div className="font-black text-xl italic">DGCA</div>
-          <div className="font-black text-xl italic">ISO 9001</div>
-          <div className="font-black text-xl italic">IATA</div>
+        <div className="flex justify-center flex-wrap gap-6 md:gap-8 text-medical-dark/60">
+          <div className="font-black text-sm md:text-base tracking-wide">DEL Airport Hub</div>
+          <div className="font-black text-sm md:text-base tracking-wide">24/7 Dispatch</div>
+          <div className="font-black text-sm md:text-base tracking-wide">All 28 States</div>
+          <div className="font-black text-sm md:text-base tracking-wide">Global Support</div>
         </div>
       </div>
     </div>

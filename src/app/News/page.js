@@ -20,7 +20,102 @@ export const metadata = {
   },
 };
 
+const GUIDE_GROUPS = [
+  {
+    title: "Most Read Cost & Procedure Guides",
+    subtitle: "Top guides used by families across India for flight cargo, Road ICU & airport clearances.",
+    match: (g) =>
+      [
+        "dead-body-transportation-by-flight-guide",
+        "icu-road-ambulance-cost-per-km-india",
+        "air-ambulance-service-cost-by-flight-india",
+        "dead-body-embalming-zinc-coffin-charges-india-guide",
+      ].includes(g.slug),
+  },
+  {
+    title: "Varanasi, Ahmedabad & Delhi NCR Local Guides",
+    subtitle: "City-specific cremation ghats, hearse van (shav vahan), freezer box & hospital transfer guides.",
+    match: (g) =>
+      [
+        "varanasi-manikarnika-harishchandra-ghat-cremation-hearse-guide",
+        "varanasi-dead-body-freezer-box-shav-vahan-cost-guide",
+        "ahmedabad-cremation-grounds-funeral-hearse-van-guide",
+        "cremation-grounds-delhi-ncr-list-timings",
+        "delhi-ncr-hospitals-air-ambulance-flight-body-transfer-guide",
+      ].includes(g.slug),
+  },
+  {
+    title: "Air Ambulance Routes & Commercial Stretcher Guides",
+    subtitle: "City-to-Delhi flight times, MEDIF stretcher rules, and worldwide evacuation guides.",
+    match: (g) =>
+      [
+        "patna-to-delhi-air-ambulance-cost-time-guide",
+        "nagpur-to-delhi-air-ambulance-cost-time-guide",
+        "guwahati-kolkata-to-delhi-air-ambulance-guide",
+        "bangalore-mumbai-to-delhi-air-ambulance-guide",
+        "air-ambulance-vs-commercial-stretcher-when-to-choose-india",
+        "indigo-air-india-commercial-flight-stretcher-medif-guide",
+        "international-air-ambulance-worldwide-india-guide",
+      ].includes(g.slug),
+  },
+  {
+    title: "International Repatriation, Freezer Box & Transit Guides",
+    subtitle: "Embassy NOC, APHO customs clearance, UAE/USA/UK/Canada repatriation & home freezer guides.",
+    match: () => true,
+  },
+];
+
+function GuideCard({ guide }) {
+  return (
+    <div className="bg-white rounded-[2rem] p-8 border border-gray-100 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between group">
+      <div>
+        <div className="flex items-center justify-between text-xs font-bold text-gray-400 uppercase tracking-wider mb-4">
+          <span className="bg-medical-blue/10 text-medical-blue px-3 py-1 rounded-full">
+            {guide.category}
+          </span>
+          <span className="flex items-center gap-1">
+            <FaClock /> {guide.readTime}
+          </span>
+        </div>
+
+        <h3 className="text-xl md:text-2xl font-black text-medical-dark mb-4 group-hover:text-medical-blue transition-colors leading-snug">
+          {guide.title}
+        </h3>
+
+        <p className="text-gray-600 text-sm md:text-base leading-relaxed mb-6">
+          {guide.summary}
+        </p>
+      </div>
+
+      <div className="pt-6 border-t border-gray-100 flex items-center justify-between">
+        <span className="text-xs text-gray-400 font-medium">
+          By {guide.author}
+        </span>
+        <Link
+          href={`/News/${guide.slug}`}
+          className="inline-flex items-center gap-2 text-medical-red font-black text-sm hover:translate-x-1 transition-transform"
+        >
+          Read Guide <FaArrowRight />
+        </Link>
+      </div>
+    </div>
+  );
+}
+
 export default function GuidesAndNewsPage() {
+  const used = new Set();
+  const grouped = GUIDE_GROUPS.map((group) => {
+    const items = guidesData.filter((g) => {
+      if (used.has(g.slug)) return false;
+      if (group.match(g)) {
+        used.add(g.slug);
+        return true;
+      }
+      return false;
+    });
+    return { ...group, items };
+  }).filter((group) => group.items.length > 0);
+
   return (
     <div className="bg-white min-h-screen">
       {/* Header */}
@@ -34,55 +129,33 @@ export default function GuidesAndNewsPage() {
             <span className="text-medical-red">Medical Guides</span>
           </h1>
           <p className="text-gray-300 text-base md:text-xl font-medium leading-relaxed">
-            Clear, transparent, and legally verified procedures to help families
-            navigate dead body transport, international repatriation, and
-            cremation logistics without confusion.
+            Clear, transparent, and verified guides for Air Ambulance routes,
+            Dead Body Flight Cargo, Varanasi &amp; Ahmedabad cremation ghats,
+            Road ICU pricing, and international repatriation.
           </p>
         </div>
       </section>
 
-      {/* Guides Grid */}
+      {/* Topic-Clustered Guides */}
       <section className="py-16 md:py-24 bg-medical-grey">
-        <div className="container mx-auto px-5 max-w-6xl">
-          <div className="grid md:grid-cols-2 gap-8">
-            {guidesData.map((guide) => (
-              <div
-                key={guide.slug}
-                className="bg-white rounded-[2rem] p-8 border border-gray-100 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between group"
-              >
-                <div>
-                  <div className="flex items-center justify-between text-xs font-bold text-gray-400 uppercase tracking-wider mb-4">
-                    <span className="bg-medical-blue/10 text-medical-blue px-3 py-1 rounded-full">
-                      {guide.category}
-                    </span>
-                    <span className="flex items-center gap-1">
-                      <FaClock /> {guide.readTime}
-                    </span>
-                  </div>
-
-                  <h2 className="text-2xl font-black text-medical-dark mb-4 group-hover:text-medical-blue transition-colors leading-snug">
-                    {guide.title}
-                  </h2>
-
-                  <p className="text-gray-600 text-sm md:text-base leading-relaxed mb-6">
-                    {guide.summary}
-                  </p>
-                </div>
-
-                <div className="pt-6 border-t border-gray-100 flex items-center justify-between">
-                  <span className="text-xs text-gray-400 font-medium">
-                    By {guide.author}
-                  </span>
-                  <Link
-                    href={`/News/${guide.slug}`}
-                    className="inline-flex items-center gap-2 text-medical-red font-black text-sm hover:translate-x-1 transition-transform"
-                  >
-                    Read Guide <FaArrowRight />
-                  </Link>
-                </div>
+        <div className="container mx-auto px-5 max-w-6xl space-y-16">
+          {grouped.map((group) => (
+            <div key={group.title}>
+              <div className="mb-8">
+                <h2 className="text-2xl md:text-3xl font-black text-medical-dark mb-2">
+                  {group.title}
+                </h2>
+                <p className="text-gray-600 text-sm md:text-base">
+                  {group.subtitle}
+                </p>
               </div>
-            ))}
-          </div>
+              <div className="grid md:grid-cols-2 gap-8">
+                {group.items.map((guide) => (
+                  <GuideCard key={guide.slug} guide={guide} />
+                ))}
+              </div>
+            </div>
+          ))}
         </div>
       </section>
 

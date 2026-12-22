@@ -27,21 +27,85 @@ export async function generateMetadata({ params }) {
     return { title: "Guide Not Found" };
   }
 
+  const guideImage = guide.image || "/images/slide1.jpg";
+  const pageTitle = guide.metaTitle.length <= 48 ? `${guide.metaTitle} | Bharat` : guide.metaTitle;
+
   return {
-    title: guide.metaTitle.length <= 48 ? `${guide.metaTitle} | Bharat` : guide.metaTitle,
+    title: pageTitle,
     description: guide.metaDescription,
     alternates: {
       canonical: `https://bhartiyanairambulanceservices.in/News/${guide.slug}`,
     },
     openGraph: {
-      title: guide.metaTitle,
+      title: pageTitle,
       description: guide.metaDescription,
       url: `https://bhartiyanairambulanceservices.in/News/${guide.slug}`,
       type: "article",
       publishedTime: guide.publishedDate,
       authors: [guide.author],
+      images: [{ url: guideImage }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: pageTitle,
+      description: guide.metaDescription,
+      images: [guideImage],
     },
   };
+}
+
+function renderFormattedBody(body) {
+  const lines = String(body || "").split("\n");
+  const blocks = [];
+  let bullets = [];
+
+  const flushBullets = (keyPrefix) => {
+    if (bullets.length === 0) return;
+    blocks.push(
+      <ul key={`${keyPrefix}-ul`} className="list-disc pl-6 space-y-2.5 text-gray-700">
+        {bullets.map((item, i) => {
+          const colonIdx = item.indexOf(":");
+          if (colonIdx > 0 && colonIdx <= 60) {
+            return (
+              <li key={i} className="leading-relaxed">
+                <strong className="text-medical-dark font-bold">
+                  {item.slice(0, colonIdx + 1)}
+                </strong>
+                {item.slice(colonIdx + 1)}
+              </li>
+            );
+          }
+          return (
+            <li key={i} className="leading-relaxed">
+              {item}
+            </li>
+          );
+        })}
+      </ul>
+    );
+    bullets = [];
+  };
+
+  lines.forEach((rawLine, idx) => {
+    const line = rawLine.trim();
+    if (!line) {
+      flushBullets(`b-${idx}`);
+      return;
+    }
+    if (line.startsWith("• ") || line.startsWith("- ")) {
+      bullets.push(line.slice(2).trim());
+      return;
+    }
+    flushBullets(`p-${idx}`);
+    blocks.push(
+      <p key={`p-${idx}`} className="leading-relaxed text-gray-700">
+        {line}
+      </p>
+    );
+  });
+
+  flushBullets("end");
+  return <div className="space-y-4 text-base md:text-lg">{blocks}</div>;
 }
 
 export default function GuideDetailPage({ params }) {
@@ -52,6 +116,7 @@ export default function GuideDetailPage({ params }) {
   }
 
   const pageUrl = `https://bhartiyanairambulanceservices.in/News/${guide.slug}`;
+  const guideImageUrl = `https://bhartiyanairambulanceservices.in${guide.image || "/images/slide1.jpg"}`;
 
   const schemaGraph = [
     {
@@ -59,6 +124,7 @@ export default function GuideDetailPage({ params }) {
       "@id": `${pageUrl}#article`,
       headline: guide.title,
       description: guide.metaDescription,
+      image: [guideImageUrl],
       datePublished: guide.publishedDate,
       dateModified: guide.publishedDate,
       author: {
@@ -277,9 +343,7 @@ export default function GuideDetailPage({ params }) {
               <h2 className="text-2xl md:text-3xl font-black text-medical-dark">
                 {sec.heading}
               </h2>
-              <div className="text-base md:text-lg text-gray-600 whitespace-pre-line leading-relaxed">
-                {sec.body}
-              </div>
+              {renderFormattedBody(sec.body)}
             </section>
           ))}
         </div>
@@ -339,8 +403,8 @@ export default function GuideDetailPage({ params }) {
               Written & Verified by {guide.author}
             </p>
             <p>
-              Strictly adheres to DGCA, IATA, and Indian Municipal Health
-              guidelines.
+              Prepared by Bharat Operations Desk based on 24/7 Indian hospital,
+              airport cargo, and municipal coordination experience.
             </p>
           </div>
         </div>
