@@ -839,6 +839,18 @@ const Footer = () => {
             </h4>
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-y-2 gap-x-4 text-xs text-gray-400">
               <a
+                href="/News/delhi-ncr-hospitals-air-ambulance-flight-body-transfer-guide"
+                className="hover:text-medical-red transition-colors"
+              >
+                Delhi NCR Hospitals Air &amp; Flight Transfer
+              </a>
+              <a
+                href="/News/indigo-air-india-commercial-flight-stretcher-medif-guide"
+                className="hover:text-medical-red transition-colors"
+              >
+                IndiGo / Air India Stretcher (MEDIF)
+              </a>
+              <a
                 href="/News/international-air-ambulance-worldwide-india-guide"
                 className="hover:text-medical-red transition-colors"
               >
@@ -909,6 +921,60 @@ const Footer = () => {
                 className="hover:text-medical-red transition-colors"
               >
                 UK & Canada to India Repatriation
+              </a>
+              <a
+                href="/News/varanasi-manikarnika-harishchandra-ghat-cremation-hearse-guide"
+                className="hover:text-medical-red transition-colors"
+              >
+                Varanasi Ghat Cremation &amp; Shav Vahan
+              </a>
+              <a
+                href="/News/varanasi-dead-body-freezer-box-shav-vahan-cost-guide"
+                className="hover:text-medical-red transition-colors"
+              >
+                Varanasi Freezer Box &amp; Shav Vahan Cost
+              </a>
+              <a
+                href="/News/ahmedabad-cremation-grounds-funeral-hearse-van-guide"
+                className="hover:text-medical-red transition-colors"
+              >
+                Ahmedabad Cremation &amp; Hearse Guide
+              </a>
+              <a
+                href="/News/dead-body-embalming-zinc-coffin-charges-india-guide"
+                className="hover:text-medical-red transition-colors"
+              >
+                Embalming &amp; Zinc Coffin Charges India
+              </a>
+              <a
+                href="/News/air-ambulance-vs-commercial-stretcher-when-to-choose-india"
+                className="hover:text-medical-red transition-colors"
+              >
+                Air Ambulance vs Commercial Stretcher
+              </a>
+              <a
+                href="/News/patna-to-delhi-air-ambulance-cost-time-guide"
+                className="hover:text-medical-red transition-colors"
+              >
+                Patna to Delhi Air Ambulance Cost
+              </a>
+              <a
+                href="/News/nagpur-to-delhi-air-ambulance-cost-time-guide"
+                className="hover:text-medical-red transition-colors"
+              >
+                Nagpur to Delhi Air Ambulance Cost
+              </a>
+              <a
+                href="/News/guwahati-kolkata-to-delhi-air-ambulance-guide"
+                className="hover:text-medical-red transition-colors"
+              >
+                Guwahati &amp; Kolkata to Delhi Air Amb.
+              </a>
+              <a
+                href="/News/bangalore-mumbai-to-delhi-air-ambulance-guide"
+                className="hover:text-medical-red transition-colors"
+              >
+                Bangalore &amp; Mumbai to Delhi Air Amb.
               </a>
               <a
                 href="/News"
