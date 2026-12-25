@@ -1458,6 +1458,262 @@ Our Mahipalpur command office prepares documents in advance, clears customs swif
       { label: "Air Ambulance Delhi", href: "/air-ambulance-service-in-delhi" },
     ],
   },
+  {
+    slug: "gurgaon-funeral-services-cremation-grounds-cost-guide",
+    title: "Gurgaon (Gurugram) Funeral Services, Cremation Grounds & End-to-End Antim Sanskar Cost Guide",
+    metaTitle: "Gurgaon Funeral Services & Cremation Cost Guide | 24/7",
+    metaDescription: "End-to-end funeral services in Gurgaon: Madanpuri, Sukhrali ghats, freezer box, shav vahan, pandit & samagri cost. Call +91 95553 25902.",
+    publishedDate: "2026-12-25",
+    author: "Bharat Medical Operations Team",
+    category: "Local Funeral & Ghat Guide",
+    readTime: "7 min read",
+    image: "/images/cremation.jpg",
+    quickAnswer:
+      "End-to-end funeral services in Gurgaon (Gurugram) typically cost ~₹15,000–₹25,000 for an essential Antim Sanskar arrangement and ~₹28,000–₹55,000 for complete A–Z management (AC hearse van, -10°C freezer box, cremation slot coordination at Madanpuri/Sukhrali/Sector 32, Vedic pandit, samagri kit, and asthi collection). Outstation road transfers run at ~₹12–₹25/km depending on ambulance type and route.",
+    summary:
+      "A practical guide for families in Gurugram covering major cremation grounds (Madanpuri, Sukhrali, Sector 32, Atul Kataria Chowk), fast pickup from Medanta/Fortis/Artemis/Max hospitals, transparent Antim Sanskar package ranges, and required death documents.",
+    comparisonTable: {
+      heading: "Gurgaon Funeral, Cremation & Hearse Van Approx. Cost Breakdown",
+      columns: ["Service / Package", "Approx. Cost", "Dispatch / Setup Time", "What Is Included"],
+      rows: [
+        ["Dead Body Freezer Box (24 Hrs)", "~₹2,500–₹4,500", "30–45 Min", "Home delivery across DLF, Sohna Road, Sector 56"],
+        ["AC Hearse Van / Shav Vahan (Local)", "~₹2,500–₹5,000", "20–30 Min", "Hospital/home to Madanpuri, Sukhrali or Sector 32"],
+        ["Electric / CNG Cremation Coordination", "~₹7,500–₹15,000", "Same-Day Slot", "Slot assistance, basic samagri & ground attendant"],
+        ["Essential Funeral Package", "~₹15,000–₹25,000", "24/7 Coordinator", "Freezer box, hearse van, samagri & coordinator"],
+        ["Complete A–Z Funeral Management", "~₹28,000–₹55,000", "Full-Day Support", "Floral decor, pandit, wood/electric slot & asthi kit"],
+        ["Outstation Hearse / Ambulance", "~₹12–₹25 / km", "30–45 Min", "Varies by vehicle type, distance & cold-box need"],
+      ],
+    },
+    contentSections: [
+      {
+        heading: "1. Major Cremation Grounds in Gurgaon (Gurugram)",
+        body: `Our local coordinators assist families directly at all key cremation grounds across Gurugram:
+• Madanpuri Shamshan Ghat (Old Gurgaon): One of the largest traditional wood cremation grounds serving Civil Lines, Palam Vihar, and old Gurugram sectors.
+• Sukhrali Cremation Ground (Near IFFCO Chowk): Conveniently located for DLF Phase 1–5, MG Road, Cyber City, and Sushant Lok residents.
+• Sector 32 Crematorium (Near Medanta / Sohna Road): Preferred for families coordinating directly from Medanta The Medicity and central Gurugram sectors.
+• Atul Kataria Chowk Ghat: Serving Sector 14, Sector 17, Sheetla Mata Road, and nearby residential colonies.`,
+      },
+      {
+        heading: "2. Hospital Pickup & Cold Storage Coordination",
+        body: `When a death occurs at a hospital or home in Gurugram, timely documentation and transfer prevent delays during family arrivals:
+• Covered Hospitals: Medanta The Medicity, Fortis Memorial Research Institute (FMRI), Artemis Hospital Sector 51, Max Hospital Sushant Lok, and nearby private nursing homes.
+• Mortuary & Home Preservation: If relatives are travelling from other states or abroad, we arrange Civil Hospital Sector 10 / Medanta cold storage coordination or deliver a -10°C glass-top freezer box to your home in DLF Phase 1–5, Golf Course Road, Cyber City, Sohna Road, Sushant Lok, or Sector 56.
+• Paperwork Guidance: Our attendant checks the hospital death summary and helps families prepare copies of the deceased and applicant photo IDs required for the cremation slip.`,
+      },
+      {
+        heading: "3. What End-to-End Funeral Management Covers",
+        body: `For working families or NRI relatives coordinating remotely, one dedicated manager handles every step from home or hospital to the cremation ground:
+• Complete Antim Sanskar Samagri: Pure ghee, sandalwood, kusha, earthen matka, kafan, flowers, and ritual items prepared before departure.
+• Vedic Pandit & Ritual Support: Experienced priest matching your family tradition (North Indian, Bengali, South Indian, Sikh, or multi-faith farewell).
+• Hearse Decoration & Attendants: Clean AC hearse van with floral options plus trained staff for stretcher handling and ground coordination.
+• Asthi Collection & Visarjan Add-On: Next-day asthi collection support, earthen/wooden urn, and optional courier or live video-streamed Asthi Visarjan at Haridwar or Varanasi.`,
+      },
+      {
+        heading: "4. Documents Needed for Cremation in Gurgaon",
+        body: `Keep these standard documents ready so cremation ground registration finishes smoothly:
+• Hospital Death Certificate / Medical Cause of Death (Form 4 or Form 4A) or municipal/doctor certificate for natural deaths at home.
+• Photo ID of the Deceased: Aadhaar Card, Passport, or Voter ID.
+• Photo ID of Family Applicant: For the crematorium register and official cremation receipt (used later for the municipal death certificate).`,
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does an end-to-end funeral service cost in Gurgaon?",
+        a: "An essential funeral package in Gurgaon typically ranges ~₹15,000–₹25,000, while complete A–Z funeral management (floral hearse, freezer box, wood/electric slot coordination, samagri kit, pandit, and dedicated manager) generally costs ~₹28,000–₹55,000 depending on requirements.",
+      },
+      {
+        q: "How fast can a dead body freezer box or shav vahan reach DLF, Sohna Road, or Medanta?",
+        a: "Our local Gurgaon fleet typically dispatches within 20–30 minutes for AC hearse vans and 30–45 minutes for -10°C doorstep freezer box setups across DLF Phase 1–5, Golf Course Road, Cyber City, Sohna Road, Sushant Lok, and Sector 56.",
+      },
+      {
+        q: "Can you handle complete funeral arrangements if our family is travelling from abroad?",
+        a: "Yes. We provide a single coordinator who handles hospital release support, freezer box preservation, cremation slot scheduling, pandit, samagri, and updates on WhatsApp until the rituals are completed.",
+      },
+      {
+        q: "Do you arrange interstate hearse vans or air cargo from Gurgaon via Delhi IGI Airport?",
+        a: "Yes. Because Gurgaon is close to IGI Airport (DEL), we coordinate embalming, sealed zinc coffin packaging, and domestic (~₹28,000–₹32,000 normal routes; ~₹35,000–₹40,000 NE/Guwahati/Leh) or international air cargo, plus outstation road hearse vans at ~₹12–₹25/km.",
+      },
+    ],
+    relatedLinks: [
+      { label: "Funeral Services in Gurgaon", href: "/funeral-services-in-gurgaon" },
+      { label: "Cremation Services in Gurgaon", href: "/cremation-services-in-gurgaon" },
+      { label: "Hearse Van Service in Gurgaon", href: "/hearse-van-service-in-gurgaon" },
+      { label: "Delhi NCR Funeral Package Cost", href: "/News/delhi-ncr-funeral-service-package-cost-antim-sanskar-checklist" },
+      { label: "Delhi NCR Cremation Grounds List", href: "/News/cremation-grounds-delhi-ncr-list-timings" },
+      { label: "Dead Body Freezer Box Guide", href: "/News/dead-body-freezer-box-at-home-guide" },
+    ],
+  },
+  {
+    slug: "lucknow-funeral-services-bhaisakund-gulala-ghat-guide",
+    title: "Lucknow Funeral Services: Bhainsa Kund & Gulala Ghat Cremation, Shav Vahan & Cost Guide",
+    metaTitle: "Lucknow Funeral Services: Bhainsa Kund & Gulala Ghat",
+    metaDescription: "24/7 funeral & cremation in Lucknow at Bhainsa Kund & Gulala Ghat. Shav vahan, freezer box, pandit & samagri rates. Call +91 95553 25902.",
+    publishedDate: "2026-12-25",
+    author: "Bharat Medical Operations Team",
+    category: "Local Funeral & Ghat Guide",
+    readTime: "7 min read",
+    image: "/images/hearse-van.jpeg",
+    quickAnswer:
+      "In Lucknow, end-to-end funeral services typically range ~₹15,000–₹25,000 for essential Antim Sanskar support and ~₹28,000–₹55,000 for complete home-to-ghat management at Bhainsa Kund (Baikunth Dham), Gulala Ghat, or Alambagh Electric Crematorium. Local AC shav vahan transfers cost ~₹2,500–₹5,000, -10°C freezer boxes cost ~₹2,500–₹4,500 for 24 hours, and outstation vans run at ~₹12–₹25/km.",
+    summary:
+      "Complete guide for Lucknow families covering Bhainsa Kund (Baikunth Dham), Gulala Ghat, and Alambagh crematorium coordination, hospital pickup from SGPGI/KGMU/Medanta Lucknow/Apollomedics, shav vahan and freezer box pricing, plus Vedic pandit and samagri checklists.",
+    comparisonTable: {
+      heading: "Lucknow Funeral, Cremation, Shav Vahan & Freezer Box Approx. Rates",
+      columns: ["Service / Package", "Approx. Cost", "Response Time", "Key Coverage"],
+      rows: [
+        ["Dead Body Freezer Box (24 Hrs)", "~₹2,500–₹4,500", "30–45 Min", "Gomti Nagar, Hazratganj, Indira Nagar, Ashiyana"],
+        ["AC Shav Vahan / Hearse Van (Local)", "~₹2,500–₹5,000", "20–30 Min", "Home / SGPGI / KGMU to Bhainsa Kund or Gulala Ghat"],
+        ["Electric / Wood Cremation Assistance", "~₹7,500–₹28,000", "Same-Day Slot", "Electric slot (~₹7.5k–₹15k) or Wood + Pandit (~₹14k–₹28k)"],
+        ["Essential Funeral Package", "~₹15,000–₹25,000", "24/7 Coordinator", "Freezer box, shav vahan, samagri & attendant"],
+        ["Complete A–Z Funeral Management", "~₹28,000–₹55,000", "Full-Day Care", "Floral hearse, pandit, ghat slot & asthi collection"],
+        ["Outstation Hearse Van (Purvanchal / Delhi)", "~₹12–₹25 / km", "30–45 Min", "Varies by ambulance type, location & distance"],
+      ],
+    },
+    contentSections: [
+      {
+        heading: "1. Main Cremation Grounds in Lucknow (Bhainsa Kund, Gulala Ghat & Alambagh)",
+        body: `We coordinate dignified Antim Sanskar services across Lucknow's primary cremation sites:
+• Bhainsa Kund (Baikunth Dham, Gomti Riverfront): Lucknow's most frequented cremation ground offering both traditional wood pyre platforms and electric/CNG furnace facilities, easily reachable from Gomti Nagar, Indira Nagar, and Hazratganj.
+• Gulala Ghat Cremation Ground: Historic riverfront cremation site serving Old Lucknow, Chowk, Aminabad, and central residential localities.
+• Alambagh Electric Crematorium: Convenient option for families in Alambagh, Ashiyana, Kanpur Road, and nearby SGPGI corridors.`,
+      },
+      {
+        heading: "2. Hospital Pickup & Freezer Box Delivery Across Lucknow",
+        body: `Our 24/7 dispatch desk handles urgent releases and doorstep preservation across all major Lucknow hospitals and neighborhoods:
+• Major Hospitals: Sanjay Gandhi Postgraduate Institute (SGPGI), King George's Medical University (KGMU), Medanta Lucknow, and Apollomedics Super Speciality Hospital.
+• Mortuary & Home Setup: Support at KGMU Mortuary Center and Civil Hospital Cold Storage, plus fast home delivery of hygienic -10°C freezer boxes to Gomti Nagar, Hazratganj, Alambagh, Indira Nagar, and Ashiyana.
+• Outstation & Flight Transfers: For families taking mortal remains from Lucknow to Varanasi, Prayagraj, Ayodhya, Kanpur, or Delhi, we arrange long-route AC hearse vans (~₹12–₹25/km) and domestic air cargo via Chaudhary Charan Singh Airport (LKO) (~₹28,000–₹32,000 standard routes; ~₹35,000–₹40,000 NE/Guwahati/Leh).`,
+      },
+      {
+        heading: "3. End-to-End Antim Sanskar: What We Arrange for Families",
+        body: `During a difficult time, families should not have to run between shops for wood, samagri, or a priest. Our single coordinator handles:
+• Shav Vahan with Floral Option: Clean AC mortuary van or decorated floral hearse from home/hospital directly to the ghat.
+• Vedic Samagri & Ghat Material: Ready-to-use puja kit, kafan, ghee, earthen pot, flowers, and wood coordination if choosing traditional cremation.
+• Experienced Pandit / Purohit: Ritual guidance for Antim Sanskar, Pind Daan basics, and next-day asthi collection.
+• Holy Asthi Visarjan Support: Optional family-escorted or video-streamed Asthi Visarjan coordination at Prayagraj Sangam, Varanasi, or Haridwar.`,
+      },
+      {
+        heading: "4. Required Documents at Lucknow Cremation Grounds",
+        body: `Please keep these documents handy for quick registration at Bhainsa Kund, Gulala Ghat, or Alambagh:
+• Official Death Certificate / Medical Cause of Death slip issued by the hospital or registered doctor.
+• Photo ID proof of the deceased (Aadhaar / Voter ID / Passport).
+• Photo ID proof of one immediate family member signing the crematorium register and receiving the cremation slip.`,
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does a complete funeral service cost in Lucknow?",
+        a: "An essential funeral package in Lucknow typically costs ~₹15,000–₹25,000, while complete A–Z management (shav vahan, freezer box, wood/electric slot, samagri kit, pandit, and coordinator) ranges ~₹28,000–₹55,000.",
+      },
+      {
+        q: "What is the cost of a shav vahan and freezer box in Lucknow?",
+        a: "Local AC shav vahan transfers within Lucknow range ~₹2,500–₹5,000 (hospital/home to Bhainsa Kund or Gulala Ghat). A -10°C dead body freezer box on rent at home typically costs ~₹2,500–₹4,500 for 24 hours.",
+      },
+      {
+        q: "Can you coordinate both electric and traditional wood cremation at Bhainsa Kund?",
+        a: "Yes. Our coordinator assists with slot timing, documentation, samagri kit, and Vedic pandit for both electric/CNG cremation and traditional wood pyres at Bhainsa Kund (Baikunth Dham).",
+      },
+      {
+        q: "Do you arrange road transfer from SGPGI or KGMU Lucknow to Varanasi or Delhi?",
+        a: "Yes. We provide 24/7 outstation AC hearse vans and ambulances from SGPGI, KGMU, and Medanta Lucknow to Varanasi, Prayagraj, Kanpur, Delhi NCR, and all neighboring cities at ~₹12–₹25/km depending on vehicle type and route.",
+      },
+    ],
+    relatedLinks: [
+      { label: "Funeral Services in Lucknow", href: "/funeral-services-in-lucknow" },
+      { label: "Cremation Services in Lucknow", href: "/cremation-services-in-lucknow" },
+      { label: "Hearse Van Service in Lucknow", href: "/hearse-van-service-in-lucknow" },
+      { label: "Dead Body Freezer Box Lucknow", href: "/dead-body-freezer-box-in-lucknow" },
+      { label: "Varanasi Ghat & Hearse Guide", href: "/News/varanasi-manikarnika-harishchandra-ghat-cremation-hearse-guide" },
+      { label: "Dead Body Freezer Box Guide", href: "/News/dead-body-freezer-box-at-home-guide" },
+    ],
+  },
+  {
+    slug: "delhi-ncr-funeral-service-package-cost-antim-sanskar-checklist",
+    title: "Delhi NCR Funeral Service Package Cost: Home to Ghat, Pandit, Samagri & Freezer Box Checklist",
+    metaTitle: "Delhi NCR Funeral Service Package Cost & Checklist",
+    metaDescription: "Complete end-to-end funeral service packages in Delhi, Noida, Gurgaon, Ghaziabad & Faridabad. Pandit, samagri & ghat. Call +91 95553 25902.",
+    publishedDate: "2026-12-25",
+    author: "Bharat Medical Operations Team",
+    category: "Funeral Planning & Pricing",
+    readTime: "8 min read",
+    image: "/images/chautha-tehravin.jpg",
+    quickAnswer:
+      "End-to-end funeral service packages in Delhi NCR (Delhi, Noida, Gurgaon, Ghaziabad, Faridabad) typically cost ~₹15,000–₹25,000 for an essential home-to-ghat arrangement and ~₹28,000–₹55,000 for complete A–Z Antim Sanskar management including -10°C freezer box, AC floral hearse van, cremation ground slot coordination, complete samagri kit, Vedic pandit, and Chautha/Tehravin planning assistance.",
+    summary:
+      "Unlike a simple list of crematorium addresses, this guide breaks down exact end-to-end funeral package inclusions, electric/CNG vs wood cost comparisons, single-coordinator booking steps across Delhi, Noida, Gurgaon, Ghaziabad & Faridabad, and post-cremation ritual add-ons.",
+    comparisonTable: {
+      heading: "Delhi NCR End-to-End Funeral Package & Add-On Cost Comparison",
+      columns: ["Package / Service", "Approx. Cost", "Ideal For", "Main Inclusions"],
+      rows: [
+        ["Essential Dignified Farewell", "~₹15,000–₹25,000", "Fast simple home-to-ghat", "Freezer box, AC hearse, samagri kit & coordinator"],
+        ["Complete A–Z Multi-Faith Package", "~₹28,000–₹55,000", "Hands-free full management", "Floral hearse, slot booking, pandit, wood/electric & Chautha setup"],
+        ["Electric / CNG Cremation + Samagri", "~₹7,500–₹15,000", "Eco-friendly slot booking", "Nigambodh / Lodhi Rd / Sec 94 Noida / Madanpuri"],
+        ["Traditional Wood Cremation + Pandit", "~₹14,000–₹28,000", "Full Vedic Antim Sanskar", "Wood arrangement, complete samagri & experienced priest"],
+        ["Freezer Box Rent (24 Hrs)", "~₹2,500–₹4,500", "Waiting for relatives", "-10°C glass-top delivery & installation across NCR"],
+        ["Asthi Visarjan Add-On", "~₹5,500–₹25,000", "Haridwar / Varanasi / Sangam", "Video-streamed (~₹5.5k–₹11k) or family-escorted (~₹12k–₹25k)"],
+      ],
+    },
+    contentSections: [
+      {
+        heading: "1. What Happens Step-by-Step When You Book a Funeral Service",
+        body: `Our single-window NCR Funeral Desk removes confusion so families can stay together while logistics run smoothly:
+• Step 1 — Immediate Response & Documentation Check: Within minutes of your call, a dedicated manager collects location (home or hospital like AIIMS, Safdarjung, Apollo, Max, Fortis, Medanta) and confirms required ID/death slips.
+• Step 2 — Preservation (If Needed): If family members are travelling from out of state or overseas, a -10°C freezer box is delivered within 30–45 minutes.
+• Step 3 — Shav Vahan & Floral Preparation: An AC hearse van (standard or marigold/rose decorated) arrives at the agreed departure time with trained staff.
+• Step 4 — Ghat Slot, Samagri & Pandit: At Nigambodh Ghat, Lodhi Road, Punjabi Bagh, Green Park, Sector 94 Noida, or Madanpuri Gurgaon, our staff coordinates registration, wood/electric slot, samagri kit, and Vedic pandit.
+• Step 5 — Asthi Collection & Next-Day Support: Guidance on collecting asthi, crematorium receipt for the official municipal death certificate, and optional Asthi Visarjan or prayer-meet arrangements.`,
+      },
+      {
+        heading: "2. Electric / CNG vs Traditional Wood Cremation in Delhi NCR",
+        body: `Choosing between electric/CNG and wood pyre depends on family custom, waiting time, and budget:
+• Electric / CNG Cremation (~₹7,500–₹15,000 with slot coordination & samagri): Faster completion (usually 45–60 minutes), lower smoke, and convenient at Lodhi Road Electric Crematorium, Nigambodh Ghat CNG bays, and Sector 94 Noida.
+• Traditional Wood Antim Sanskar (~₹14,000–₹28,000 with wood, samagri & pandit): Follows classical open-pyre traditions with full Kapal Kriya rituals guided by an experienced priest.
+• Hybrid Care Option: Many NCR families book the Essential or Complete A–Z package so hearse van, freezer box, samagri, and priest are all billed transparently in one coordinated plan.`,
+      },
+      {
+        heading: "3. Complete Coverage Across All 5 Delhi NCR Zones",
+        body: `Local coordinators and vehicles are stationed across every major NCR hub for rapid dispatch:
+• Central & South Delhi: AIIMS, Safdarjung, Apollo Indraprastha, Max Saket, Green Park, Vasant Kunj, Dwarka, Aerocity, and Mahipalpur.
+• North & West Delhi: Rohini, Punjabi Bagh, Kashmere Gate (Nigambodh Ghat), and Civil Lines.
+• Gurgaon (Gurugram): Medanta, Fortis FMRI, Artemis, DLF Phase 1–5, Sohna Road, Madanpuri & Sukhrali ghats.
+• Noida & Greater Noida: Fortis Noida, Sector 94 Antim Niwas, and residential sectors.
+• Ghaziabad & Faridabad: Fast local hearse vans, freezer box delivery, and crematorium slot support.`,
+      },
+      {
+        heading: "4. Complete Antim Sanskar Samagri Checklist (Pre-Packed)",
+        body: `Our end-to-end packages include a ready-to-use ritual kit so families don't have to visit markets during grief:
+• Essential Cloth & Offering Items: Kafan cloth, cotton/kalawa, red/yellow garlands, incense sticks, camphor, pure desi ghee, and sandalwood paste/powder.
+• Ritual Vessels: Earthen matka (pitcher), steel/clay diyas, sesame (til), barley (jau), Gangajal, honey, and panchmeva.
+• Custom Community Adaptations: We arrange tradition-specific items and priests/ministers for Hindu, Sikh, Jain, Christian, and Muslim dignified farewells.`,
+      },
+    ],
+    faqs: [
+      {
+        q: "What is the price of a complete funeral service package in Delhi NCR?",
+        a: "An essential home-to-ghat funeral package typically costs ~₹15,000–₹25,000, while complete A–Z funeral management (freezer box, floral AC hearse, slot coordination, samagri, pandit, and Chautha support) ranges ~₹28,000–₹55,000.",
+      },
+      {
+        q: "How is this different from just booking a hearse van or crematorium slot?",
+        a: "A standalone hearse van only transports the body. An end-to-end funeral package assigns one manager to handle hospital/home pickup, freezer box, floral hearse, ghat slot booking, pre-packed samagri kit, pandit, asthi collection, and prayer-meet coordination.",
+      },
+      {
+        q: "Do you arrange funerals for NRI families who cannot reach Delhi NCR immediately?",
+        a: "Yes. We keep mortal remains preserved via mortuary cold storage or -10°C home freezer boxes until relatives arrive, or execute full rituals with live video updates as instructed by the family.",
+      },
+      {
+        q: "Can we add Haridwar or Varanasi Asthi Visarjan and Chautha/Tehravin setup?",
+        a: "Yes. Video-streamed Asthi Visarjan packages range ~₹5,500–₹11,000 and family-escorted packages range ~₹12,000–₹25,000. We also help arrange Chautha, Uthala, or Tehravin prayer hall and priest coordination across NCR.",
+      },
+    ],
+    relatedLinks: [
+      { label: "Funeral Services in Delhi", href: "/funeral-services-in-delhi" },
+      { label: "Funeral Services in Delhi NCR", href: "/funeral-services-in-delhi-ncr" },
+      { label: "Delhi NCR Cremation Grounds List", href: "/News/cremation-grounds-delhi-ncr-list-timings" },
+      { label: "Gurgaon Funeral & Cost Guide", href: "/News/gurgaon-funeral-services-cremation-grounds-cost-guide" },
+      { label: "Lucknow Funeral & Ghat Guide", href: "/News/lucknow-funeral-services-bhaisakund-gulala-ghat-guide" },
+      { label: "Dead Body Freezer Box Guide", href: "/News/dead-body-freezer-box-at-home-guide" },
+    ],
+  },
 ];
 
 export const getGuideBySlug = (slug) => {

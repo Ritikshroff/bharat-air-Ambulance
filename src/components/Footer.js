@@ -941,6 +941,24 @@ const Footer = () => {
                 Ahmedabad Cremation &amp; Hearse Guide
               </a>
               <a
+                href="/News/gurgaon-funeral-services-cremation-grounds-cost-guide"
+                className="hover:text-medical-red transition-colors"
+              >
+                Gurgaon Funeral &amp; Cremation Cost
+              </a>
+              <a
+                href="/News/lucknow-funeral-services-bhaisakund-gulala-ghat-guide"
+                className="hover:text-medical-red transition-colors"
+              >
+                Lucknow Bhainsa Kund &amp; Gulala Ghat
+              </a>
+              <a
+                href="/News/delhi-ncr-funeral-service-package-cost-antim-sanskar-checklist"
+                className="hover:text-medical-red transition-colors"
+              >
+                Delhi NCR Funeral Package Cost
+              </a>
+              <a
                 href="/News/dead-body-embalming-zinc-coffin-charges-india-guide"
                 className="hover:text-medical-red transition-colors"
               >

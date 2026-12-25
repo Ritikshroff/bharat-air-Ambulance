@@ -33,13 +33,16 @@ const GUIDE_GROUPS = [
       ].includes(g.slug),
   },
   {
-    title: "Varanasi, Ahmedabad & Delhi NCR Local Guides",
-    subtitle: "City-specific cremation ghats, hearse van (shav vahan), freezer box & hospital transfer guides.",
+    title: "Varanasi, Ahmedabad, Gurgaon, Lucknow & Delhi NCR Local Guides",
+    subtitle: "City-specific cremation ghats, funeral packages, hearse van (shav vahan), freezer box & hospital transfer guides.",
     match: (g) =>
       [
         "varanasi-manikarnika-harishchandra-ghat-cremation-hearse-guide",
         "varanasi-dead-body-freezer-box-shav-vahan-cost-guide",
         "ahmedabad-cremation-grounds-funeral-hearse-van-guide",
+        "gurgaon-funeral-services-cremation-grounds-cost-guide",
+        "lucknow-funeral-services-bhaisakund-gulala-ghat-guide",
+        "delhi-ncr-funeral-service-package-cost-antim-sanskar-checklist",
         "cremation-grounds-delhi-ncr-list-timings",
         "delhi-ncr-hospitals-air-ambulance-flight-body-transfer-guide",
       ].includes(g.slug),

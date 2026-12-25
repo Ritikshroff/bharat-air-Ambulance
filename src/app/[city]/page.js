@@ -794,6 +794,30 @@ export default function DynamicProgrammaticLandingPage({ params }) {
                   Ahmedabad Cremation Grounds &amp; Hearse Guide
                 </Link>
               )}
+              {citySlug === "gurgaon" && (
+                <Link
+                  href="/News/gurgaon-funeral-services-cremation-grounds-cost-guide"
+                  className="bg-medical-red/30 hover:bg-medical-red border border-medical-red/50 px-4 py-2.5 rounded-xl text-xs md:text-sm font-bold transition-all"
+                >
+                  Gurgaon Funeral Services &amp; Cost Guide
+                </Link>
+              )}
+              {citySlug === "lucknow" && (
+                <Link
+                  href="/News/lucknow-funeral-services-bhaisakund-gulala-ghat-guide"
+                  className="bg-medical-red/30 hover:bg-medical-red border border-medical-red/50 px-4 py-2.5 rounded-xl text-xs md:text-sm font-bold transition-all"
+                >
+                  Lucknow Bhainsa Kund &amp; Gulala Ghat Guide
+                </Link>
+              )}
+              {["delhi", "delhi-ncr", "noida", "ghaziabad", "faridabad", "gurgaon"].includes(citySlug) && (
+                <Link
+                  href="/News/delhi-ncr-funeral-service-package-cost-antim-sanskar-checklist"
+                  className="bg-medical-red/25 hover:bg-medical-red border border-medical-red/45 px-4 py-2.5 rounded-xl text-xs md:text-sm font-bold transition-all"
+                >
+                  Delhi NCR Funeral Package Cost &amp; Checklist
+                </Link>
+              )}
               {["patna", "bhagalpur", "darbhanga"].includes(citySlug) && (
                 <Link
                   href="/News/patna-to-delhi-air-ambulance-cost-time-guide"
