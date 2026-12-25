@@ -56,18 +56,45 @@ export async function generateMetadata({ params }) {
   const cityData = getCityData(citySlug);
   const cityName = cityData.name;
 
+  const varanasiOverrides =
+    citySlug === "varanasi"
+      ? {
+          "hearse-van-services": {
+            title: "Hearse Van & Shav Vahan in Varanasi | 24/7 Care",
+            desc: "24/7 Shav Vahan & AC Hearse Van in Varanasi (BHU, Lanka, Sigra to Manikarnika & Harishchandra Ghat). 20-min dispatch. Call +91 95553 25902.",
+          },
+          "cremation-services": {
+            title: "Cremation Services in Varanasi | Manikarnika Ghat",
+            desc: "24/7 Cremation & Antim Sanskar at Manikarnika & Harishchandra Ghat, Varanasi. Electric/Wood slot, Samagri & Pandit. Call +91 95553 25902.",
+          },
+          "funeral-services": {
+            title: "Funeral Services in Varanasi | 24/7 Antim Sanskar",
+            desc: "24/7 End-to-End Funeral Management in Varanasi. Freezer Box, Shav Vahan, Ghat Slot, Samagri & Pandit. Call +91 95553 25902.",
+          },
+          "freezer-box-services": {
+            title: "Dead Body Freezer Box in Varanasi | 30-Min Care",
+            desc: "24/7 -10°C Dead Body Freezer Box on rent in Varanasi (Lanka, Sigra, Bhelupur, BHU). 30-min doorstep setup. Call +91 95553 25902.",
+          },
+          "asthi-visarjan": {
+            title: "Asthi Visarjan in Varanasi | Kashi Ganga Ghats",
+            desc: "Sacred Asthi Visarjan at Varanasi Ganga Ghats with Vedic Purohit, boat, samagri & courier/video option. Call +91 95553 25902.",
+          },
+        }[service.id]
+      : null;
+
   const rawTitle =
     service.id === "air-ambulance"
       ? `Air Ambulance Service in ${cityName} | 24/7`
       : service.id === "ambulance-service"
       ? `Ambulance Service in ${cityName} | 24/7 ICU`
       : `${service.name} in ${cityName} | 24/7 Care`;
-  const pageTitle =
-    rawTitle.length <= 60
-      ? rawTitle
-      : service.id === "air-ambulance"
-      ? `Air Ambulance Service in ${cityName}`
-      : `${service.name} in ${cityName}`;
+  const pageTitle = varanasiOverrides
+    ? varanasiOverrides.title
+    : rawTitle.length <= 60
+    ? rawTitle
+    : service.id === "air-ambulance"
+    ? `Air Ambulance Service in ${cityName}`
+    : `${service.name} in ${cityName}`;
 
   const zonesBrief = cityData.zones?.slice(0, 2).join(", ") || cityName;
   const rawDesc =
@@ -76,10 +103,11 @@ export async function generateMetadata({ params }) {
       : service.id === "ambulance-service"
       ? `24/7 Road ICU, Ventilator & BLS Ambulance in ${cityName} (${zonesBrief}). 15-min dispatch. Call +91 95553 25902.`
       : `24/7 ${service.name} in ${cityName} (${zonesBrief}). Fast dispatch & transparent rates. Call +91 95553 25902.`;
-  const pageDesc =
-    rawDesc.length <= 155
-      ? rawDesc
-      : `24/7 ${service.name} in ${cityName}. 15-30 min dispatch & transparent rates. Call +91 95553 25902.`;
+  const pageDesc = varanasiOverrides
+    ? varanasiOverrides.desc
+    : rawDesc.length <= 155
+    ? rawDesc
+    : `24/7 ${service.name} in ${cityName}. 15-30 min dispatch & transparent rates. Call +91 95553 25902.`;
 
   return {
     title: pageTitle,
@@ -742,6 +770,90 @@ export default function DynamicProgrammaticLandingPage({ params }) {
               Cost Breakdown, Airport Cargo &amp; Legal Procedure Guides
             </h3>
             <div className="flex flex-wrap gap-3 justify-center md:justify-start">
+              {citySlug === "varanasi" && (
+                <>
+                  <Link
+                    href="/News/varanasi-manikarnika-harishchandra-ghat-cremation-hearse-guide"
+                    className="bg-medical-red/30 hover:bg-medical-red border border-medical-red/50 px-4 py-2.5 rounded-xl text-xs md:text-sm font-bold transition-all"
+                  >
+                    Varanasi Manikarnika &amp; Harishchandra Ghat Guide
+                  </Link>
+                  <Link
+                    href="/News/varanasi-dead-body-freezer-box-shav-vahan-cost-guide"
+                    className="bg-medical-red/30 hover:bg-medical-red border border-medical-red/50 px-4 py-2.5 rounded-xl text-xs md:text-sm font-bold transition-all"
+                  >
+                    Varanasi Freezer Box &amp; Shav Vahan Cost
+                  </Link>
+                </>
+              )}
+              {citySlug === "ahmedabad" && (
+                <Link
+                  href="/News/ahmedabad-cremation-grounds-funeral-hearse-van-guide"
+                  className="bg-medical-red/30 hover:bg-medical-red border border-medical-red/50 px-4 py-2.5 rounded-xl text-xs md:text-sm font-bold transition-all"
+                >
+                  Ahmedabad Cremation Grounds &amp; Hearse Guide
+                </Link>
+              )}
+              {["patna", "bhagalpur", "darbhanga"].includes(citySlug) && (
+                <Link
+                  href="/News/patna-to-delhi-air-ambulance-cost-time-guide"
+                  className="bg-medical-red/30 hover:bg-medical-red border border-medical-red/50 px-4 py-2.5 rounded-xl text-xs md:text-sm font-bold transition-all"
+                >
+                  Patna to Delhi Air Ambulance Cost &amp; Time
+                </Link>
+              )}
+              {citySlug === "nagpur" && (
+                <Link
+                  href="/News/nagpur-to-delhi-air-ambulance-cost-time-guide"
+                  className="bg-medical-red/30 hover:bg-medical-red border border-medical-red/50 px-4 py-2.5 rounded-xl text-xs md:text-sm font-bold transition-all"
+                >
+                  Nagpur to Delhi Air Ambulance Cost &amp; Time
+                </Link>
+              )}
+              {["guwahati", "kolkata", "siliguri"].includes(citySlug) && (
+                <Link
+                  href="/News/guwahati-kolkata-to-delhi-air-ambulance-guide"
+                  className="bg-medical-red/30 hover:bg-medical-red border border-medical-red/50 px-4 py-2.5 rounded-xl text-xs md:text-sm font-bold transition-all"
+                >
+                  Guwahati &amp; Kolkata to Delhi Air Ambulance
+                </Link>
+              )}
+              {["bangalore", "mumbai", "whitefield", "koramangala", "andheri", "bandra", "navi-mumbai", "thane"].includes(citySlug) && (
+                <Link
+                  href="/News/bangalore-mumbai-to-delhi-air-ambulance-guide"
+                  className="bg-medical-red/30 hover:bg-medical-red border border-medical-red/50 px-4 py-2.5 rounded-xl text-xs md:text-sm font-bold transition-all"
+                >
+                  Bangalore &amp; Mumbai to Delhi Air Ambulance
+                </Link>
+              )}
+              {(service.id === "dead-body-transportation" || service.id === "repatriation-services") && (
+                <Link
+                  href="/News/dead-body-embalming-zinc-coffin-charges-india-guide"
+                  className="bg-medical-blue/40 hover:bg-medical-blue border border-medical-blue/60 px-4 py-2.5 rounded-xl text-xs md:text-sm font-bold transition-all"
+                >
+                  Embalming &amp; Zinc Coffin Charges India
+                </Link>
+              )}
+              {service.id === "air-ambulance" && (
+                <Link
+                  href="/News/air-ambulance-vs-commercial-stretcher-when-to-choose-india"
+                  className="bg-medical-blue/40 hover:bg-medical-blue border border-medical-blue/60 px-4 py-2.5 rounded-xl text-xs md:text-sm font-bold transition-all"
+                >
+                  Air Ambulance vs Commercial Stretcher Guide
+                </Link>
+              )}
+              <Link
+                href="/News/delhi-ncr-hospitals-air-ambulance-flight-body-transfer-guide"
+                className="bg-medical-red/20 hover:bg-medical-red border border-medical-red/40 px-4 py-2.5 rounded-xl text-xs md:text-sm font-bold transition-all"
+              >
+                Delhi NCR Hospitals Air Ambulance &amp; Flight Transfer
+              </Link>
+              <Link
+                href="/News/indigo-air-india-commercial-flight-stretcher-medif-guide"
+                className="bg-medical-blue/30 hover:bg-medical-blue border border-medical-blue/40 px-4 py-2.5 rounded-xl text-xs md:text-sm font-bold transition-all"
+              >
+                IndiGo &amp; Air India Flight Stretcher (MEDIF) Guide
+              </Link>
               <Link
                 href="/News/international-air-ambulance-worldwide-india-guide"
                 className="bg-medical-red/20 hover:bg-medical-red border border-medical-red/40 px-4 py-2.5 rounded-xl text-xs md:text-sm font-bold transition-all"
